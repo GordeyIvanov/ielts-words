@@ -1,0 +1,3049 @@
+# edu|Образование
+curriculum|kəˈrɪkjələm|учебная программа|The school updated its curriculum to include coding.
+tuition|tjuˈɪʃn|плата за обучение|University tuition has risen sharply.
+literacy|ˈlɪtərəsi|грамотность|Literacy rates have improved in rural areas.
+compulsory|kəmˈpʌlsəri|обязательный|Education is compulsory until the age of sixteen.
+acquire|əˈkwaɪə|приобретать (знания, навыки)|Children acquire languages quickly.
+assessment|əˈsesmənt|оценивание|Continuous assessment reduces exam stress.
+discipline|ˈdɪsəplɪn|дисциплина|Strict discipline does not always improve results.
+graduate|ˈɡrædʒuət|выпускник|Many graduates struggle to find jobs.
+vocational|vəʊˈkeɪʃənl|профессиональный (об обучении)|Vocational training prepares students for specific careers.
+undergraduate|ˌʌndəˈɡrædʒuət|студент бакалавриата|Undergraduates often work part-time.
+scholarship|ˈskɒləʃɪp|стипендия, грант|She won a scholarship to study abroad.
+comprehension|ˌkɒmprɪˈhenʃn|понимание|Reading comprehension is tested in every exam.
+motivate|ˈməʊtɪveɪt|мотивировать|Good teachers motivate their students.
+pursue|pəˈsjuː|стремиться к, заниматься|He decided to pursue a degree in law.
+enrol|ɪnˈrəʊl|зачисляться, записываться|More students enrol in online courses every year.
+academic|ˌækəˈdemɪk|академический, учебный
+achievement|əˈtʃiːvmənt|достижение
+assignment|əˈsaɪnmənt|задание
+attendance|əˈtendəns|посещаемость
+bachelor's degree|ˈbætʃələz dɪˌɡriː|степень бакалавра
+master's degree|ˈmɑːstəz dɪˌɡriː|степень магистра
+boarding school|ˈbɔːdɪŋ skuːl|школа-интернат
+campus|ˈkæmpəs|кампус, территория вуза
+certificate|səˈtɪfɪkət|сертификат, свидетельство
+cheat|tʃiːt|списывать, жульничать
+classmate|ˈklɑːsmeɪt|одноклассник
+coursework|ˈkɔːswɜːk|курсовая работа
+critical thinking|ˌkrɪtɪkl ˈθɪŋkɪŋ|критическое мышление
+deadline|ˈdedlaɪn|крайний срок
+degree|dɪˈɡriː|учёная степень
+diploma|dɪˈpləʊmə|диплом
+dissertation|ˌdɪsəˈteɪʃn|диссертация, дипломная работа
+distance learning|ˌdɪstəns ˈlɜːnɪŋ|дистанционное обучение
+drop out|ˌdrɒp ˈaʊt|бросить учёбу
+educate|ˈedʒukeɪt|обучать, давать образование
+educational|ˌedʒuˈkeɪʃənl|образовательный
+essay|ˈeseɪ|эссе, сочинение
+examination|ɪɡˌzæmɪˈneɪʃn|экзамен
+extracurricular|ˌekstrəkəˈrɪkjələ|внеклассный
+faculty|ˈfæklti|факультет; преподавательский состав
+fail|feɪl|провалить (экзамен)
+gap year|ˈɡæp jɪə|год перерыва перед вузом
+grade|ɡreɪd|оценка; класс
+higher education|ˌhaɪər edʒuˈkeɪʃn|высшее образование
+homework|ˈhəʊmwɜːk|домашнее задание
+illiterate|ɪˈlɪtərət|неграмотный
+instructor|ɪnˈstrʌktə|инструктор, преподаватель
+intellectual|ˌɪntəˈlektʃuəl|интеллектуальный
+kindergarten|ˈkɪndəɡɑːtn|детский сад
+knowledge|ˈnɒlɪdʒ|знания
+lecture|ˈlektʃə|лекция
+lecturer|ˈlektʃərə|преподаватель вуза
+learner|ˈlɜːnə|учащийся
+memorise|ˈmeməraɪz|заучивать наизусть
+mentor|ˈmentɔː|наставник
+module|ˈmɒdjuːl|модуль, учебный блок
+peer|pɪə|ровесник, сверстник
+plagiarism|ˈpleɪdʒərɪzəm|плагиат
+postgraduate|ˌpəʊstˈɡrædʒuət|аспирант, магистрант
+primary school|ˈpraɪməri skuːl|начальная школа
+private school|ˌpraɪvət ˈskuːl|частная школа
+professor|prəˈfesə|профессор
+pupil|ˈpjuːpl|ученик (школы)
+qualification|ˌkwɒlɪfɪˈkeɪʃn|квалификация, документ об образовании
+research|rɪˈsɜːtʃ|исследование
+revise|rɪˈvaɪz|повторять (к экзамену)
+rote learning|ˌrəʊt ˈlɜːnɪŋ|зубрёжка
+secondary school|ˈsekəndri skuːl|средняя школа
+semester|sɪˈmestə|семестр
+seminar|ˈsemɪnɑː|семинар
+skill|skɪl|навык
+state school|ˈsteɪt skuːl|государственная школа
+subject|ˈsʌbdʒɪkt|предмет
+syllabus|ˈsɪləbəs|программа курса
+term|tɜːm|четверть, семестр; термин
+textbook|ˈtekstbʊk|учебник
+thesis|ˈθiːsɪs|диссертация, тезис
+timetable|ˈtaɪmteɪbl|расписание
+tutor|ˈtjuːtə|репетитор, куратор
+tutorial|tjuːˈtɔːriəl|консультация, практическое занятие
+uniform|ˈjuːnɪfɔːm|школьная форма
+university|ˌjuːnɪˈvɜːsəti|университет
+academic performance|ˌækəˈdemɪk pəˈfɔːməns|успеваемость
+gifted|ˈɡɪftɪd|одарённый
+talented|ˈtæləntɪd|талантливый
+intelligence|ɪnˈtelɪdʒəns|интеллект, ум
+concentrate|ˈkɒnsntreɪt|сосредотачиваться
+concentration|ˌkɒnsnˈtreɪʃn|концентрация
+attention span|əˈtenʃn spæn|способность удерживать внимание
+self-study|ˌself ˈstʌdi|самостоятельное обучение
+online course|ˌɒnlaɪn ˈkɔːs|онлайн-курс
+lifelong learning|ˌlaɪflɒŋ ˈlɜːnɪŋ|обучение на протяжении жизни
+practical|ˈpræktɪkl|практический
+theoretical|ˌθɪəˈretɪkl|теоретический
+specialise|ˈspeʃəlaɪz|специализироваться
+major|ˈmeɪdʒə|основная специальность; главный
+apply|əˈplaɪ|подавать заявление; применять
+application|ˌæplɪˈkeɪʃn|заявление, заявка; применение
+admission|ədˈmɪʃn|поступление, приём
+entrance exam|ˈentrəns ɪɡˌzæm|вступительный экзамен
+student loan|ˌstjuːdnt ˈləʊn|студенческий кредит
+dormitory|ˈdɔːmətri|общежитие
+graduation|ˌɡrædʒuˈeɪʃn|выпуск, окончание вуза
+alumni|əˈlʌmnaɪ|выпускники
+headteacher|ˌhedˈtiːtʃə|директор школы
+classroom|ˈklɑːsruːm|класс (помещение)
+library|ˈlaɪbrəri|библиотека
+laboratory|ləˈbɒrətri|лаборатория
+experiment|ɪkˈsperɪmənt|эксперимент
+mark|mɑːk|оценка, балл; проверять
+score|skɔː|балл, результат
+pass|pɑːs|сдать (экзамен); проходить
+retake|ˌriːˈteɪk|пересдавать
+bullying|ˈbʊliɪŋ|травля, буллинг
+punish|ˈpʌnɪʃ|наказывать
+reward|rɪˈwɔːd|награда; награждать
+encourage|ɪnˈkʌrɪdʒ|поощрять, поддерживать
+competitive|kəmˈpetətɪv|конкурентный, соревновательный
+cooperation|kəʊˌɒpəˈreɪʃn|сотрудничество
+teamwork|ˈtiːmwɜːk|командная работа
+creativity|ˌkriːeɪˈtɪvəti|креативность
+curiosity|ˌkjʊəriˈɒsəti|любознательность
+interactive|ˌɪntərˈæktɪv|интерактивный
+outdated|ˌaʊtˈdeɪtɪd|устаревший
+up-to-date|ˌʌp tə ˈdeɪt|современный, актуальный
+broaden|ˈbrɔːdn|расширять (кругозор)
+horizon|həˈraɪzn|кругозор, горизонт
+expertise|ˌekspɜːˈtiːz|экспертные знания
+proficiency|prəˈfɪʃnsi|уровень владения
+fluent|ˈfluːənt|свободно владеющий (языком)
+bilingual|baɪˈlɪŋɡwəl|двуязычный
+foreign language|ˌfɒrən ˈlæŋɡwɪdʒ|иностранный язык
+mother tongue|ˌmʌðə ˈtʌŋ|родной язык
+vocabulary|vəˈkæbjələri|словарный запас
+grammar|ˈɡræmə|грамматика
+pronunciation|prəˌnʌnsiˈeɪʃn|произношение
+numeracy|ˈnjuːmərəsi|навыки счёта
+mathematics|ˌmæθəˈmætɪks|математика
+physics|ˈfɪzɪks|физика
+chemistry|ˈkemɪstri|химия
+biology|baɪˈɒlədʒi|биология
+geography|dʒiˈɒɡrəfi|география
+history|ˈhɪstri|история
+literature|ˈlɪtrətʃə|литература
+philosophy|fəˈlɒsəfi|философия
+psychology|saɪˈkɒlədʒi|психология
+economics|ˌiːkəˈnɒmɪks|экономика (наука)
+engineering|ˌendʒɪˈnɪərɪŋ|инженерное дело
+medicine|ˈmedsn|медицина; лекарство
+law|lɔː|право; закон
+correspondence course|ˌkɒrɪˈspɒndəns kɔːs|заочный курс
+exchange programme|ɪksˈtʃeɪndʒ ˌprəʊɡræm|программа обмена
+study abroad|ˌstʌdi əˈbrɔːd|учиться за границей
+hands-on|ˌhændz ˈɒn|практический, на практике
+well-rounded|ˌwel ˈraʊndɪd|всесторонне развитый
+instruct|ɪnˈstrʌkt|обучать, инструктировать
+guidance|ˈɡaɪdns|руководство, наставление
+feedback|ˈfiːdbæk|обратная связь
+evaluate|ɪˈvæljueɪt|оценивать
+objective|əbˈdʒektɪv|цель; объективный
+aptitude|ˈæptɪtjuːd|способность, склонность
+# env|Экология
+pollution|pəˈluːʃn|загрязнение|Air pollution is a serious problem in big cities.
+emissions|ɪˈmɪʃnz|выбросы|Carbon emissions must be cut by half.
+renewable|rɪˈnjuːəbl|возобновляемый|Renewable energy is becoming cheaper.
+deforestation|diːˌfɒrɪˈsteɪʃn|вырубка лесов|Deforestation destroys animal habitats.
+habitat|ˈhæbɪtæt|среда обитания|Many species are losing their natural habitat.
+sustainable|səˈsteɪnəbl|устойчивый, экологичный|We need a more sustainable way of living.
+endangered|ɪnˈdeɪndʒəd|находящийся под угрозой исчезновения|Tigers are an endangered species.
+drought|draʊt|засуха|The drought ruined the harvest.
+conservation|ˌkɒnsəˈveɪʃn|охрана природы|Wildlife conservation needs more funding.
+fossil fuels|ˈfɒsl fjuːəlz|ископаемое топливо|Burning fossil fuels causes global warming.
+consumption|kənˈsʌmpʃn|потребление|Energy consumption rises every winter.
+mitigate|ˈmɪtɪɡeɪt|смягчать, уменьшать|Planting trees can mitigate climate change.
+biodiversity|ˌbaɪəʊdaɪˈvɜːsəti|биоразнообразие|Biodiversity is declining worldwide.
+contaminate|kənˈtæmɪneɪt|загрязнять, заражать|Factories contaminate rivers with chemicals.
+landfill|ˈlændfɪl|свалка, полигон отходов|Most plastic ends up in landfill.
+climate change|ˈklaɪmət tʃeɪndʒ|изменение климата
+global warming|ˌɡləʊbl ˈwɔːmɪŋ|глобальное потепление
+greenhouse effect|ˈɡriːnhaʊs ɪˌfekt|парниковый эффект
+greenhouse gas|ˌɡriːnhaʊs ˈɡæs|парниковый газ
+carbon footprint|ˌkɑːbən ˈfʊtprɪnt|углеродный след
+carbon dioxide|ˌkɑːbən daɪˈɒksaɪd|углекислый газ
+ozone layer|ˈəʊzəʊn ˌleɪə|озоновый слой
+atmosphere|ˈætməsfɪə|атмосфера
+environment|ɪnˈvaɪrənmənt|окружающая среда
+environmental|ɪnˌvaɪrənˈmentl|экологический
+ecosystem|ˈiːkəʊsɪstəm|экосистема
+species|ˈspiːʃiːz|вид (биологический)
+extinct|ɪkˈstɪŋkt|вымерший
+extinction|ɪkˈstɪŋkʃn|вымирание
+wildlife|ˈwaɪldlaɪf|дикая природа
+natural resources|ˌnætʃrəl rɪˈzɔːsɪz|природные ресурсы
+solar power|ˌsəʊlə ˈpaʊə|солнечная энергия
+wind farm|ˈwɪnd fɑːm|ветряная электростанция
+nuclear power|ˌnjuːkliə ˈpaʊə|атомная энергия
+hydroelectric|ˌhaɪdrəʊɪˈlektrɪk|гидроэлектрический
+alternative energy|ɔːlˌtɜːnətɪv ˈenədʒi|альтернативная энергия
+recycle|ˌriːˈsaɪkl|перерабатывать
+recycling|ˌriːˈsaɪklɪŋ|переработка отходов
+waste|weɪst|отходы; тратить впустую
+litter|ˈlɪtə|мусор; мусорить
+rubbish|ˈrʌbɪʃ|мусор
+plastic bag|ˌplæstɪk ˈbæɡ|пластиковый пакет
+packaging|ˈpækɪdʒɪŋ|упаковка
+disposable|dɪˈspəʊzəbl|одноразовый
+biodegradable|ˌbaɪəʊdɪˈɡreɪdəbl|биоразлагаемый
+toxic|ˈtɒksɪk|токсичный, ядовитый
+chemical|ˈkemɪkl|химическое вещество; химический
+pesticide|ˈpestɪsaɪd|пестицид
+fertiliser|ˈfɜːtəlaɪzə|удобрение
+organic|ɔːˈɡænɪk|органический
+smog|smɒɡ|смог
+exhaust fumes|ɪɡˈzɔːst fjuːmz|выхлопные газы
+air quality|ˈeə ˌkwɒləti|качество воздуха
+flood|flʌd|наводнение; затоплять
+earthquake|ˈɜːθkweɪk|землетрясение
+hurricane|ˈhʌrɪkən|ураган
+wildfire|ˈwaɪldfaɪə|лесной пожар
+natural disaster|ˌnætʃrəl dɪˈzɑːstə|стихийное бедствие
+famine|ˈfæmɪn|голод (массовый)
+desert|ˈdezət|пустыня
+desertification|dɪˌzɜːtɪfɪˈkeɪʃn|опустынивание
+rainforest|ˈreɪnfɒrɪst|тропический лес
+glacier|ˈɡlæsiə|ледник
+polar ice caps|ˌpəʊlər ˈaɪs kæps|полярные льды
+sea level|ˈsiː ˌlevl|уровень моря
+coastline|ˈkəʊstlaɪn|береговая линия
+erosion|ɪˈrəʊʒn|эрозия
+soil|sɔɪl|почва
+agriculture|ˈæɡrɪkʌltʃə|сельское хозяйство
+crop|krɒp|урожай, сельхозкультура
+livestock|ˈlaɪvstɒk|скот
+irrigation|ˌɪrɪˈɡeɪʃn|орошение
+fresh water|ˌfreʃ ˈwɔːtə|пресная вода
+water shortage|ˈwɔːtə ˌʃɔːtɪdʒ|нехватка воды
+scarce|skeəs|дефицитный, редкий
+scarcity|ˈskeəsəti|нехватка, дефицит
+deplete|dɪˈpliːt|истощать
+depletion|dɪˈpliːʃn|истощение
+exploit|ɪkˈsplɔɪt|эксплуатировать
+preserve|prɪˈzɜːv|сохранять
+protect|prəˈtekt|защищать
+protection|prəˈtekʃn|защита
+reserve|rɪˈzɜːv|заповедник; запас
+national park|ˌnæʃnəl ˈpɑːk|национальный парк
+eco-friendly|ˌiːkəʊ ˈfrendli|экологичный
+green|ɡriːn|зелёный; экологичный
+clean energy|ˌkliːn ˈenədʒi|чистая энергия
+energy efficient|ˈenədʒi ɪˌfɪʃnt|энергоэффективный
+emit|ɪˈmɪt|выделять, выбрасывать
+absorb|əbˈzɔːb|поглощать
+harmful|ˈhɑːmfl|вредный
+damage|ˈdæmɪdʒ|ущерб; повреждать
+destroy|dɪˈstrɔɪ|разрушать, уничтожать
+threaten|ˈθretn|угрожать
+threat|θret|угроза
+impact|ˈɪmpækt|влияние, воздействие
+consequence|ˈkɒnsɪkwəns|последствие
+reduce|rɪˈdjuːs|сокращать, уменьшать
+reuse|ˌriːˈjuːz|использовать повторно
+ban|bæn|запрещать; запрет
+regulation|ˌreɡjuˈleɪʃn|регулирование, правило
+environmentalist|ɪnˌvaɪrənˈmentəlɪst|эколог, защитник природы
+activist|ˈæktɪvɪst|активист
+campaign|kæmˈpeɪn|кампания
+awareness|əˈweənəs|осведомлённость
+raise awareness|ˌreɪz əˈweənəs|повышать осведомлённость
+vegetation|ˌvedʒəˈteɪʃn|растительность
+fauna|ˈfɔːnə|фауна
+flora|ˈflɔːrə|флора
+marine|məˈriːn|морской
+ocean|ˈəʊʃn|океан
+coral reef|ˈkɒrəl riːf|коралловый риф
+oil spill|ˈɔɪl spɪl|разлив нефти
+sewage|ˈsuːɪdʒ|сточные воды
+temperature|ˈtemprətʃə|температура
+weather|ˈweðə|погода
+climate|ˈklaɪmət|климат
+rainfall|ˈreɪnfɔːl|количество осадков
+humid|ˈhjuːmɪd|влажный
+tropical|ˈtrɒpɪkl|тропический
+season|ˈsiːzn|сезон, время года
+heatwave|ˈhiːtweɪv|волна жары
+storm|stɔːm|шторм, буря
+landscape|ˈlændskeɪp|ландшафт, пейзаж
+countryside|ˈkʌntrisaɪd|сельская местность
+rural|ˈrʊərəl|сельский
+urban|ˈɜːbən|городской
+population growth|ˌpɒpjuˈleɪʃn ɡrəʊθ|рост населения
+overpopulation|ˌəʊvəpɒpjuˈleɪʃn|перенаселение
+environmentally friendly|ɪnˌvaɪrənmentəli ˈfrendli|безвредный для природы
+renewable resources|rɪˌnjuːəbl rɪˈzɔːsɪz|возобновляемые ресурсы
+non-renewable|ˌnɒn rɪˈnjuːəbl|невозобновляемый
+generate|ˈdʒenəreɪt|производить, вырабатывать
+electricity|ɪˌlekˈtrɪsəti|электричество
+power station|ˈpaʊə ˌsteɪʃn|электростанция
+coal|kəʊl|уголь
+natural gas|ˌnætʃrəl ˈɡæs|природный газ
+petrol|ˈpetrəl|бензин
+electric vehicle|ɪˌlektrɪk ˈviːəkl|электромобиль
+public transport|ˌpʌblɪk ˈtrænspɔːt|общественный транспорт
+endangered species|ɪnˌdeɪndʒəd ˈspiːʃiːz|вымирающие виды
+poaching|ˈpəʊtʃɪŋ|браконьерство
+hunting|ˈhʌntɪŋ|охота
+zoo|zuː|зоопарк
+captivity|kæpˈtɪvəti|неволя
+ecological|ˌiːkəˈlɒdʒɪkl|экологический
+ecology|iˈkɒlədʒi|экология
+planet|ˈplænɪt|планета
+the Earth|ði ˈɜːθ|Земля
+greenery|ˈɡriːnəri|зелень, растительность
+cultivate|ˈkʌltɪveɪt|выращивать, возделывать
+harvest|ˈhɑːvɪst|урожай; собирать урожай
+genetically modified|dʒəˌnetɪkli ˈmɒdɪfaɪd|генетически модифицированный
+compost|ˈkɒmpɒst|компост
+# tech|Технологии
+innovation|ˌɪnəˈveɪʃn|инновация, нововведение|Innovation drives economic growth.
+device|dɪˈvaɪs|устройство|Teenagers spend hours on their devices.
+automation|ˌɔːtəˈmeɪʃn|автоматизация|Automation may replace many factory jobs.
+obsolete|ˈɒbsəliːt|устаревший|Old phones quickly become obsolete.
+breakthrough|ˈbreɪkθruː|прорыв|Scientists made a breakthrough in cancer research.
+cutting-edge|ˌkʌtɪŋ ˈedʒ|передовой, новейший|The lab uses cutting-edge equipment.
+privacy|ˈprɪvəsi|конфиденциальность, личная жизнь|Social media threatens our privacy.
+addictive|əˈdɪktɪv|вызывающий зависимость|Online games can be highly addictive.
+artificial intelligence|ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns|искусственный интеллект|Artificial intelligence is changing medicine.
+access|ˈækses|доступ|Not everyone has access to the internet.
+digital|ˈdɪdʒɪtl|цифровой|We live in a digital age.
+facilitate|fəˈsɪlɪteɪt|облегчать, способствовать|Technology facilitates communication.
+reliance|rɪˈlaɪəns|зависимость, опора|Our reliance on smartphones is growing.
+surveillance|sɜːˈveɪləns|наблюдение, слежка|Cameras provide constant surveillance.
+gadget|ˈɡædʒɪt|гаджет|He loves the latest gadgets.
+technology|tekˈnɒlədʒi|технология
+technological|ˌteknəˈlɒdʒɪkl|технологический
+computer|kəmˈpjuːtə|компьютер
+software|ˈsɒftweə|программное обеспечение
+hardware|ˈhɑːdweə|оборудование, железо
+application software|ˌæplɪˈkeɪʃn ˈsɒftweə|прикладная программа
+app|æp|приложение
+smartphone|ˈsmɑːtfəʊn|смартфон
+laptop|ˈlæptɒp|ноутбук
+tablet|ˈtæblət|планшет; таблетка
+internet|ˈɪntənet|интернет
+online|ˌɒnˈlaɪn|онлайн, в сети
+website|ˈwebsaɪt|сайт
+social media|ˌsəʊʃl ˈmiːdiə|социальные сети
+network|ˈnetwɜːk|сеть
+connection|kəˈnekʃn|соединение, связь
+wireless|ˈwaɪələs|беспроводной
+download|ˌdaʊnˈləʊd|скачивать
+upload|ˌʌpˈləʊd|загружать (в сеть)
+data|ˈdeɪtə|данные
+database|ˈdeɪtəbeɪs|база данных
+information|ˌɪnfəˈmeɪʃn|информация
+screen|skriːn|экран
+screen time|ˈskriːn taɪm|время у экрана
+keyboard|ˈkiːbɔːd|клавиатура
+password|ˈpɑːswɜːd|пароль
+security|sɪˈkjʊərəti|безопасность
+cybercrime|ˈsaɪbəkraɪm|киберпреступность
+hacker|ˈhækə|хакер
+virus|ˈvaɪrəs|вирус
+robot|ˈrəʊbɒt|робот
+robotics|rəʊˈbɒtɪks|робототехника
+machine|məˈʃiːn|машина, механизм
+engine|ˈendʒɪn|двигатель
+invention|ɪnˈvenʃn|изобретение
+invent|ɪnˈvent|изобретать
+inventor|ɪnˈventə|изобретатель
+discovery|dɪˈskʌvəri|открытие
+discover|dɪˈskʌvə|открывать, обнаруживать
+scientist|ˈsaɪəntɪst|учёный
+scientific|ˌsaɪənˈtɪfɪk|научный
+science|ˈsaɪəns|наука
+researcher|rɪˈsɜːtʃə|исследователь
+laboratory test|ləˈbɒrətri test|лабораторный анализ
+theory|ˈθɪəri|теория
+hypothesis|haɪˈpɒθəsɪs|гипотеза
+evidence|ˈevɪdəns|доказательство, данные
+prove|pruːv|доказывать
+proof|pruːf|доказательство
+develop|dɪˈveləp|разрабатывать; развивать
+development|dɪˈveləpmənt|развитие, разработка
+advance|ədˈvɑːns|прогресс; продвигаться
+advanced|ədˈvɑːnst|продвинутый, передовой
+progress|ˈprəʊɡres|прогресс
+modern|ˈmɒdn|современный
+state-of-the-art|ˌsteɪt əv ði ˈɑːt|самый современный
+high-tech|ˌhaɪ ˈtek|высокотехнологичный
+user-friendly|ˌjuːzə ˈfrendli|удобный для пользователя
+convenient|kənˈviːniənt|удобный
+convenience|kənˈviːniəns|удобство
+efficient|ɪˈfɪʃnt|эффективный
+efficiency|ɪˈfɪʃnsi|эффективность
+complex|ˈkɒmpleks|сложный
+sophisticated|səˈfɪstɪkeɪtɪd|сложный, изощрённый
+function|ˈfʌŋkʃn|функция; работать
+feature|ˈfiːtʃə|особенность, функция
+operate|ˈɒpəreɪt|управлять; работать
+install|ɪnˈstɔːl|устанавливать
+update|ˌʌpˈdeɪt|обновлять; обновление
+upgrade|ˌʌpˈɡreɪd|модернизировать
+malfunction|mælˈfʌŋkʃn|неисправность
+replace|rɪˈpleɪs|заменять
+store|stɔː|хранить; магазин
+storage|ˈstɔːrɪdʒ|хранение
+cloud computing|ˌklaʊd kəmˈpjuːtɪŋ|облачные вычисления
+algorithm|ˈælɡərɪðəm|алгоритм
+programming|ˈprəʊɡræmɪŋ|программирование
+coding|ˈkəʊdɪŋ|программирование, написание кода
+programmer|ˈprəʊɡræmə|программист
+virtual reality|ˌvɜːtʃuəl riˈæləti|виртуальная реальность
+artificial|ˌɑːtɪˈfɪʃl|искусственный
+satellite|ˈsætəlaɪt|спутник
+space exploration|ˌspeɪs ekspləˈreɪʃn|освоение космоса
+spacecraft|ˈspeɪskrɑːft|космический корабль
+astronaut|ˈæstrənɔːt|космонавт
+telescope|ˈtelɪskəʊp|телескоп
+microscope|ˈmaɪkrəskəʊp|микроскоп
+genetic|dʒəˈnetɪk|генетический
+genetic engineering|dʒəˌnetɪk endʒɪˈnɪərɪŋ|генная инженерия
+cloning|ˈkləʊnɪŋ|клонирование
+biotechnology|ˌbaɪəʊtekˈnɒlədʒi|биотехнология
+electronic|ɪˌlekˈtrɒnɪk|электронный
+electronics|ɪˌlekˈtrɒnɪks|электроника
+battery|ˈbætri|батарея, аккумулятор
+charge|tʃɑːdʒ|заряжать; плата
+communicate|kəˈmjuːnɪkeɪt|общаться, передавать
+communication|kəˌmjuːnɪˈkeɪʃn|общение, связь
+interact|ˌɪntərˈækt|взаимодействовать
+email|ˈiːmeɪl|электронная почта
+message|ˈmesɪdʒ|сообщение
+video call|ˈvɪdiəʊ kɔːl|видеозвонок
+search engine|ˈsɜːtʃ ˌendʒɪn|поисковая система
+browse|braʊz|просматривать (сайты)
+online shopping|ˌɒnlaɪn ˈʃɒpɪŋ|интернет-покупки
+e-commerce|ˈiː kɒmɜːs|электронная коммерция
+digital literacy|ˌdɪdʒɪtl ˈlɪtərəsi|цифровая грамотность
+tech-savvy|ˈtek sævi|разбирающийся в технике
+screen addiction|ˈskriːn əˌdɪkʃn|зависимость от экрана
+isolation|ˌaɪsəˈleɪʃn|изоляция, одиночество
+fake news|ˌfeɪk ˈnjuːz|фейковые новости
+misinformation|ˌmɪsɪnfəˈmeɪʃn|дезинформация
+personal data|ˌpɜːsənl ˈdeɪtə|персональные данные
+identity theft|aɪˈdentəti θeft|кража личных данных
+monitor|ˈmɒnɪtə|отслеживать; монитор
+track|træk|отслеживать
+manufacture|ˌmænjuˈfæktʃə|производить; производство
+mass production|ˌmæs prəˈdʌkʃn|массовое производство
+industrial|ɪnˈdʌstriəl|промышленный
+revolution|ˌrevəˈluːʃn|революция
+transform|trænsˈfɔːm|преобразовывать
+transformation|ˌtrænsfəˈmeɪʃn|преобразование
+revolutionise|ˌrevəˈluːʃənaɪz|совершить переворот
+precise|prɪˈsaɪs|точный
+accurate|ˈækjərət|точный
+measure|ˈmeʒə|измерять; мера
+calculate|ˈkælkjuleɪt|вычислять
+experimental|ɪkˌsperɪˈmentl|экспериментальный
+analyse|ˈænəlaɪz|анализировать
+analysis|əˈnæləsɪs|анализ
+innovative|ˈɪnəveɪtɪv|инновационный
+patent|ˈpætnt|патент
+prototype|ˈprəʊtətaɪp|прототип
+renewable technology|rɪˌnjuːəbl tekˈnɒlədʒi|технологии возобновляемой энергии
+driverless car|ˌdraɪvələs ˈkɑː|беспилотный автомобиль
+drone|drəʊn|дрон
+3D printing|ˌθriː diː ˈprɪntɪŋ|3D-печать
+nanotechnology|ˌnænəʊtekˈnɒlədʒi|нанотехнология
+mechanical|məˈkænɪkl|механический
+equipment|ɪˈkwɪpmənt|оборудование
+tool|tuːl|инструмент
+appliance|əˈplaɪəns|бытовой прибор
+# health|Здоровье
+obesity|əʊˈbiːsəti|ожирение|Childhood obesity is rising.
+sedentary|ˈsedntəri|сидячий, малоподвижный|A sedentary lifestyle harms your heart.
+nutrition|njuˈtrɪʃn|питание|Good nutrition is key to growth.
+epidemic|ˌepɪˈdemɪk|эпидемия|The country faced a flu epidemic.
+life expectancy|ˈlaɪf ɪkˌspektənsi|продолжительность жизни|Life expectancy has increased dramatically.
+prevention|prɪˈvenʃn|профилактика, предотвращение|Prevention is better than cure.
+diagnose|ˈdaɪəɡnəʊz|ставить диагноз|Doctors diagnosed the disease early.
+treatment|ˈtriːtmənt|лечение|The treatment was successful.
+mental health|ˌmentl ˈhelθ|психическое здоровье|Exams can affect students' mental health.
+well-being|ˈwel biːɪŋ|благополучие|Exercise improves overall well-being.
+chronic|ˈkrɒnɪk|хронический|He suffers from chronic back pain.
+vaccine|ˈvæksiːn|вакцина|The vaccine protects against measles.
+balanced diet|ˌbælənst ˈdaɪət|сбалансированное питание|A balanced diet includes fruit and vegetables.
+symptom|ˈsɪmptəm|симптом|Fever is a common symptom.
+healthcare|ˈhelθkeə|здравоохранение|Healthcare should be free for everyone.
+health|helθ|здоровье
+healthy|ˈhelθi|здоровый
+unhealthy|ʌnˈhelθi|нездоровый, вредный
+illness|ˈɪlnəs|болезнь
+disease|dɪˈziːz|заболевание
+infection|ɪnˈfekʃn|инфекция
+infectious|ɪnˈfekʃəs|инфекционный
+contagious|kənˈteɪdʒəs|заразный
+pandemic|pænˈdemɪk|пандемия
+immune system|ɪˈmjuːn ˌsɪstəm|иммунная система
+immunity|ɪˈmjuːnəti|иммунитет
+vaccination|ˌvæksɪˈneɪʃn|вакцинация
+cure|kjʊə|лечить, вылечить; лекарство
+heal|hiːl|заживать, исцелять
+recover|rɪˈkʌvə|выздоравливать
+recovery|rɪˈkʌvəri|выздоровление
+patient|ˈpeɪʃnt|пациент; терпеливый
+doctor|ˈdɒktə|врач
+nurse|nɜːs|медсестра
+surgeon|ˈsɜːdʒən|хирург
+surgery|ˈsɜːdʒəri|операция, хирургия
+operation|ˌɒpəˈreɪʃn|операция
+hospital|ˈhɒspɪtl|больница
+clinic|ˈklɪnɪk|клиника, поликлиника
+pharmacy|ˈfɑːməsi|аптека
+prescription|prɪˈskrɪpʃn|рецепт
+medication|ˌmedɪˈkeɪʃn|лекарства
+drug|drʌɡ|лекарство; наркотик
+pill|pɪl|таблетка
+side effect|ˈsaɪd ɪˌfekt|побочный эффект
+pain|peɪn|боль
+painful|ˈpeɪnfl|болезненный
+injury|ˈɪndʒəri|травма
+injure|ˈɪndʒə|травмировать
+wound|wuːnd|рана
+fever|ˈfiːvə|жар, температура
+cough|kɒf|кашель; кашлять
+headache|ˈhedeɪk|головная боль
+stress|stres|стресс
+stressful|ˈstresfl|напряжённый
+anxiety|æŋˈzaɪəti|тревожность
+depression|dɪˈpreʃn|депрессия
+insomnia|ɪnˈsɒmniə|бессонница
+fatigue|fəˈtiːɡ|усталость
+exhausted|ɪɡˈzɔːstɪd|измотанный
+exercise|ˈeksəsaɪz|упражнения; заниматься спортом
+physical activity|ˌfɪzɪkl ækˈtɪvəti|физическая активность
+fitness|ˈfɪtnəs|физическая форма
+work out|ˌwɜːk ˈaʊt|тренироваться
+gym|dʒɪm|спортзал
+diet|ˈdaɪət|диета, рацион
+nutritious|njuˈtrɪʃəs|питательный
+nutrient|ˈnjuːtriənt|питательное вещество
+vitamin|ˈvɪtəmɪn|витамин
+protein|ˈprəʊtiːn|белок
+calorie|ˈkæləri|калория
+junk food|ˈdʒʌŋk fuːd|вредная еда, фастфуд
+fast food|ˌfɑːst ˈfuːd|фастфуд
+overweight|ˌəʊvəˈweɪt|с лишним весом
+obese|əʊˈbiːs|страдающий ожирением
+lose weight|ˌluːz ˈweɪt|худеть
+gain weight|ˌɡeɪn ˈweɪt|набирать вес
+lifestyle|ˈlaɪfstaɪl|образ жизни
+habit|ˈhæbɪt|привычка
+addiction|əˈdɪkʃn|зависимость
+smoking|ˈsməʊkɪŋ|курение
+alcohol|ˈælkəhɒl|алкоголь
+heart disease|ˈhɑːt dɪˌziːz|болезнь сердца
+cancer|ˈkænsə|рак
+diabetes|ˌdaɪəˈbiːtiːz|диабет
+blood pressure|ˈblʌd ˌpreʃə|кровяное давление
+allergy|ˈælədʒi|аллергия
+disability|ˌdɪsəˈbɪləti|инвалидность, ограничение
+disabled|dɪsˈeɪbld|с инвалидностью
+elderly care|ˌeldəli ˈkeə|уход за пожилыми
+ageing|ˈeɪdʒɪŋ|старение
+lifespan|ˈlaɪfspæn|продолжительность жизни
+mortality|mɔːˈtæləti|смертность
+death rate|ˈdeθ reɪt|уровень смертности
+birth rate|ˈbɜːθ reɪt|рождаемость
+hygiene|ˈhaɪdʒiːn|гигиена
+sanitation|ˌsænɪˈteɪʃn|санитария
+check-up|ˈtʃek ʌp|медосмотр
+medical|ˈmedɪkl|медицинский
+health insurance|ˈhelθ ɪnˌʃʊərəns|медицинская страховка
+emergency|ɪˈmɜːdʒənsi|экстренный случай
+ambulance|ˈæmbjələns|скорая помощь
+first aid|ˌfɜːst ˈeɪd|первая помощь
+outbreak|ˈaʊtbreɪk|вспышка (болезни)
+spread|spred|распространяться; распространение
+transmit|trænzˈmɪt|передавать
+virus infection|ˈvaɪrəs ɪnˌfekʃn|вирусная инфекция
+bacteria|bækˈtɪəriə|бактерии
+germ|dʒɜːm|микроб
+antibiotic|ˌæntibaɪˈɒtɪk|антибиотик
+therapy|ˈθerəpi|терапия
+therapist|ˈθerəpɪst|терапевт, психотерапевт
+counselling|ˈkaʊnsəlɪŋ|консультирование (психологическое)
+relax|rɪˈlæks|расслабляться
+relaxation|ˌriːlækˈseɪʃn|расслабление, отдых
+sleep deprivation|ˈsliːp deprɪˌveɪʃn|недосып
+posture|ˈpɒstʃə|осанка
+muscle|ˈmʌsl|мышца
+bone|bəʊn|кость
+brain|breɪn|мозг
+heart|hɑːt|сердце
+lungs|lʌŋz|лёгкие
+blood|blʌd|кровь
+skin|skɪn|кожа
+organ|ˈɔːɡən|орган
+physical|ˈfɪzɪkl|физический
+mental|ˈmentl|психический, умственный
+emotional|ɪˈməʊʃənl|эмоциональный
+condition|kənˈdɪʃn|состояние; заболевание
+suffer from|ˈsʌfə frəm|страдать от
+risk|rɪsk|риск
+risk factor|ˈrɪsk ˌfæktə|фактор риска
+cause|kɔːz|причина; вызывать
+avoid|əˈvɔɪd|избегать
+benefit|ˈbenɪfɪt|польза; приносить пользу
+beneficial|ˌbenɪˈfɪʃl|полезный
+moderate|ˈmɒdərət|умеренный
+moderation|ˌmɒdəˈreɪʃn|умеренность
+public health|ˌpʌblɪk ˈhelθ|общественное здоровье
+health service|ˈhelθ ˌsɜːvɪs|служба здравоохранения
+medical staff|ˌmedɪkl ˈstɑːf|медперсонал
+remedy|ˈremədi|средство, лекарство
+herbal|ˈhɜːbl|травяной
+alternative medicine|ɔːlˌtɜːnətɪv ˈmedsn|альтернативная медицина
+# work|Работа и экономика
+employment|ɪmˈplɔɪmənt|занятость, работа|Employment rates fell during the crisis.
+unemployment|ˌʌnɪmˈplɔɪmənt|безработица|Youth unemployment is a major concern.
+salary|ˈsæləri|зарплата|She earns a high salary.
+promotion|prəˈməʊʃn|повышение (в должности)|He got a promotion after two years.
+colleague|ˈkɒliːɡ|коллега|My colleagues are very supportive.
+productivity|ˌprɒdʌkˈtɪvəti|производительность|Remote work can boost productivity.
+revenue|ˈrevənjuː|доход, выручка|The company's revenue doubled.
+recruit|rɪˈkruːt|нанимать, набирать|Firms recruit graduates every autumn.
+workload|ˈwɜːkləʊd|рабочая нагрузка|Teachers complain about their heavy workload.
+flexible|ˈfleksəbl|гибкий|Flexible hours suit working parents.
+income|ˈɪnkʌm|доход|Average income has risen.
+invest|ɪnˈvest|инвестировать, вкладывать|The government should invest in education.
+entrepreneur|ˌɒntrəprəˈnɜː|предприниматель|Young entrepreneurs start tech companies.
+retire|rɪˈtaɪə|выходить на пенсию|People now retire later.
+job satisfaction|ˌdʒɒb sætɪsˈfækʃn|удовлетворённость работой|Job satisfaction matters more than money.
+job|dʒɒb|работа, должность
+career|kəˈrɪə|карьера
+occupation|ˌɒkjuˈpeɪʃn|род занятий, профессия
+profession|prəˈfeʃn|профессия
+professional|prəˈfeʃənl|профессиональный; профессионал
+employer|ɪmˈplɔɪə|работодатель
+employee|ɪmˈplɔɪiː|сотрудник
+employ|ɪmˈplɔɪ|нанимать
+hire|ˈhaɪə|нанимать; брать напрокат
+fire|ˈfaɪə|увольнять; огонь
+dismiss|dɪsˈmɪs|увольнять; отклонять
+resign|rɪˈzaɪn|уходить в отставку, увольняться
+quit|kwɪt|бросать, увольняться
+redundant|rɪˈdʌndənt|сокращённый; лишний
+unemployed|ˌʌnɪmˈplɔɪd|безработный
+vacancy|ˈveɪkənsi|вакансия
+candidate|ˈkændɪdət|кандидат
+interview|ˈɪntəvjuː|собеседование; интервью
+CV|ˌsiː ˈviː|резюме
+experience|ɪkˈspɪəriəns|опыт
+qualified|ˈkwɒlɪfaɪd|квалифицированный
+skilled|skɪld|квалифицированный, умелый
+unskilled|ˌʌnˈskɪld|неквалифицированный
+manual work|ˌmænjuəl ˈwɜːk|физический труд
+white-collar|ˌwaɪt ˈkɒlə|офисный (о работнике)
+blue-collar|ˌbluː ˈkɒlə|рабочий (о профессии)
+full-time|ˌfʊl ˈtaɪm|полный рабочий день
+part-time|ˌpɑːt ˈtaɪm|неполный рабочий день
+freelance|ˈfriːlɑːns|внештатный, фриланс
+self-employed|ˌself ɪmˈplɔɪd|работающий на себя
+remote work|rɪˌməʊt ˈwɜːk|удалённая работа
+work-life balance|ˌwɜːk ˈlaɪf ˌbæləns|баланс работы и жизни
+overtime|ˈəʊvətaɪm|сверхурочная работа
+shift|ʃɪft|смена; сдвиг
+wage|weɪdʒ|заработная плата (почасовая)
+minimum wage|ˌmɪnɪməm ˈweɪdʒ|минимальная зарплата
+pay rise|ˈpeɪ raɪz|повышение зарплаты
+bonus|ˈbəʊnəs|премия
+pension|ˈpenʃn|пенсия
+benefits|ˈbenɪfɪts|льготы; пособия
+manager|ˈmænɪdʒə|менеджер, руководитель
+management|ˈmænɪdʒmənt|управление, руководство
+boss|bɒs|начальник
+supervisor|ˈsuːpəvaɪzə|руководитель, начальник
+staff member|ˈstɑːf ˌmembə|сотрудник
+workforce|ˈwɜːkfɔːs|рабочая сила
+labour|ˈleɪbə|труд; рабочая сила
+trade union|ˌtreɪd ˈjuːniən|профсоюз
+strike|straɪk|забастовка; бастовать
+workplace|ˈwɜːkpleɪs|рабочее место
+office|ˈɒfɪs|офис
+company|ˈkʌmpəni|компания
+firm|fɜːm|фирма; твёрдый
+business|ˈbɪznəs|бизнес, дело
+corporation|ˌkɔːpəˈreɪʃn|корпорация
+multinational|ˌmʌltiˈnæʃnəl|транснациональный
+small business|ˌsmɔːl ˈbɪznəs|малый бизнес
+start-up|ˈstɑːt ʌp|стартап
+industry|ˈɪndəstri|промышленность, отрасль
+sector|ˈsektə|сектор
+public sector|ˌpʌblɪk ˈsektə|госсектор
+private sector|ˌpraɪvət ˈsektə|частный сектор
+economy|ɪˈkɒnəmi|экономика
+economic|ˌiːkəˈnɒmɪk|экономический
+economical|ˌiːkəˈnɒmɪkl|экономный
+growth|ɡrəʊθ|рост
+recession|rɪˈseʃn|спад, рецессия
+inflation|ɪnˈfleɪʃn|инфляция
+interest rate|ˈɪntrəst reɪt|процентная ставка
+tax|tæks|налог
+taxpayer|ˈtækspeɪə|налогоплательщик
+budget|ˈbʌdʒɪt|бюджет
+finance|ˈfaɪnæns|финансы; финансировать
+financial|faɪˈnænʃl|финансовый
+fund|fʌnd|фонд; финансировать
+funding|ˈfʌndɪŋ|финансирование
+investment|ɪnˈvestmənt|инвестиция
+investor|ɪnˈvestə|инвестор
+profit|ˈprɒfɪt|прибыль
+profitable|ˈprɒfɪtəbl|прибыльный
+loss|lɒs|убыток, потеря
+debt|det|долг
+loan|ləʊn|кредит, заём
+bank account|ˈbæŋk əˌkaʊnt|банковский счёт
+savings|ˈseɪvɪŋz|сбережения
+expense|ɪkˈspens|расход, затрата
+expenditure|ɪkˈspendɪtʃə|расходы
+cost of living|ˌkɒst əv ˈlɪvɪŋ|стоимость жизни
+afford|əˈfɔːd|позволить себе
+affordable|əˈfɔːdəbl|доступный по цене
+wealth|welθ|богатство
+wealthy|ˈwelθi|богатый
+rich|rɪtʃ|богатый
+poor|pɔː|бедный
+market|ˈmɑːkɪt|рынок
+marketing|ˈmɑːkɪtɪŋ|маркетинг
+advertising|ˈædvətaɪzɪŋ|реклама
+brand|brænd|бренд
+product|ˈprɒdʌkt|продукт
+service|ˈsɜːvɪs|услуга, обслуживание
+customer|ˈkʌstəmə|клиент, покупатель
+client|ˈklaɪənt|клиент
+consumer|kənˈsjuːmə|потребитель
+supply|səˈplaɪ|предложение; поставлять
+demand|dɪˈmɑːnd|спрос; требовать
+price|praɪs|цена
+competition|ˌkɒmpəˈtɪʃn|конкуренция; соревнование
+competitor|kəmˈpetɪtə|конкурент
+trade|treɪd|торговля; торговать
+export|ˈekspɔːt|экспорт; экспортировать
+import|ˈɪmpɔːt|импорт; импортировать
+globalisation|ˌɡləʊbəlaɪˈzeɪʃn|глобализация
+outsource|ˈaʊtsɔːs|передавать на аутсорсинг
+contract|ˈkɒntrækt|контракт, договор
+negotiate|nɪˈɡəʊʃieɪt|вести переговоры
+deal|diːl|сделка; иметь дело
+meeting|ˈmiːtɪŋ|встреча, собрание
+presentation|ˌpreznˈteɪʃn|презентация
+project|ˈprɒdʒekt|проект
+task|tɑːsk|задача
+responsibility|rɪˌspɒnsəˈbɪləti|ответственность, обязанность
+responsible|rɪˈspɒnsəbl|ответственный
+duty|ˈdjuːti|обязанность, долг
+achieve|əˈtʃiːv|достигать
+goal|ɡəʊl|цель
+target|ˈtɑːɡɪt|цель, план
+ambition|æmˈbɪʃn|амбиция, стремление
+ambitious|æmˈbɪʃəs|амбициозный
+success|səkˈses|успех
+successful|səkˈsesfl|успешный
+failure|ˈfeɪljə|неудача, провал
+leadership|ˈliːdəʃɪp|лидерство
+leader|ˈliːdə|лидер
+motivation|ˌməʊtɪˈveɪʃn|мотивация
+incentive|ɪnˈsentɪv|стимул
+pressure|ˈpreʃə|давление
+burnout|ˈbɜːnaʊt|выгорание
+career ladder|kəˈrɪə ˌlædə|карьерная лестница
+job security|ˈdʒɒb sɪˌkjʊərəti|стабильность работы
+apprentice|əˈprentɪs|ученик, стажёр
+internship|ˈɪntɜːnʃɪp|стажировка
+trainee|ˌtreɪˈniː|стажёр
+training|ˈtreɪnɪŋ|обучение, тренировка
+colleague relationship|ˈkɒliːɡ rɪˌleɪʃnʃɪp|отношения с коллегами
+commute|kəˈmjuːt|ездить на работу; поездка
+retirement|rɪˈtaɪəmənt|выход на пенсию
+earn|ɜːn|зарабатывать
+earnings|ˈɜːnɪŋz|заработок
+spend|spend|тратить
+currency|ˈkʌrənsi|валюта
+cash|kæʃ|наличные
+credit card|ˈkredɪt kɑːd|кредитная карта
+purchase|ˈpɜːtʃəs|покупка; покупать
+sales|seɪlz|продажи
+turnover|ˈtɜːnəʊvə|оборот; текучесть кадров
+output|ˈaʊtpʊt|производство, выпуск
+GDP|ˌdʒiː diː ˈpiː|ВВП
+developing country|dɪˌveləpɪŋ ˈkʌntri|развивающаяся страна
+developed country|dɪˌveləpt ˈkʌntri|развитая страна
+# soc|Общество и преступность
+crime rate|ˈkraɪm reɪt|уровень преступности|The crime rate dropped last year.
+offender|əˈfendə|правонарушитель|Young offenders need education, not prison.
+punishment|ˈpʌnɪʃmənt|наказание|Harsh punishment does not prevent crime.
+rehabilitation|ˌriːəˌbɪlɪˈteɪʃn|реабилитация|Rehabilitation helps prisoners return to society.
+deter|dɪˈtɜː|удерживать, отпугивать|Cameras deter thieves.
+inequality|ˌɪnɪˈkwɒləti|неравенство|Income inequality is growing.
+poverty|ˈpɒvəti|бедность|Millions still live in poverty.
+urbanisation|ˌɜːbənaɪˈzeɪʃn|урбанизация|Urbanisation puts pressure on housing.
+diversity|daɪˈvɜːsəti|разнообразие|Cultural diversity enriches cities.
+community|kəˈmjuːnəti|сообщество, местные жители|Local communities should be involved.
+elderly|ˈeldəli|пожилые|The elderly need more care.
+generation|ˌdʒenəˈreɪʃn|поколение|The younger generation is more tolerant.
+welfare|ˈwelfeə|социальное обеспечение|Welfare spending has increased.
+immigration|ˌɪmɪˈɡreɪʃn|иммиграция|Immigration brings skilled workers.
+discrimination|dɪˌskrɪmɪˈneɪʃn|дискриминация|Discrimination at work is illegal.
+society|səˈsaɪəti|общество
+social|ˈsəʊʃl|социальный, общественный
+citizen|ˈsɪtɪzn|гражданин
+citizenship|ˈsɪtɪznʃɪp|гражданство
+population|ˌpɒpjuˈleɪʃn|население
+government|ˈɡʌvənmənt|правительство
+politics|ˈpɒlətɪks|политика
+political|pəˈlɪtɪkl|политический
+politician|ˌpɒləˈtɪʃn|политик
+policy|ˈpɒləsi|политика, курс
+election|ɪˈlekʃn|выборы
+vote|vəʊt|голосовать; голос
+democracy|dɪˈmɒkrəsi|демократия
+democratic|ˌdeməˈkrætɪk|демократический
+authority|ɔːˈθɒrəti|власть, орган власти
+authorities|ɔːˈθɒrətiz|власти
+parliament|ˈpɑːləmənt|парламент
+minister|ˈmɪnɪstə|министр
+president|ˈprezɪdənt|президент
+local council|ˌləʊkl ˈkaʊnsl|местный совет
+legislation|ˌledʒɪsˈleɪʃn|законодательство
+legal|ˈliːɡl|законный, юридический
+illegal|ɪˈliːɡl|незаконный
+court|kɔːt|суд
+judge|dʒʌdʒ|судья; судить
+jury|ˈdʒʊəri|присяжные
+lawyer|ˈlɔːjə|юрист, адвокат
+trial|ˈtraɪəl|судебный процесс; испытание
+sentence|ˈsentəns|приговор; предложение
+prison|ˈprɪzn|тюрьма
+prisoner|ˈprɪznə|заключённый
+jail|dʒeɪl|тюрьма
+fine|faɪn|штраф; хороший
+crime|kraɪm|преступление
+criminal|ˈkrɪmɪnl|преступник; уголовный
+commit a crime|kəˌmɪt ə ˈkraɪm|совершить преступление
+theft|θeft|кража
+thief|θiːf|вор
+robbery|ˈrɒbəri|ограбление
+burglary|ˈbɜːɡləri|кража со взломом
+violence|ˈvaɪələns|насилие
+violent|ˈvaɪələnt|жестокий, насильственный
+murder|ˈmɜːdə|убийство
+victim|ˈvɪktɪm|жертва
+witness|ˈwɪtnəs|свидетель
+police|pəˈliːs|полиция
+police officer|pəˈliːs ˌɒfɪsə|полицейский
+arrest|əˈrest|арестовывать; арест
+investigate|ɪnˈvestɪɡeɪt|расследовать
+investigation|ɪnˌvestɪˈɡeɪʃn|расследование
+guilty|ˈɡɪlti|виновный
+innocent|ˈɪnəsnt|невиновный
+justice|ˈdʒʌstɪs|справедливость, правосудие
+fair|feə|справедливый
+unfair|ˌʌnˈfeə|несправедливый
+equality|iˈkwɒləti|равенство
+equal|ˈiːkwəl|равный
+gender|ˈdʒendə|пол, гендер
+gender equality|ˈdʒendər iˌkwɒləti|гендерное равенство
+human rights|ˌhjuːmən ˈraɪts|права человека
+freedom|ˈfriːdəm|свобода
+freedom of speech|ˌfriːdəm əv ˈspiːtʃ|свобода слова
+minority|maɪˈnɒrəti|меньшинство
+majority|məˈdʒɒrəti|большинство
+racism|ˈreɪsɪzəm|расизм
+prejudice|ˈpredʒudɪs|предубеждение
+stereotype|ˈsteriətaɪp|стереотип
+tolerance|ˈtɒlərəns|терпимость
+tolerant|ˈtɒlərənt|терпимый
+respect|rɪˈspekt|уважение; уважать
+tradition|trəˈdɪʃn|традиция
+traditional|trəˈdɪʃənl|традиционный
+custom|ˈkʌstəm|обычай
+culture|ˈkʌltʃə|культура
+cultural|ˈkʌltʃərəl|культурный
+identity|aɪˈdentəti|идентичность, личность
+religion|rɪˈlɪdʒən|религия
+religious|rɪˈlɪdʒəs|религиозный
+belief|bɪˈliːf|убеждение, вера
+value|ˈvæljuː|ценность; ценить
+moral|ˈmɒrəl|моральный
+ethical|ˈeθɪkl|этичный
+migrant|ˈmaɪɡrənt|мигрант
+immigrant|ˈɪmɪɡrənt|иммигрант
+emigrate|ˈemɪɡreɪt|эмигрировать
+refugee|ˌrefjuˈdʒiː|беженец
+integration|ˌɪntɪˈɡreɪʃn|интеграция
+homeless|ˈhəʊmləs|бездомный
+homelessness|ˈhəʊmləsnəs|бездомность
+charity|ˈtʃærəti|благотворительность
+volunteer|ˌvɒlənˈtɪə|волонтёр; вызваться
+donate|dəʊˈneɪt|жертвовать
+donation|dəʊˈneɪʃn|пожертвование
+social problem|ˌsəʊʃl ˈprɒbləm|социальная проблема
+social class|ˌsəʊʃl ˈklɑːs|социальный класс
+middle class|ˌmɪdl ˈklɑːs|средний класс
+working class|ˌwɜːkɪŋ ˈklɑːs|рабочий класс
+standard of living|ˌstændəd əv ˈlɪvɪŋ|уровень жизни
+quality of life|ˌkwɒləti əv ˈlaɪf|качество жизни
+public services|ˌpʌblɪk ˈsɜːvɪsɪz|госуслуги
+infrastructure|ˈɪnfrəstrʌktʃə|инфраструктура
+taxation|tækˈseɪʃn|налогообложение
+corruption|kəˈrʌpʃn|коррупция
+protest|ˈprəʊtest|протест; протестовать
+demonstration|ˌdemənˈstreɪʃn|демонстрация, митинг
+conflict|ˈkɒnflɪkt|конфликт
+war|wɔː|война
+peace|piːs|мир
+army|ˈɑːmi|армия
+military|ˈmɪlətri|военный
+security forces|sɪˈkjʊərəti ˌfɔːsɪz|силовые структуры
+terrorism|ˈterərɪzəm|терроризм
+law enforcement|ˈlɔː ɪnˌfɔːsmənt|правоохранительные органы
+enforce|ɪnˈfɔːs|обеспечивать соблюдение
+obey|əˈbeɪ|подчиняться, соблюдать
+break the law|ˌbreɪk ðə ˈlɔː|нарушать закон
+juvenile delinquency|ˌdʒuːvənaɪl dɪˈlɪŋkwənsi|преступность несовершеннолетних
+reoffend|ˌriːəˈfend|совершить повторное преступление
+capital punishment|ˌkæpɪtl ˈpʌnɪʃmənt|смертная казнь
+community service|kəˌmjuːnəti ˈsɜːvɪs|общественные работы
+gang|ɡæŋ|банда
+drug abuse|ˈdrʌɡ əˌbjuːs|злоупотребление наркотиками
+ageing population|ˌeɪdʒɪŋ pɒpjuˈleɪʃn|стареющее население
+nuclear family|ˌnjuːkliə ˈfæməli|нуклеарная семья
+extended family|ɪkˌstendɪd ˈfæməli|большая семья
+single parent|ˌsɪŋɡl ˈpeərənt|родитель-одиночка
+childcare|ˈtʃaɪldkeə|уход за детьми
+role model|ˈrəʊl ˌmɒdl|образец для подражания
+peer pressure|ˈpɪə ˌpreʃə|давление сверстников
+youth|juːθ|молодёжь; юность
+adolescent|ˌædəˈlesnt|подросток
+teenager|ˈtiːneɪdʒə|подросток
+adult|ˈædʌlt|взрослый
+senior citizen|ˌsiːniə ˈsɪtɪzn|пенсионер
+privilege|ˈprɪvəlɪdʒ|привилегия
+opportunity|ˌɒpəˈtjuːnəti|возможность
+access to|ˈækses tə|доступ к
+# task1|Writing Task 1
+increase|ɪnˈkriːs|увеличиваться, расти|Sales increased steadily.
+decline|dɪˈklaɪn|снижаться|The number of visitors declined.
+fluctuate|ˈflʌktʃueɪt|колебаться|Prices fluctuated throughout the year.
+peak|piːk|достигать пика|Sales peaked in July.
+plummet|ˈplʌmɪt|резко падать|Profits plummeted in 2020.
+surge|sɜːdʒ|резкий рост, скачок|There was a surge in demand.
+steadily|ˈstedəli|равномерно, стабильно|The population grew steadily.
+gradually|ˈɡrædʒuəli|постепенно|Unemployment fell gradually.
+significantly|sɪɡˈnɪfɪkəntli|значительно|Costs rose significantly.
+slightly|ˈslaɪtli|немного, слегка|The figure dropped slightly.
+remain stable|rɪˌmeɪn ˈsteɪbl|оставаться стабильным|The rate remained stable at 5%.
+proportion|prəˈpɔːʃn|доля|A large proportion of students use buses.
+respectively|rɪˈspektɪvli|соответственно|The figures were 20% and 30% respectively.
+overall|ˌəʊvərˈɔːl|в целом|Overall, sales went up.
+account for|əˈkaʊnt fə|составлять (долю)|Cars account for 40% of journeys.
+rise|raɪz|расти; рост
+fall|fɔːl|падать; падение
+drop|drɒp|снижаться; снижение
+grow|ɡrəʊ|расти
+go up|ˌɡəʊ ˈʌp|повышаться
+go down|ˌɡəʊ ˈdaʊn|понижаться
+climb|klaɪm|подниматься
+soar|sɔː|взлетать, резко расти
+rocket|ˈrɒkɪt|стремительно расти
+dip|dɪp|небольшой спад
+plunge|plʌndʒ|резко падать
+slump|slʌmp|резкий спад
+level off|ˌlevl ˈɒf|выравниваться
+stabilise|ˈsteɪbəlaɪz|стабилизироваться
+plateau|ˈplætəʊ|плато; выйти на плато
+remain constant|rɪˌmeɪn ˈkɒnstənt|оставаться неизменным
+stay the same|ˌsteɪ ðə ˈseɪm|оставаться прежним
+double|ˈdʌbl|удваиваться
+triple|ˈtrɪpl|утраиваться
+halve|hɑːv|сокращаться вдвое
+reach|riːtʃ|достигать
+hit a high|ˌhɪt ə ˈhaɪ|достигать максимума
+low point|ˈləʊ pɔɪnt|минимум
+dramatically|drəˈmætɪkli|резко, кардинально
+sharply|ˈʃɑːpli|резко
+rapidly|ˈræpɪdli|быстро
+steeply|ˈstiːpli|круто
+substantially|səbˈstænʃəli|существенно
+considerably|kənˈsɪdərəbli|значительно
+marginally|ˈmɑːdʒɪnəli|незначительно
+moderately|ˈmɒdərətli|умеренно
+consistently|kənˈsɪstəntli|последовательно, неизменно
+noticeably|ˈnəʊtɪsəbli|заметно
+dramatic|drəˈmætɪk|резкий
+sharp|ʃɑːp|резкий
+gradual|ˈɡrædʒuəl|постепенный
+steady|ˈstedi|устойчивый
+slight|slaɪt|небольшой
+significant|sɪɡˈnɪfɪkənt|значительный
+upward trend|ˌʌpwəd ˈtrend|восходящая тенденция
+downward trend|ˌdaʊnwəd ˈtrend|нисходящая тенденция
+trend|trend|тенденция
+figure|ˈfɪɡə|цифра, показатель
+percentage|pəˈsentɪdʒ|процент, доля
+per cent|pə ˈsent|процент
+majority of|məˈdʒɒrəti əv|большинство
+minority of|maɪˈnɒrəti əv|меньшинство
+quarter|ˈkwɔːtə|четверть
+third|θɜːd|треть
+half|hɑːf|половина
+approximately|əˈprɒksɪmətli|приблизительно
+roughly|ˈrʌfli|примерно
+just under|ˌdʒʌst ˈʌndə|чуть меньше
+just over|ˌdʒʌst ˈəʊvə|чуть больше
+nearly|ˈnɪəli|почти
+compared to|kəmˈpeəd tə|по сравнению с
+comparison|kəmˈpærɪsn|сравнение
+compare|kəmˈpeə|сравнивать
+in comparison with|ɪn kəmˈpærɪsn wɪð|в сравнении с
+contrast|ˈkɒntrɑːst|контраст; противопоставлять
+similarly|ˈsɪmələli|аналогично
+the same as|ðə ˈseɪm əz|такой же, как
+differ|ˈdɪfə|отличаться
+difference|ˈdɪfrəns|разница
+gap|ɡæp|разрыв, разница
+chart|tʃɑːt|диаграмма
+bar chart|ˈbɑː tʃɑːt|столбчатая диаграмма
+pie chart|ˈpaɪ tʃɑːt|круговая диаграмма
+line graph|ˈlaɪn ɡrɑːf|линейный график
+table|ˈteɪbl|таблица
+diagram|ˈdaɪəɡræm|схема, диаграмма
+process|ˈprəʊses|процесс
+stage|steɪdʒ|этап, стадия
+cycle|ˈsaɪkl|цикл
+map|mæp|карта
+illustrate|ˈɪləstreɪt|иллюстрировать
+depict|dɪˈpɪkt|изображать
+represent|ˌreprɪˈzent|представлять, отображать
+period|ˈpɪəriəd|период
+decade|ˈdekeɪd|десятилетие
+century|ˈsentʃəri|век
+annual|ˈænjuəl|ежегодный
+monthly|ˈmʌnθli|ежемесячный
+throughout|θruːˈaʊt|на протяжении
+followed by|ˈfɒləʊd baɪ|за которым последовал
+subsequently|ˈsʌbsɪkwəntli|впоследствии
+initially|ɪˈnɪʃəli|изначально
+eventually|ɪˈventʃuəli|в итоге
+by contrast|baɪ ˈkɒntrɑːst|напротив
+the highest|ðə ˈhaɪɪst|самый высокий
+the lowest|ðə ˈləʊɪst|самый низкий
+outnumber|ˌaʊtˈnʌmbə|превосходить числом
+exceed|ɪkˈsiːd|превышать
+make up|ˌmeɪk ˈʌp|составлять
+constitute|ˈkɒnstɪtjuːt|составлять
+comprise|kəmˈpraɪz|включать, состоять из
+# link|Связки для эссе
+however|haʊˈevə|однако|However, there are some drawbacks.
+moreover|mɔːrˈəʊvə|более того|Moreover, it saves time.
+consequently|ˈkɒnsɪkwəntli|следовательно|Consequently, prices rose.
+whereas|weərˈæz|тогда как|Men prefer football, whereas women prefer tennis.
+nevertheless|ˌnevəðəˈles|тем не менее|It was raining; nevertheless, we went out.
+furthermore|ˌfɜːðəˈmɔː|кроме того|Furthermore, the plan is cheap.
+therefore|ˈðeəfɔː|поэтому, следовательно|Therefore, the government should act.
+in contrast|ɪn ˈkɒntrɑːst|напротив, в отличие от этого|In contrast, rural areas grew slowly.
+despite|dɪˈspaɪt|несмотря на|Despite the cost, many people buy cars.
+although|ɔːlˈðəʊ|хотя|Although it is expensive, it is worth it.
+for instance|fər ˈɪnstəns|например|For instance, Japan has an ageing population.
+as a result|əz ə rɪˈzʌlt|в результате|As a result, crime fell.
+in addition|ɪn əˈdɪʃn|вдобавок, кроме того|In addition, it reduces stress.
+to sum up|tə ˈsʌm ʌp|подводя итог|To sum up, both views have merit.
+on the other hand|ɒn ði ˈʌðə hænd|с другой стороны|On the other hand, it can be risky.
+in conclusion|ɪn kənˈkluːʒn|в заключение
+firstly|ˈfɜːstli|во-первых
+secondly|ˈsekəndli|во-вторых
+finally|ˈfaɪnəli|наконец
+lastly|ˈlɑːstli|в последнюю очередь
+to begin with|tə bɪˈɡɪn wɪð|начнём с того, что
+in other words|ɪn ˈʌðə wɜːdz|другими словами
+that is to say|ˌðæt ɪz tə ˈseɪ|то есть
+such as|ˈsʌtʃ əz|такой как
+for example|fər ɪɡˈzɑːmpl|например
+in particular|ɪn pəˈtɪkjələ|в частности
+particularly|pəˈtɪkjələli|особенно
+especially|ɪˈspeʃəli|особенно
+notably|ˈnəʊtəbli|в особенности
+in fact|ɪn ˈfækt|на самом деле
+indeed|ɪnˈdiːd|действительно
+actually|ˈæktʃuəli|на самом деле
+obviously|ˈɒbviəsli|очевидно
+clearly|ˈklɪəli|очевидно, ясно
+undoubtedly|ʌnˈdaʊtɪdli|несомненно
+certainly|ˈsɜːtnli|безусловно
+admittedly|ədˈmɪtɪdli|по общему признанию, надо признать
+arguably|ˈɑːɡjuəbli|возможно, можно утверждать
+apparently|əˈpærəntli|по-видимому
+presumably|prɪˈzjuːməbli|предположительно
+generally|ˈdʒenrəli|в целом, обычно
+in general|ɪn ˈdʒenrəl|в общем
+on the whole|ˌɒn ðə ˈhəʊl|в целом
+as a rule|əz ə ˈruːl|как правило
+usually|ˈjuːʒuəli|обычно
+mostly|ˈməʊstli|в основном
+mainly|ˈmeɪnli|главным образом
+largely|ˈlɑːdʒli|во многом
+partly|ˈpɑːtli|отчасти
+to some extent|tə ˌsʌm ɪkˈstent|в некоторой степени
+in addition to|ɪn əˈdɪʃn tə|в дополнение к
+besides|bɪˈsaɪdz|кроме того
+also|ˈɔːlsəʊ|также
+as well as|əz ˈwel əz|а также
+not only... but also|nɒt ˈəʊnli bət ˈɔːlsəʊ|не только... но и
+likewise|ˈlaɪkwaɪz|подобным образом
+yet|jet|однако; ещё
+still|stɪl|всё же; всё ещё
+even so|ˈiːvn səʊ|и всё же
+in spite of|ɪn ˈspaɪt əv|несмотря на
+even though|ˌiːvn ˈðəʊ|даже если, хотя
+while|waɪl|в то время как
+on the contrary|ɒn ðə ˈkɒntrəri|наоборот
+instead|ɪnˈsted|вместо этого
+otherwise|ˈʌðəwaɪz|иначе
+unless|ənˈles|если не
+provided that|prəˈvaɪdɪd ðət|при условии, что
+as long as|əz ˈlɒŋ əz|пока, при условии что
+in case|ɪn ˈkeɪs|на случай если
+because of|bɪˈkɒz əv|из-за
+due to|ˈdjuː tə|из-за, благодаря
+owing to|ˈəʊɪŋ tə|вследствие
+thanks to|ˈθæŋks tə|благодаря
+since|sɪns|так как; с тех пор
+as a consequence|əz ə ˈkɒnsɪkwəns|как следствие
+hence|hens|следовательно
+thus|ðʌs|таким образом
+accordingly|əˈkɔːdɪŋli|соответственно
+for this reason|fə ˌðɪs ˈriːzn|по этой причине
+so that|ˈsəʊ ðət|чтобы
+in order to|ɪn ˈɔːdə tə|для того чтобы
+with regard to|wɪð rɪˈɡɑːd tə|что касается
+regarding|rɪˈɡɑːdɪŋ|относительно
+as for|ˈæz fə|что касается
+in terms of|ɪn ˈtɜːmz əv|с точки зрения
+from my perspective|frəm maɪ pəˈspektɪv|с моей точки зрения
+in my opinion|ɪn maɪ əˈpɪnjən|по моему мнению
+personally|ˈpɜːsənəli|лично я
+it is widely believed|ɪt ɪz ˌwaɪdli bɪˈliːvd|широко распространено мнение
+meanwhile|ˈmiːnwaɪl|тем временем
+afterwards|ˈɑːftəwədz|впоследствии
+previously|ˈpriːviəsli|ранее
+currently|ˈkʌrəntli|в настоящее время
+nowadays|ˈnaʊədeɪz|в наше время
+recently|ˈriːsntli|недавно
+lately|ˈleɪtli|в последнее время
+in the long run|ɪn ðə ˈlɒŋ rʌn|в долгосрочной перспективе
+in the short term|ɪn ðə ˈʃɔːt tɜːm|в краткосрочной перспективе
+ultimately|ˈʌltɪmətli|в конечном счёте
+essentially|ɪˈsenʃəli|по существу
+basically|ˈbeɪsɪkli|в основном, по сути
+relatively|ˈrelətɪvli|относительно
+increasingly|ɪnˈkriːsɪŋli|всё больше
+extremely|ɪkˈstriːmli|чрезвычайно
+highly|ˈhaɪli|весьма, высоко
+rather|ˈrɑːðə|довольно; скорее
+fairly|ˈfeəli|довольно
+quite|kwaɪt|довольно; вполне
+hardly|ˈhɑːdli|едва ли
+rarely|ˈreəli|редко
+seldom|ˈseldəm|редко
+frequently|ˈfriːkwəntli|часто
+occasionally|əˈkeɪʒnəli|иногда
+regularly|ˈreɡjələli|регулярно
+constantly|ˈkɒnstəntli|постоянно
+immediately|ɪˈmiːdiətli|немедленно
+directly|dəˈrektli|непосредственно
+simply|ˈsɪmpli|просто
+merely|ˈmɪəli|всего лишь
+entirely|ɪnˈtaɪəli|полностью
+completely|kəmˈpliːtli|полностью
+absolutely|ˈæbsəluːtli|абсолютно
+definitely|ˈdefɪnətli|определённо
+probably|ˈprɒbəbli|вероятно
+possibly|ˈpɒsəbli|возможно
+perhaps|pəˈhæps|возможно
+unfortunately|ʌnˈfɔːtʃənətli|к сожалению
+fortunately|ˈfɔːtʃənətli|к счастью
+surprisingly|səˈpraɪzɪŋli|удивительно
+interestingly|ˈɪntrəstɪŋli|интересно, что
+# verbs|Основные глаголы
+accept|əkˈsept|принимать, соглашаться
+accompany|əˈkʌmpəni|сопровождать
+accuse|əˈkjuːz|обвинять
+add|æd|добавлять
+admire|ədˈmaɪə|восхищаться
+admit|ədˈmɪt|признавать; впускать
+adopt|əˈdɒpt|принимать; усыновлять
+advise|ədˈvaɪz|советовать
+agree|əˈɡriː|соглашаться
+aim|eɪm|стремиться; цель
+allow|əˈlaʊ|позволять
+announce|əˈnaʊns|объявлять
+annoy|əˈnɔɪ|раздражать
+appear|əˈpɪə|появляться; казаться
+appreciate|əˈpriːʃieɪt|ценить
+approve|əˈpruːv|одобрять
+argue|ˈɑːɡjuː|спорить; утверждать
+arrange|əˈreɪndʒ|организовывать, устраивать
+arrive|əˈraɪv|прибывать
+attach|əˈtætʃ|прикреплять
+attack|əˈtæk|нападать
+attempt|əˈtempt|пытаться; попытка
+attend|əˈtend|посещать
+attract|əˈtrækt|привлекать
+avoid doing|əˈvɔɪd ˈduːɪŋ|избегать (делать)
+bear|beə|выносить, терпеть
+beat|biːt|побеждать; бить
+become|bɪˈkʌm|становиться
+beg|beɡ|умолять
+behave|bɪˈheɪv|вести себя
+believe|bɪˈliːv|верить, считать
+belong|bɪˈlɒŋ|принадлежать
+blame|bleɪm|винить
+borrow|ˈbɒrəʊ|брать взаймы
+bother|ˈbɒðə|беспокоить
+breathe|briːð|дышать
+bring|brɪŋ|приносить
+build|bɪld|строить
+burn|bɜːn|гореть, жечь
+care|keə|заботиться
+carry|ˈkæri|нести
+catch|kætʃ|ловить
+celebrate|ˈselɪbreɪt|праздновать
+change|tʃeɪndʒ|менять(ся)
+choose|tʃuːz|выбирать
+claim|kleɪm|утверждать; требовать
+collect|kəˈlekt|собирать
+combine|kəmˈbaɪn|сочетать
+complain|kəmˈpleɪn|жаловаться
+complete|kəmˈpliːt|завершать; полный
+concern|kənˈsɜːn|касаться; беспокойство
+confirm|kənˈfɜːm|подтверждать
+confuse|kənˈfjuːz|запутывать
+connect|kəˈnekt|соединять
+consider|kənˈsɪdə|рассматривать, считать
+contain|kənˈteɪn|содержать
+continue|kənˈtɪnjuː|продолжать
+control|kənˈtrəʊl|контролировать
+convince|kənˈvɪns|убеждать
+cope|kəʊp|справляться
+correct|kəˈrekt|исправлять; правильный
+cover|ˈkʌvə|покрывать; освещать
+create|kriˈeɪt|создавать
+cross|krɒs|пересекать
+decide|dɪˈsaɪd|решать
+decrease|dɪˈkriːs|уменьшаться
+defend|dɪˈfend|защищать
+delay|dɪˈleɪ|задерживать; задержка
+deliver|dɪˈlɪvə|доставлять
+deny|dɪˈnaɪ|отрицать
+depend|dɪˈpend|зависеть
+describe|dɪˈskraɪb|описывать
+deserve|dɪˈzɜːv|заслуживать
+design|dɪˈzaɪn|проектировать; дизайн
+determine|dɪˈtɜːmɪn|определять
+disagree|ˌdɪsəˈɡriː|не соглашаться
+disappear|ˌdɪsəˈpɪə|исчезать
+discuss|dɪˈskʌs|обсуждать
+divide|dɪˈvaɪd|делить
+earn money|ˌɜːn ˈmʌni|зарабатывать деньги
+emphasise|ˈemfəsaɪz|подчёркивать
+enable|ɪˈneɪbl|давать возможность
+enjoy|ɪnˈdʒɔɪ|наслаждаться
+ensure|ɪnˈʃʊə|обеспечивать, гарантировать
+enter|ˈentə|входить
+escape|ɪˈskeɪp|сбегать
+establish|ɪˈstæblɪʃ|основывать, устанавливать
+estimate|ˈestɪmeɪt|оценивать (примерно)
+examine|ɪɡˈzæmɪn|исследовать, осматривать
+exist|ɪɡˈzɪst|существовать
+expand|ɪkˈspænd|расширять(ся)
+expect|ɪkˈspekt|ожидать
+explain|ɪkˈspleɪn|объяснять
+explore|ɪkˈsplɔː|исследовать
+express|ɪkˈspres|выражать
+fill|fɪl|наполнять
+find out|ˌfaɪnd ˈaʊt|выяснять
+focus|ˈfəʊkəs|сосредотачиваться
+follow|ˈfɒləʊ|следовать
+force|fɔːs|заставлять; сила
+forgive|fəˈɡɪv|прощать
+gain|ɡeɪn|получать, приобретать
+gather|ˈɡæðə|собирать(ся)
+guarantee|ˌɡærənˈtiː|гарантировать
+handle|ˈhændl|справляться
+happen|ˈhæpən|происходить
+hate|heɪt|ненавидеть
+hesitate|ˈhezɪteɪt|колебаться
+hide|haɪd|прятать(ся)
+hold|həʊld|держать; проводить
+hope|həʊp|надеяться
+ignore|ɪɡˈnɔː|игнорировать
+imagine|ɪˈmædʒɪn|представлять
+improve|ɪmˈpruːv|улучшать
+include|ɪnˈkluːd|включать
+indicate|ˈɪndɪkeɪt|указывать
+influence|ˈɪnfluəns|влиять; влияние
+inform|ɪnˈfɔːm|сообщать
+insist|ɪnˈsɪst|настаивать
+intend|ɪnˈtend|намереваться
+introduce|ˌɪntrəˈdjuːs|вводить; представлять
+involve|ɪnˈvɒlv|вовлекать, включать
+join|dʒɔɪn|присоединяться
+keep|kiːp|хранить; продолжать
+lack|læk|не хватать; нехватка
+lead|liːd|вести
+lend|lend|давать взаймы
+limit|ˈlɪmɪt|ограничивать; предел
+look forward to|ˌlʊk ˈfɔːwəd tə|с нетерпением ждать
+maintain|meɪnˈteɪn|поддерживать; утверждать
+manage|ˈmænɪdʒ|справляться; управлять
+matter|ˈmætə|иметь значение
+mention|ˈmenʃn|упоминать
+mind|maɪnd|возражать; разум
+miss|mɪs|скучать; пропускать
+notice|ˈnəʊtɪs|замечать
+obtain|əbˈteɪn|получать
+occur|əˈkɜː|происходить
+offer|ˈɒfə|предлагать
+oppose|əˈpəʊz|выступать против
+organise|ˈɔːɡənaɪz|организовывать
+own|əʊn|владеть; собственный
+participate|pɑːˈtɪsɪpeɪt|участвовать
+persuade|pəˈsweɪd|убеждать
+plan|plæn|планировать
+predict|prɪˈdɪkt|предсказывать
+prefer|prɪˈfɜː|предпочитать
+prepare|prɪˈpeə|готовить(ся)
+present|prɪˈzent|представлять
+pretend|prɪˈtend|притворяться
+prevent|prɪˈvent|предотвращать
+produce|prəˈdjuːs|производить
+promise|ˈprɒmɪs|обещать
+promote|prəˈməʊt|продвигать
+propose|prəˈpəʊz|предлагать
+provide|prəˈvaɪd|обеспечивать, предоставлять
+publish|ˈpʌblɪʃ|публиковать
+raise|reɪz|поднимать; растить
+realise|ˈrɪəlaɪz|осознавать
+receive|rɪˈsiːv|получать
+recognise|ˈrekəɡnaɪz|узнавать, признавать
+recommend|ˌrekəˈmend|рекомендовать
+refuse|rɪˈfjuːz|отказываться
+regret|rɪˈɡret|сожалеть
+reject|rɪˈdʒekt|отвергать
+rely|rɪˈlaɪ|полагаться
+remain|rɪˈmeɪn|оставаться
+remind|rɪˈmaɪnd|напоминать
+remove|rɪˈmuːv|удалять
+repair|rɪˈpeə|ремонтировать
+repeat|rɪˈpiːt|повторять
+report|rɪˈpɔːt|сообщать; доклад
+require|rɪˈkwaɪə|требовать
+respond|rɪˈspɒnd|отвечать, реагировать
+result in|rɪˈzʌlt ɪn|приводить к
+return|rɪˈtɜːn|возвращать(ся)
+reveal|rɪˈviːl|раскрывать
+save|seɪv|спасать; экономить
+seek|siːk|искать, стремиться
+select|sɪˈlekt|выбирать
+share|ʃeə|делиться; доля
+solve|sɒlv|решать (проблему)
+succeed|səkˈsiːd|преуспевать
+suffer|ˈsʌfə|страдать
+suggest|səˈdʒest|предлагать
+support|səˈpɔːt|поддерживать
+suppose|səˈpəʊz|предполагать
+surround|səˈraʊnd|окружать
+survive|səˈvaɪv|выживать
+tend|tend|иметь тенденцию
+treat|triːt|обращаться; лечить
+trust|trʌst|доверять
+waste time|ˌweɪst ˈtaɪm|тратить время
+wonder|ˈwʌndə|интересоваться, задаваться вопросом
+worry|ˈwʌri|беспокоиться
+# nouns|Основные существительные
+ability|əˈbɪləti|способность
+advantage|ədˈvɑːntɪdʒ|преимущество
+disadvantage|ˌdɪsədˈvɑːntɪdʒ|недостаток
+drawback|ˈdrɔːbæk|недостаток
+advice|ədˈvaɪs|совет
+agreement|əˈɡriːmənt|соглашение
+aspect|ˈæspekt|аспект
+attitude|ˈætɪtjuːd|отношение
+background|ˈbækɡraʊnd|происхождение, фон
+balance|ˈbæləns|баланс
+basis|ˈbeɪsɪs|основа
+behaviour pattern|bɪˈheɪvjə ˌpætn|модель поведения
+case|keɪs|случай
+challenge|ˈtʃælɪndʒ|вызов, сложная задача
+character|ˈkærəktə|характер; персонаж
+choice|tʃɔɪs|выбор
+circumstance|ˈsɜːkəmstəns|обстоятельство
+comment|ˈkɒment|комментарий
+concept|ˈkɒnsept|понятие
+conclusion|kənˈkluːʒn|вывод, заключение
+confidence|ˈkɒnfɪdəns|уверенность
+contribution|ˌkɒntrɪˈbjuːʃn|вклад
+crisis|ˈkraɪsɪs|кризис
+criticism|ˈkrɪtɪsɪzəm|критика
+debate|dɪˈbeɪt|дебаты
+decision|dɪˈsɪʒn|решение
+detail|ˈdiːteɪl|деталь
+difficulty|ˈdɪfɪkəlti|трудность
+direction|dəˈrekʃn|направление
+effect|ɪˈfekt|эффект, следствие
+effort|ˈefət|усилие
+element|ˈelɪmənt|элемент
+emotion|ɪˈməʊʃn|эмоция
+event|ɪˈvent|событие
+example|ɪɡˈzɑːmpl|пример
+existence|ɪɡˈzɪstəns|существование
+explanation|ˌekspləˈneɪʃn|объяснение
+fact|fækt|факт
+factor|ˈfæktə|фактор
+fear|fɪə|страх
+form|fɔːm|форма; бланк
+future|ˈfjuːtʃə|будущее
+idea|aɪˈdɪə|идея
+importance|ɪmˈpɔːtns|важность
+improvement|ɪmˈpruːvmənt|улучшение
+increase in|ˈɪnkriːs ɪn|рост чего-либо
+individual|ˌɪndɪˈvɪdʒuəl|личность; индивидуальный
+issue|ˈɪʃuː|проблема, вопрос
+level|ˈlevl|уровень
+method|ˈmeθəd|метод
+mistake|mɪˈsteɪk|ошибка
+moment|ˈməʊmənt|момент
+nature|ˈneɪtʃə|природа; суть
+need|niːd|потребность
+opinion|əˈpɪnjən|мнение
+option|ˈɒpʃn|вариант
+order|ˈɔːdə|порядок; заказ
+origin|ˈɒrɪdʒɪn|происхождение
+outcome|ˈaʊtkʌm|результат, исход
+part|pɑːt|часть
+pattern|ˈpætn|образец, модель
+permission|pəˈmɪʃn|разрешение
+point of view|ˌpɔɪnt əv ˈvjuː|точка зрения
+possibility|ˌpɒsəˈbɪləti|возможность
+power|ˈpaʊə|власть; энергия
+practice|ˈpræktɪs|практика
+problem|ˈprɒbləm|проблема
+purpose|ˈpɜːpəs|цель, назначение
+quality|ˈkwɒləti|качество
+quantity|ˈkwɒntəti|количество
+question|ˈkwestʃən|вопрос
+range|reɪndʒ|диапазон, ряд
+rate|reɪt|уровень, темп
+reason|ˈriːzn|причина
+relationship|rɪˈleɪʃnʃɪp|отношения
+reputation|ˌrepjuˈteɪʃn|репутация
+resource|rɪˈzɔːs|ресурс
+result|rɪˈzʌlt|результат
+role|rəʊl|роль
+rule|ruːl|правило
+situation|ˌsɪtʃuˈeɪʃn|ситуация
+solution|səˈluːʃn|решение
+source|sɔːs|источник
+step|step|шаг
+strength|streŋθ|сила; сильная сторона
+weakness|ˈwiːknəs|слабость
+structure|ˈstrʌktʃə|структура
+style|staɪl|стиль
+suggestion|səˈdʒestʃən|предложение
+system|ˈsɪstəm|система
+topic|ˈtɒpɪk|тема
+truth|truːθ|правда
+type|taɪp|тип
+use|juːs|использование
+variety|vəˈraɪəti|разнообразие
+view|vjuː|взгляд; вид
+way|weɪ|способ; путь
+world|wɜːld|мир
+amount|əˈmaʊnt|количество
+area|ˈeəriə|область, район
+average|ˈævərɪdʒ|среднее; средний
+damage to|ˈdæmɪdʒ tə|ущерб для
+evidence of|ˈevɪdəns əv|свидетельство чего-либо
+expectation|ˌekspekˈteɪʃn|ожидание
+generation gap|ˌdʒenəˈreɪʃn ɡæp|конфликт поколений
+goods|ɡʊdz|товары
+growth rate|ˈɡrəʊθ reɪt|темп роста
+habitats|ˈhæbɪtæts|среды обитания
+interest|ˈɪntrəst|интерес; процент
+journey|ˈdʒɜːni|путешествие, поездка
+leisure|ˈleʒə|досуг
+memory|ˈmeməri|память; воспоминание
+mood|muːd|настроение
+neighbourhood|ˈneɪbəhʊd|район, окрестности
+occasion|əˈkeɪʒn|случай, повод
+patience|ˈpeɪʃns|терпение
+personality|ˌpɜːsəˈnæləti|личность, характер
+pleasure|ˈpleʒə|удовольствие
+pollution levels|pəˈluːʃn ˌlevlz|уровень загрязнения
+pride|praɪd|гордость
+priority|praɪˈɒrəti|приоритет
+property|ˈprɒpəti|собственность; свойство
+public|ˈpʌblɪk|общественность; общественный
+schedule|ˈʃedjuːl|расписание, график
+sense|sens|смысл; чувство
+shortage|ˈʃɔːtɪdʒ|нехватка
+skill set|ˈskɪl set|набор навыков
+space|speɪs|пространство; космос
+success rate|səkˈses reɪt|процент успеха
+surface|ˈsɜːfɪs|поверхность
+survey|ˈsɜːveɪ|опрос, исследование
+tool kit|ˈtuːl kɪt|набор инструментов
+transport|ˈtrænspɔːt|транспорт
+trip|trɪp|поездка
+waste of time|ˌweɪst əv ˈtaɪm|пустая трата времени
+youngsters|ˈjʌŋstəz|молодёжь
+# adj|Прилагательные
+able|ˈeɪbl|способный
+absent|ˈæbsənt|отсутствующий
+acceptable|əkˈseptəbl|приемлемый
+active|ˈæktɪv|активный
+actual|ˈæktʃuəl|фактический
+additional|əˈdɪʃənl|дополнительный
+adequate|ˈædɪkwət|достаточный, адекватный
+afraid|əˈfreɪd|испуганный
+alive|əˈlaɪv|живой
+alone|əˈləʊn|один, одинокий
+amazing|əˈmeɪzɪŋ|удивительный
+ancient|ˈeɪnʃənt|древний
+angry|ˈæŋɡri|сердитый
+annoying|əˈnɔɪɪŋ|раздражающий
+anxious|ˈæŋkʃəs|встревоженный
+appropriate|əˈprəʊpriət|подходящий
+attractive|əˈtræktɪv|привлекательный
+available|əˈveɪləbl|доступный
+aware|əˈweə|осведомлённый
+awful|ˈɔːfl|ужасный
+basic|ˈbeɪsɪk|основной, базовый
+beautiful|ˈbjuːtɪfl|красивый
+boring|ˈbɔːrɪŋ|скучный
+brave|breɪv|храбрый
+brief|briːf|краткий
+bright|braɪt|яркий; умный
+broad|brɔːd|широкий
+busy|ˈbɪzi|занятой; оживлённый
+calm|kɑːm|спокойный
+capable|ˈkeɪpəbl|способный
+careful|ˈkeəfl|осторожный
+careless|ˈkeələs|небрежный
+central|ˈsentrəl|центральный
+certain|ˈsɜːtn|определённый, уверенный
+cheap|tʃiːp|дешёвый
+common|ˈkɒmən|распространённый, общий
+comfortable|ˈkʌmftəbl|удобный
+common sense|ˌkɒmən ˈsens|здравый смысл
+confident|ˈkɒnfɪdənt|уверенный
+confusing|kənˈfjuːzɪŋ|запутанный
+considerable|kənˈsɪdərəbl|значительный
+constant|ˈkɒnstənt|постоянный
+crowded|ˈkraʊdɪd|многолюдный
+crucial|ˈkruːʃl|решающий, ключевой
+curious|ˈkjʊəriəs|любопытный
+current|ˈkʌrənt|текущий
+dangerous|ˈdeɪndʒərəs|опасный
+dead|ded|мёртвый
+decent|ˈdiːsnt|приличный
+deep|diːp|глубокий
+delicious|dɪˈlɪʃəs|вкусный
+dependent|dɪˈpendənt|зависимый
+desirable|dɪˈzaɪərəbl|желательный
+different|ˈdɪfrənt|разный, другой
+difficult|ˈdɪfɪkəlt|трудный
+dirty|ˈdɜːti|грязный
+due|djuː|ожидаемый; должный
+easy|ˈiːzi|лёгкий
+effective|ɪˈfektɪv|эффективный
+empty|ˈempti|пустой
+enormous|ɪˈnɔːməs|огромный
+entire|ɪnˈtaɪə|весь, целый
+essential|ɪˈsenʃl|необходимый
+exact|ɪɡˈzækt|точный
+excellent|ˈeksələnt|отличный
+excessive|ɪkˈsesɪv|чрезмерный
+exciting|ɪkˈsaɪtɪŋ|захватывающий
+expensive|ɪkˈspensɪv|дорогой
+familiar|fəˈmɪliə|знакомый
+famous|ˈfeɪməs|известный
+fascinating|ˈfæsɪneɪtɪŋ|увлекательный
+fashionable|ˈfæʃnəbl|модный
+fierce|fɪəs|жестокий, яростный
+final|ˈfaɪnl|окончательный
+flat|flæt|плоский; квартира
+frequent|ˈfriːkwənt|частый
+friendly|ˈfrendli|дружелюбный
+frightening|ˈfraɪtnɪŋ|пугающий
+fundamental|ˌfʌndəˈmentl|фундаментальный
+general|ˈdʒenrəl|общий
+genuine|ˈdʒenjuɪn|подлинный, искренний
+global|ˈɡləʊbl|глобальный
+grateful|ˈɡreɪtfl|благодарный
+guilty conscience|ˌɡɪlti ˈkɒnʃəns|нечистая совесть
+harmless|ˈhɑːmləs|безвредный
+heavy|ˈhevi|тяжёлый
+helpful|ˈhelpfl|полезный
+honest|ˈɒnɪst|честный
+huge|hjuːdʒ|огромный
+ideal|aɪˈdiːəl|идеальный
+identical|aɪˈdentɪkl|одинаковый
+immediate|ɪˈmiːdiət|немедленный
+important|ɪmˈpɔːtnt|важный
+impossible|ɪmˈpɒsəbl|невозможный
+impressive|ɪmˈpresɪv|впечатляющий
+inevitable|ɪnˈevɪtəbl|неизбежный
+initial|ɪˈnɪʃl|начальный
+international|ˌɪntəˈnæʃnəl|международный
+irrelevant|ɪˈreləvənt|не относящийся к делу
+key|kiː|ключевой
+large|lɑːdʒ|большой
+likely|ˈlaɪkli|вероятный
+limited|ˈlɪmɪtɪd|ограниченный
+local|ˈləʊkl|местный
+lonely|ˈləʊnli|одинокий
+long-term|ˌlɒŋ ˈtɜːm|долгосрочный
+loud|laʊd|громкий
+main|meɪn|главный
+massive|ˈmæsɪv|огромный, массовый
+minor|ˈmaɪnə|незначительный
+negative|ˈneɡətɪv|отрицательный
+nervous|ˈnɜːvəs|нервный
+normal|ˈnɔːml|нормальный
+obvious|ˈɒbviəs|очевидный
+old-fashioned|ˌəʊld ˈfæʃnd|старомодный
+ordinary|ˈɔːdnri|обычный
+original|əˈrɪdʒənl|оригинальный
+peaceful|ˈpiːsfl|мирный, спокойный
+permanent|ˈpɜːmənənt|постоянный
+personal|ˈpɜːsənl|личный
+pleasant|ˈpleznt|приятный
+polite|pəˈlaɪt|вежливый
+popular|ˈpɒpjələ|популярный
+positive|ˈpɒzətɪv|положительный
+possible|ˈpɒsəbl|возможный
+powerful|ˈpaʊəfl|мощный
+previous|ˈpriːviəs|предыдущий
+primary|ˈpraɪməri|первичный, основной
+private|ˈpraɪvət|частный, личный
+proper|ˈprɒpə|надлежащий
+proud|praʊd|гордый
+quick|kwɪk|быстрый
+quiet|ˈkwaɪət|тихий
+rapid|ˈræpɪd|быстрый
+rare|reə|редкий
+reasonable|ˈriːznəbl|разумный
+recent|ˈriːsnt|недавний
+relevant|ˈreləvənt|актуальный, относящийся к делу
+reliable|rɪˈlaɪəbl|надёжный
+remarkable|rɪˈmɑːkəbl|замечательный
+safe|seɪf|безопасный
+serious|ˈsɪəriəs|серьёзный
+severe|sɪˈvɪə|суровый, тяжёлый
+short-term|ˌʃɔːt ˈtɜːm|краткосрочный
+similar|ˈsɪmələ|похожий
+simple|ˈsɪmpl|простой
+specific|spəˈsɪfɪk|конкретный
+strange|streɪndʒ|странный
+strict|strɪkt|строгий
+strong|strɒŋ|сильный
+sudden|ˈsʌdn|внезапный
+sufficient|səˈfɪʃnt|достаточный
+suitable|ˈsuːtəbl|подходящий
+superior|suːˈpɪəriə|превосходящий
+temporary|ˈtemprəri|временный
+terrible|ˈterəbl|ужасный
+tiny|ˈtaɪni|крошечный
+typical|ˈtɪpɪkl|типичный
+unique|juˈniːk|уникальный
+unknown|ˌʌnˈnəʊn|неизвестный
+unlikely|ʌnˈlaɪkli|маловероятный
+useful|ˈjuːsfl|полезный
+useless|ˈjuːsləs|бесполезный
+valuable|ˈvæljuəbl|ценный
+various|ˈveəriəs|различный
+vast|vɑːst|обширный
+vital|ˈvaɪtl|жизненно важный
+weak|wiːk|слабый
+whole|həʊl|целый
+wide|waɪd|широкий
+widespread|ˈwaɪdspred|широко распространённый
+willing|ˈwɪlɪŋ|готовый, желающий
+worried|ˈwʌrid|обеспокоенный
+worth|wɜːθ|стоящий
+# awl1|Академические слова 1
+analyse data|ˈænəlaɪz ˈdeɪtə|анализировать данные
+approach|əˈprəʊtʃ|подход; приближаться
+assess|əˈses|оценивать
+assume|əˈsjuːm|предполагать
+available data|əˈveɪləbl ˈdeɪtə|имеющиеся данные
+beneficiary|ˌbenɪˈfɪʃəri|получатель выгоды
+consist|kənˈsɪst|состоять
+constitution|ˌkɒnstɪˈtjuːʃn|конституция
+context|ˈkɒntekst|контекст
+contrary|ˈkɒntrəri|противоположный
+create value|kriˈeɪt ˈvæljuː|создавать ценность
+define|dɪˈfaɪn|определять
+definition|ˌdefɪˈnɪʃn|определение
+derive|dɪˈraɪv|происходить, извлекать
+distribute|dɪˈstrɪbjuːt|распределять
+distribution|ˌdɪstrɪˈbjuːʃn|распределение
+formula|ˈfɔːmjələ|формула
+identify|aɪˈdentɪfaɪ|определять, выявлять
+income level|ˈɪnkʌm ˌlevl|уровень дохода
+individualism|ˌɪndɪˈvɪdʒuəlɪzəm|индивидуализм
+interpret|ɪnˈtɜːprɪt|толковать, интерпретировать
+interpretation|ɪnˌtɜːprɪˈteɪʃn|интерпретация
+involvement|ɪnˈvɒlvmənt|участие
+labour market|ˈleɪbə ˌmɑːkɪt|рынок труда
+legislate|ˈledʒɪsleɪt|издавать законы
+methodology|ˌmeθəˈdɒlədʒi|методология
+occurrence|əˈkʌrəns|случай, происшествие
+percent|pəˈsent|процент
+period of time|ˌpɪəriəd əv ˈtaɪm|период времени
+principle|ˈprɪnsəpl|принцип
+procedure|prəˈsiːdʒə|процедура
+proceed|prəˈsiːd|продолжать, переходить
+requirement|rɪˈkwaɪəmənt|требование
+response|rɪˈspɒns|ответ, реакция
+section|ˈsekʃn|раздел
+significance|sɪɡˈnɪfɪkəns|значимость
+specify|ˈspesɪfaɪ|уточнять
+statistic|stəˈtɪstɪk|статистический показатель
+statistics|stəˈtɪstɪks|статистика
+variable|ˈveəriəbl|переменная; изменчивый
+vary|ˈveəri|различаться, меняться
+variation|ˌveəriˈeɪʃn|изменение, вариация
+acquisition|ˌækwɪˈzɪʃn|приобретение
+administration|ədˌmɪnɪˈstreɪʃn|администрация, управление
+affect|əˈfekt|влиять, затрагивать
+assistance|əˈsɪstəns|помощь
+category|ˈkætəɡəri|категория
+chapter|ˈtʃæptə|глава
+commission|kəˈmɪʃn|комиссия; поручать
+complexity|kəmˈpleksəti|сложность
+compute|kəmˈpjuːt|вычислять
+conclude|kənˈkluːd|делать вывод
+conduct|kənˈdʌkt|проводить (исследование)
+consequent|ˈkɒnsɪkwənt|последующий
+construct|kənˈstrʌkt|строить, конструировать
+construction|kənˈstrʌkʃn|строительство
+consumer goods|kənˈsjuːmə ɡʊdz|потребительские товары
+credit|ˈkredɪt|кредит; заслуга
+cultural norms|ˈkʌltʃərəl nɔːmz|культурные нормы
+distinct|dɪˈstɪŋkt|отчётливый, отдельный
+distinction|dɪˈstɪŋkʃn|различие
+equation|ɪˈkweɪʒn|уравнение
+evaluation|ɪˌvæljuˈeɪʃn|оценка
+focus on|ˈfəʊkəs ɒn|сосредоточиться на
+impact on|ˈɪmpækt ɒn|влияние на
+institute|ˈɪnstɪtjuːt|институт; учреждать
+institution|ˌɪnstɪˈtjuːʃn|учреждение
+item|ˈaɪtəm|пункт, предмет
+journal|ˈdʒɜːnl|научный журнал
+maintenance|ˈmeɪntənəns|обслуживание, содержание
+participant|pɑːˈtɪsɪpənt|участник
+perceive|pəˈsiːv|воспринимать
+perception|pəˈsepʃn|восприятие
+potential|pəˈtenʃl|потенциал; возможный
+region|ˈriːdʒən|регион
+regional|ˈriːdʒənl|региональный
+regulate|ˈreɡjuleɪt|регулировать
+relevance|ˈreləvəns|актуальность
+reside|rɪˈzaɪd|проживать
+resident|ˈrezɪdənt|житель
+restrict|rɪˈstrɪkt|ограничивать
+restriction|rɪˈstrɪkʃn|ограничение
+secure|sɪˈkjʊə|надёжный; обеспечивать
+site|saɪt|место, участок
+strategy|ˈstrætədʒi|стратегия
+strategic|strəˈtiːdʒɪk|стратегический
+text|tekst|текст
+transfer|trænsˈfɜː|переводить, переносить
+# awl2|Академические слова 2
+abstract|ˈæbstrækt|абстрактный; аннотация
+academy|əˈkædəmi|академия
+accommodate|əˈkɒmədeɪt|вмещать, размещать
+accumulate|əˈkjuːmjəleɪt|накапливать
+adapt|əˈdæpt|адаптировать(ся)
+adjust|əˈdʒʌst|регулировать, приспосабливаться
+advocate|ˈædvəkeɪt|выступать за; сторонник
+aggregate|ˈæɡrɪɡət|совокупный
+allocate|ˈæləkeɪt|выделять, распределять
+alter|ˈɔːltə|изменять
+ambiguous|æmˈbɪɡjuəs|двусмысленный
+amend|əˈmend|вносить поправки
+anticipate|ænˈtɪsɪpeɪt|предвидеть, ожидать
+apparent|əˈpærənt|очевидный, видимый
+arbitrary|ˈɑːbɪtrəri|произвольный
+attain|əˈteɪn|достигать
+attribute|əˈtrɪbjuːt|приписывать; свойство
+bias|ˈbaɪəs|предвзятость
+bond|bɒnd|связь, узы
+capacity|kəˈpæsəti|ёмкость, способность
+cease|siːs|прекращать
+clarify|ˈklærəfaɪ|прояснять
+coherent|kəʊˈhɪərənt|связный, последовательный
+coincide|ˌkəʊɪnˈsaɪd|совпадать
+collapse|kəˈlæps|рушиться; крах
+commodity|kəˈmɒdəti|товар, сырьё
+compatible|kəmˈpætəbl|совместимый
+compensate|ˈkɒmpenseɪt|компенсировать
+compile|kəmˈpaɪl|составлять, собирать
+complement|ˈkɒmplɪment|дополнять
+comprehensive|ˌkɒmprɪˈhensɪv|всесторонний
+concentrate on|ˈkɒnsntreɪt ɒn|сосредоточиться на
+confine|kənˈfaɪn|ограничивать
+conflict of interest|ˌkɒnflɪkt əv ˈɪntrəst|конфликт интересов
+consent|kənˈsent|согласие
+considerable effort|kənˌsɪdərəbl ˈefət|значительные усилия
+contemporary|kənˈtemprəri|современный
+contradict|ˌkɒntrəˈdɪkt|противоречить
+controversial|ˌkɒntrəˈvɜːʃl|спорный
+controversy|ˈkɒntrəvɜːsi|спор, полемика
+convention|kənˈvenʃn|соглашение; обычай
+convert|kənˈvɜːt|преобразовывать
+correspond|ˌkɒrəˈspɒnd|соответствовать
+crucially|ˈkruːʃəli|что крайне важно
+decline in|dɪˈklaɪn ɪn|снижение чего-либо
+deduce|dɪˈdjuːs|делать вывод
+demonstrate|ˈdemənstreɪt|демонстрировать
+denote|dɪˈnəʊt|обозначать
+deviate|ˈdiːvieɪt|отклоняться
+device for|dɪˈvaɪs fɔː|устройство для
+devote|dɪˈvəʊt|посвящать
+diminish|dɪˈmɪnɪʃ|уменьшать(ся)
+discrete|dɪˈskriːt|отдельный, дискретный
+displace|dɪsˈpleɪs|вытеснять
+dispose of|dɪˈspəʊz əv|избавляться от
+distort|dɪˈstɔːt|искажать
+diverse|daɪˈvɜːs|разнообразный
+domain|dəˈmeɪn|область, сфера
+domestic|dəˈmestɪk|внутренний; домашний
+dominate|ˈdɒmɪneɪt|доминировать
+duration|djuˈreɪʃn|продолжительность
+dynamic|daɪˈnæmɪk|динамичный
+eliminate|ɪˈlɪmɪneɪt|устранять
+emerge|ɪˈmɜːdʒ|появляться
+encounter|ɪnˈkaʊntə|сталкиваться; встреча
+enhance|ɪnˈhɑːns|улучшать, усиливать
+enormous amount|ɪˌnɔːməs əˈmaʊnt|огромное количество
+entity|ˈentəti|объект, организация
+erode|ɪˈrəʊd|разрушать, подрывать
+evident|ˈevɪdənt|очевидный
+evolve|iˈvɒlv|развиваться, эволюционировать
+evolution|ˌiːvəˈluːʃn|эволюция
+exceed expectations|ɪkˌsiːd ekspekˈteɪʃnz|превзойти ожидания
+exclude|ɪkˈskluːd|исключать
+exhibit|ɪɡˈzɪbɪt|демонстрировать; экспонат
+explicit|ɪkˈsplɪsɪt|явный, недвусмысленный
+exploitation|ˌeksplɔɪˈteɪʃn|эксплуатация
+expose|ɪkˈspəʊz|подвергать; разоблачать
+external|ɪkˈstɜːnl|внешний
+internal|ɪnˈtɜːnl|внутренний
+extract|ɪkˈstrækt|извлекать
+flexibility|ˌfleksəˈbɪləti|гибкость
+fluctuation|ˌflʌktʃuˈeɪʃn|колебание
+foundation|faʊnˈdeɪʃn|основание, фонд
+framework|ˈfreɪmwɜːk|структура, рамки
+fundamentally|ˌfʌndəˈmentəli|фундаментально
+generate income|ˌdʒenəreɪt ˈɪnkʌm|приносить доход
+guideline|ˈɡaɪdlaɪn|руководство, принцип
+hierarchy|ˈhaɪərɑːki|иерархия
+highlight|ˈhaɪlaɪt|подчёркивать
+ideology|ˌaɪdiˈɒlədʒi|идеология
+implement|ˈɪmplɪment|внедрять, осуществлять
+implementation|ˌɪmplɪmenˈteɪʃn|внедрение
+implication|ˌɪmplɪˈkeɪʃn|последствие, подтекст
+imply|ɪmˈplaɪ|подразумевать
+impose|ɪmˈpəʊz|налагать, навязывать
+incidence|ˈɪnsɪdəns|частота, распространённость
+incline|ɪnˈklaɪn|склонять(ся)
+incorporate|ɪnˈkɔːpəreɪt|включать, объединять
+index|ˈɪndeks|индекс, указатель
+induce|ɪnˈdjuːs|вызывать, побуждать
+inherent|ɪnˈhɪərənt|присущий
+inhibit|ɪnˈhɪbɪt|сдерживать, подавлять
+initiate|ɪˈnɪʃieɪt|начинать, инициировать
+initiative|ɪˈnɪʃətɪv|инициатива
+insert|ɪnˈsɜːt|вставлять
+insight|ˈɪnsaɪt|понимание, проницательность
+inspect|ɪnˈspekt|проверять, инспектировать
+instance|ˈɪnstəns|случай, пример
+integral|ˈɪntɪɡrəl|неотъемлемый
+integrate|ˈɪntɪɡreɪt|интегрировать
+integrity|ɪnˈteɡrəti|честность, целостность
+intense|ɪnˈtens|интенсивный
+intervene|ˌɪntəˈviːn|вмешиваться
+intervention|ˌɪntəˈvenʃn|вмешательство
+intrinsic|ɪnˈtrɪnsɪk|внутренний, присущий
+invoke|ɪnˈvəʊk|ссылаться, призывать
+isolate|ˈaɪsəleɪt|изолировать
+justify|ˈdʒʌstɪfaɪ|оправдывать, обосновывать
+justification|ˌdʒʌstɪfɪˈkeɪʃn|обоснование
+# awl3|Академические слова 3
+layer|ˈleɪə|слой
+liberal|ˈlɪbərəl|либеральный
+licence|ˈlaɪsns|лицензия
+link|lɪŋk|связь; связывать
+locate|ləʊˈkeɪt|определять местонахождение
+logic|ˈlɒdʒɪk|логика
+logical|ˈlɒdʒɪkl|логичный
+manipulate|məˈnɪpjuleɪt|манипулировать
+marginal|ˈmɑːdʒɪnl|незначительный
+mature|məˈtʃʊə|зрелый
+maximise|ˈmæksɪmaɪz|максимизировать
+minimise|ˈmɪnɪmaɪz|минимизировать
+mechanism|ˈmekənɪzəm|механизм
+medium|ˈmiːdiəm|средство; средний
+migrate|maɪˈɡreɪt|мигрировать
+migration|maɪˈɡreɪʃn|миграция
+minimal|ˈmɪnɪməl|минимальный
+modify|ˈmɒdɪfaɪ|изменять
+monitor progress|ˌmɒnɪtə ˈprəʊɡres|отслеживать прогресс
+motive|ˈməʊtɪv|мотив
+mutual|ˈmjuːtʃuəl|взаимный
+negate|nɪˈɡeɪt|отрицать, сводить на нет
+neutral|ˈnjuːtrəl|нейтральный
+nevertheless true|ˌnevəðəˈles truː|тем не менее верно
+norm|nɔːm|норма
+notion|ˈnəʊʃn|понятие, представление
+nuclear|ˈnjuːkliə|ядерный
+objective view|əbˌdʒektɪv ˈvjuː|объективный взгляд
+offset|ˈɒfset|компенсировать
+ongoing|ˈɒnɡəʊɪŋ|продолжающийся
+orient|ˈɔːrient|ориентировать
+outline|ˈaʊtlaɪn|кратко излагать; план
+overlap|ˌəʊvəˈlæp|частично совпадать
+overseas|ˌəʊvəˈsiːz|за границей
+paradigm|ˈpærədaɪm|парадигма
+parallel|ˈpærəlel|параллельный
+parameter|pəˈræmɪtə|параметр
+partner|ˈpɑːtnə|партнёр
+passive|ˈpæsɪv|пассивный
+perspective|pəˈspektɪv|перспектива, точка зрения
+phase|feɪz|фаза, этап
+phenomenon|fəˈnɒmɪnən|явление
+plausible|ˈplɔːzəbl|правдоподобный
+portion|ˈpɔːʃn|часть, порция
+pose|pəʊz|представлять (угрозу); позировать
+practitioner|prækˈtɪʃənə|практикующий специалист
+precede|prɪˈsiːd|предшествовать
+predominantly|prɪˈdɒmɪnəntli|преимущественно
+preliminary|prɪˈlɪmɪnəri|предварительный
+presume|prɪˈzjuːm|предполагать
+prime|praɪm|главный, основной
+prior|ˈpraɪə|предшествующий
+prohibit|prəˈhɪbɪt|запрещать
+prospect|ˈprɒspekt|перспектива
+publication|ˌpʌblɪˈkeɪʃn|публикация
+pursuit|pəˈsjuːt|стремление, занятие
+radical|ˈrædɪkl|радикальный
+random|ˈrændəm|случайный
+ratio|ˈreɪʃiəʊ|соотношение
+rational|ˈræʃnəl|рациональный
+react|riˈækt|реагировать
+recover from|rɪˈkʌvə frəm|оправиться от
+refine|rɪˈfaɪn|совершенствовать
+regime|reɪˈʒiːm|режим
+reinforce|ˌriːɪnˈfɔːs|укреплять
+reluctant|rɪˈlʌktənt|неохотный
+rely on|rɪˈlaɪ ɒn|полагаться на
+resolve|rɪˈzɒlv|решать, урегулировать
+retain|rɪˈteɪn|сохранять, удерживать
+reverse|rɪˈvɜːs|обратный; менять на противоположное
+revise a plan|rɪˌvaɪz ə ˈplæn|пересмотреть план
+rigid|ˈrɪdʒɪd|жёсткий
+route|ruːt|маршрут
+scenario|səˈnɑːriəʊ|сценарий
+scheme|skiːm|схема, программа
+scope|skəʊp|масштаб, рамки
+sequence|ˈsiːkwəns|последовательность
+shift in|ʃɪft ɪn|сдвиг в
+simulate|ˈsɪmjuleɪt|моделировать
+sole|səʊl|единственный
+somewhat|ˈsʌmwɒt|в некоторой степени
+stable|ˈsteɪbl|стабильный
+stability|stəˈbɪləti|стабильность
+straightforward|ˌstreɪtˈfɔːwəd|простой, прямой
+stress the importance|ˌstres ði ɪmˈpɔːtns|подчеркнуть важность
+subordinate|səˈbɔːdɪnət|подчинённый
+subsequent|ˈsʌbsɪkwənt|последующий
+subsidy|ˈsʌbsədi|субсидия
+substitute|ˈsʌbstɪtjuːt|заменять; замена
+successor|səkˈsesə|преемник
+summary|ˈsʌməri|краткое изложение
+supplement|ˈsʌplɪment|дополнение; дополнять
+suspend|səˈspend|приостанавливать
+sustain|səˈsteɪn|поддерживать
+symbol|ˈsɪmbl|символ
+target audience|ˌtɑːɡɪt ˈɔːdiəns|целевая аудитория
+technique|tekˈniːk|техника, метод
+temporarily|ˈtemprərəli|временно
+tension|ˈtenʃn|напряжение
+terminate|ˈtɜːmɪneɪt|прекращать
+theme|θiːm|тема
+thereby|ˌðeəˈbaɪ|тем самым
+topic sentence|ˈtɒpɪk ˌsentəns|главное предложение абзаца
+trace|treɪs|прослеживать; след
+transition|trænˈzɪʃn|переход
+transmission|trænzˈmɪʃn|передача
+trigger|ˈtrɪɡə|вызывать; спусковой механизм
+ultimate|ˈʌltɪmət|окончательный
+undergo|ˌʌndəˈɡəʊ|подвергаться, проходить
+underlying|ˌʌndəˈlaɪɪŋ|лежащий в основе
+undertake|ˌʌndəˈteɪk|предпринимать
+uniform standards|ˌjuːnɪfɔːm ˈstændədz|единые стандарты
+valid|ˈvælɪd|действительный, обоснованный
+validity|vəˈlɪdəti|обоснованность
+version|ˈvɜːʃn|версия
+via|ˈvaɪə|через
+violate|ˈvaɪəleɪt|нарушать
+virtually|ˈvɜːtʃuəli|практически
+visible|ˈvɪzəbl|видимый
+vision|ˈvɪʒn|видение; зрение
+voluntary|ˈvɒləntri|добровольный
+whereby|weəˈbaɪ|посредством чего
+widespread use|ˌwaɪdspred ˈjuːs|широкое использование
+# city|Город, транспорт, жильё
+city centre|ˌsɪti ˈsentə|центр города
+suburb|ˈsʌbɜːb|пригород
+suburban|səˈbɜːbən|пригородный
+outskirts|ˈaʊtskɜːts|окраина
+downtown|ˌdaʊnˈtaʊn|центр города
+metropolis|məˈtrɒpəlɪs|мегаполис
+capital city|ˌkæpɪtl ˈsɪti|столица
+town|taʊn|город (небольшой)
+village|ˈvɪlɪdʒ|деревня
+inhabitant|ɪnˈhæbɪtənt|житель
+local resident|ˌləʊkl ˈrezɪdənt|местный житель
+housing|ˈhaʊzɪŋ|жильё
+house prices|ˈhaʊs ˌpraɪsɪz|цены на жильё
+rent|rent|аренда; снимать
+tenant|ˈtenənt|арендатор, жилец
+landlord|ˈlændlɔːd|арендодатель
+mortgage|ˈmɔːɡɪdʒ|ипотека
+apartment|əˈpɑːtmənt|квартира
+block of flats|ˌblɒk əv ˈflæts|многоквартирный дом
+skyscraper|ˈskaɪskreɪpə|небоскрёб
+detached house|dɪˌtætʃt ˈhaʊs|отдельный дом
+terraced house|ˌterəst ˈhaʊs|таунхаус
+cottage|ˈkɒtɪdʒ|коттедж, домик
+building|ˈbɪldɪŋ|здание
+architecture|ˈɑːkɪtektʃə|архитектура
+architect|ˈɑːkɪtekt|архитектор
+construction site|kənˈstrʌkʃn saɪt|стройка
+renovate|ˈrenəveɪt|ремонтировать, реконструировать
+demolish|dɪˈmɒlɪʃ|сносить
+facilities|fəˈsɪlətiz|удобства, инфраструктура
+amenities|əˈmiːnətiz|удобства
+public space|ˌpʌblɪk ˈspeɪs|общественное пространство
+park|pɑːk|парк
+square|skweə|площадь
+pavement|ˈpeɪvmənt|тротуар
+pedestrian|pəˈdestriən|пешеход
+pedestrian zone|pəˈdestriən zəʊn|пешеходная зона
+traffic|ˈtræfɪk|дорожное движение
+traffic jam|ˈtræfɪk dʒæm|пробка
+congestion|kənˈdʒestʃən|перегруженность (дорог)
+rush hour|ˈrʌʃ aʊə|час пик
+commuter|kəˈmjuːtə|человек, ездящий на работу
+vehicle|ˈviːəkl|транспортное средство
+car ownership|ˈkɑːr ˌəʊnəʃɪp|владение автомобилем
+bus lane|ˈbʌs leɪn|автобусная полоса
+cycle lane|ˈsaɪkl leɪn|велодорожка
+underground|ˈʌndəɡraʊnd|метро; подземный
+subway|ˈsʌbweɪ|метро; подземный переход
+railway|ˈreɪlweɪ|железная дорога
+station|ˈsteɪʃn|станция, вокзал
+platform|ˈplætfɔːm|платформа
+tram|træm|трамвай
+taxi|ˈtæksi|такси
+motorway|ˈməʊtəweɪ|автомагистраль
+highway|ˈhaɪweɪ|шоссе
+road safety|ˈrəʊd ˌseɪfti|безопасность на дорогах
+speed limit|ˈspiːd ˌlɪmɪt|ограничение скорости
+accident|ˈæksɪdənt|авария, несчастный случай
+parking|ˈpɑːkɪŋ|парковка
+fare|feə|плата за проезд
+ticket|ˈtɪkɪt|билет
+noise pollution|ˈnɔɪz pəˌluːʃn|шумовое загрязнение
+crowd|kraʊd|толпа
+overcrowded|ˌəʊvəˈkraʊdɪd|переполненный
+city dweller|ˈsɪti ˌdwelə|горожанин
+urban planning|ˌɜːbən ˈplænɪŋ|градостроительство
+green space|ˈɡriːn speɪs|зелёная зона
+shopping centre|ˈʃɒpɪŋ ˌsentə|торговый центр
+high street|ˈhaɪ striːt|главная улица
+district|ˈdɪstrɪkt|район
+residential area|ˌrezɪˈdenʃl ˈeəriə|жилой район
+industrial area|ɪnˌdʌstriəl ˈeəriə|промзона
+slum|slʌm|трущобы
+landmark|ˈlændmɑːk|достопримечательность, ориентир
+monument|ˈmɒnjumənt|памятник
+bridge|brɪdʒ|мост
+tunnel|ˈtʌnl|туннель
+street light|ˈstriːt laɪt|уличный фонарь
+neighbour|ˈneɪbə|сосед
+lively|ˈlaɪvli|оживлённый
+vibrant|ˈvaɪbrənt|яркий, полный жизни
+noisy|ˈnɔɪzi|шумный
+polluted|pəˈluːtɪd|загрязнённый
+spacious|ˈspeɪʃəs|просторный
+cramped|kræmpt|тесный
+modernise|ˈmɒdənaɪz|модернизировать
+relocate|ˌriːləʊˈkeɪt|переезжать, перемещать
+move house|ˌmuːv ˈhaʊs|переезжать
+# culture|Культура и медиа
+art|ɑːt|искусство
+artist|ˈɑːtɪst|художник
+artistic|ɑːˈtɪstɪk|художественный
+artwork|ˈɑːtwɜːk|произведение искусства
+painting|ˈpeɪntɪŋ|живопись, картина
+sculpture|ˈskʌlptʃə|скульптура
+gallery|ˈɡæləri|галерея
+museum|mjuˈziːəm|музей
+exhibition|ˌeksɪˈbɪʃn|выставка
+heritage|ˈherɪtɪdʒ|наследие
+cultural heritage|ˌkʌltʃərəl ˈherɪtɪdʒ|культурное наследие
+historic|hɪˈstɒrɪk|исторический (значимый)
+historical|hɪˈstɒrɪkl|исторический
+festival|ˈfestɪvl|фестиваль
+performance|pəˈfɔːməns|выступление, спектакль
+perform|pəˈfɔːm|выступать, исполнять
+theatre|ˈθɪətə|театр
+play|pleɪ|пьеса; играть
+audience|ˈɔːdiəns|зрители, аудитория
+concert|ˈkɒnsət|концерт
+orchestra|ˈɔːkɪstrə|оркестр
+musician|mjuˈzɪʃn|музыкант
+classical music|ˌklæsɪkl ˈmjuːzɪk|классическая музыка
+lyrics|ˈlɪrɪks|текст песни
+album|ˈælbəm|альбом
+novel|ˈnɒvl|роман
+novelist|ˈnɒvəlɪst|писатель-романист
+author|ˈɔːθə|автор
+poetry|ˈpəʊətri|поэзия
+poet|ˈpəʊɪt|поэт
+fiction|ˈfɪkʃn|художественная литература
+non-fiction|ˌnɒn ˈfɪkʃn|документальная литература
+biography|baɪˈɒɡrəfi|биография
+plot|plɒt|сюжет
+genre|ˈʒɒnrə|жанр
+film industry|ˈfɪlm ˌɪndəstri|киноиндустрия
+director|dəˈrektə|режиссёр; директор
+actor|ˈæktə|актёр
+documentary|ˌdɒkjuˈmentri|документальный фильм
+media|ˈmiːdiə|СМИ
+mass media|ˌmæs ˈmiːdiə|средства массовой информации
+the press|ðə ˈpres|пресса
+newspaper|ˈnjuːzpeɪpə|газета
+magazine|ˌmæɡəˈziːn|журнал
+journalist|ˈdʒɜːnəlɪst|журналист
+journalism|ˈdʒɜːnəlɪzəm|журналистика
+headline|ˈhedlaɪn|заголовок
+article|ˈɑːtɪkl|статья
+broadcast|ˈbrɔːdkɑːst|транслировать; передача
+channel|ˈtʃænl|канал
+programme|ˈprəʊɡræm|программа, передача
+advertisement|ədˈvɜːtɪsmənt|реклама, объявление
+commercial|kəˈmɜːʃl|рекламный ролик; коммерческий
+censorship|ˈsensəʃɪp|цензура
+celebrity|səˈlebrəti|знаменитость
+influencer|ˈɪnfluənsə|блогер, инфлюенсер
+viewer|ˈvjuːə|зритель
+reader|ˈriːdə|читатель
+entertainment|ˌentəˈteɪnmənt|развлечение
+entertain|ˌentəˈteɪn|развлекать
+creative|kriˈeɪtɪv|творческий
+imagination|ɪˌmædʒɪˈneɪʃn|воображение
+inspire|ɪnˈspaɪə|вдохновлять
+inspiration|ˌɪnspəˈreɪʃn|вдохновение
+craft|krɑːft|ремесло
+handicraft|ˈhændikrɑːft|рукоделие
+folk|fəʊk|народный
+ceremony|ˈserəməni|церемония
+ritual|ˈrɪtʃuəl|ритуал
+costume|ˈkɒstjuːm|костюм
+national identity|ˌnæʃnəl aɪˈdentəti|национальная идентичность
+globalised culture|ˌɡləʊbəlaɪzd ˈkʌltʃə|глобализированная культура
+preserve traditions|prɪˌzɜːv trəˈdɪʃnz|сохранять традиции
+language barrier|ˈlæŋɡwɪdʒ ˌbæriə|языковой барьер
+translate|trænsˈleɪt|переводить
+translation|trænsˈleɪʃn|перевод
+review|rɪˈvjuː|рецензия, отзыв
+critic|ˈkrɪtɪk|критик
+masterpiece|ˈmɑːstəpiːs|шедевр
+talent|ˈtælənt|талант
+taste|teɪst|вкус
+trendy|ˈtrendi|модный
+# travel|Путешествия и туризм
+tourism|ˈtʊərɪzəm|туризм
+tourist|ˈtʊərɪst|турист
+tourist attraction|ˈtʊərɪst əˌtrækʃn|достопримечательность
+sightseeing|ˈsaɪtsiːɪŋ|осмотр достопримечательностей
+destination|ˌdestɪˈneɪʃn|пункт назначения
+holiday|ˈhɒlədeɪ|отпуск, каникулы
+vacation|veɪˈkeɪʃn|отпуск
+abroad|əˈbrɔːd|за границей
+overseas travel|ˌəʊvəsiːz ˈtrævl|зарубежные поездки
+travel|ˈtrævl|путешествовать
+traveller|ˈtrævələ|путешественник
+voyage|ˈvɔɪɪdʒ|путешествие (морское)
+excursion|ɪkˈskɜːʃn|экскурсия
+tour guide|ˈtʊə ɡaɪd|гид, экскурсовод
+guidebook|ˈɡaɪdbʊk|путеводитель
+itinerary|aɪˈtɪnərəri|маршрут поездки
+book|bʊk|бронировать; книга
+booking|ˈbʊkɪŋ|бронирование
+reservation|ˌrezəˈveɪʃn|бронь
+hotel|həʊˈtel|гостиница
+hostel|ˈhɒstl|хостел
+resort|rɪˈzɔːt|курорт
+campsite|ˈkæmpsaɪt|кемпинг
+check in|ˌtʃek ˈɪn|регистрироваться
+check out|ˌtʃek ˈaʊt|выписываться
+luggage|ˈlʌɡɪdʒ|багаж
+baggage|ˈbæɡɪdʒ|багаж
+suitcase|ˈsuːtkeɪs|чемодан
+backpack|ˈbækpæk|рюкзак
+passport|ˈpɑːspɔːt|паспорт
+visa|ˈviːzə|виза
+customs|ˈkʌstəmz|таможня
+border|ˈbɔːdə|граница
+airport|ˈeəpɔːt|аэропорт
+flight|flaɪt|рейс, полёт
+departure|dɪˈpɑːtʃə|отправление
+arrival|əˈraɪvl|прибытие
+cancel|ˈkænsl|отменять
+boarding pass|ˈbɔːdɪŋ pɑːs|посадочный талон
+jet lag|ˈdʒet læɡ|смена часовых поясов
+cruise|kruːz|круиз
+ferry|ˈferi|паром
+coach|kəʊtʃ|междугородний автобус
+souvenir|ˌsuːvəˈnɪə|сувенир
+local cuisine|ˌləʊkl kwɪˈziːn|местная кухня
+mass tourism|ˌmæs ˈtʊərɪzəm|массовый туризм
+ecotourism|ˈiːkəʊtʊərɪzəm|экотуризм
+package holiday|ˈpækɪdʒ ˌhɒlədeɪ|турпакет
+off the beaten track|ˌɒf ðə ˌbiːtn ˈtræk|вдали от туристических троп
+scenery|ˈsiːnəri|пейзаж
+breathtaking|ˈbreθteɪkɪŋ|захватывающий дух
+picturesque|ˌpɪktʃəˈresk|живописный
+remote|rɪˈməʊt|удалённый
+exotic|ɪɡˈzɒtɪk|экзотический
+adventure|ədˈventʃə|приключение
+explore the area|ɪkˌsplɔː ði ˈeəriə|исследовать окрестности
+backpacking|ˈbækpækɪŋ|путешествие с рюкзаком
+hospitality|ˌhɒspɪˈtæləti|гостеприимство
+culture shock|ˈkʌltʃə ʃɒk|культурный шок
+homesick|ˈhəʊmsɪk|скучающий по дому
+currency exchange|ˈkʌrənsi ɪksˌtʃeɪndʒ|обмен валюты
+insurance|ɪnˈʃʊərəns|страховка
+trip abroad|ˌtrɪp əˈbrɔːd|поездка за границу
+beach|biːtʃ|пляж
+island|ˈaɪlənd|остров
+mountain|ˈmaʊntən|гора
+valley|ˈvæli|долина
+lake|leɪk|озеро
+river|ˈrɪvə|река
+waterfall|ˈwɔːtəfɔːl|водопад
+coast|kəʊst|побережье
+# food|Еда, покупки, быт
+food|fuːd|еда
+meal|miːl|приём пищи
+breakfast|ˈbrekfəst|завтрак
+lunch|lʌntʃ|обед
+dinner|ˈdɪnə|ужин
+snack|snæk|перекус
+dish|dɪʃ|блюдо
+recipe|ˈresəpi|рецепт (блюда)
+ingredient|ɪnˈɡriːdiənt|ингредиент
+cuisine|kwɪˈziːn|кухня (национальная)
+cook|kʊk|готовить; повар
+chef|ʃef|шеф-повар
+bake|beɪk|печь
+boil|bɔɪl|варить, кипятить
+fry|fraɪ|жарить
+roast|rəʊst|запекать
+grill|ɡrɪl|жарить на гриле
+chop|tʃɒp|нарезать
+stir|stɜː|помешивать
+taste good|ˌteɪst ˈɡʊd|быть вкусным
+flavour|ˈfleɪvə|вкус, аромат
+spicy|ˈspaɪsi|острый, пряный
+sweet|swiːt|сладкий
+sour|ˈsaʊə|кислый
+bitter|ˈbɪtə|горький
+salty|ˈsɔːlti|солёный
+fresh|freʃ|свежий
+frozen|ˈfrəʊzn|замороженный
+raw|rɔː|сырой
+ripe|raɪp|спелый
+processed food|ˌprəʊsest ˈfuːd|обработанные продукты
+ready meal|ˈredi miːl|готовая еда
+takeaway|ˈteɪkəweɪ|еда навынос
+home-cooked|ˌhəʊm ˈkʊkt|домашний (о еде)
+vegetarian|ˌvedʒəˈteəriən|вегетарианец; вегетарианский
+vegan|ˈviːɡən|веган
+meat|miːt|мясо
+beef|biːf|говядина
+pork|pɔːk|свинина
+chicken|ˈtʃɪkɪn|курица
+lamb|læm|баранина
+fish|fɪʃ|рыба
+seafood|ˈsiːfuːd|морепродукты
+vegetables|ˈvedʒtəblz|овощи
+fruit|fruːt|фрукты
+grain|ɡreɪn|зерно
+rice|raɪs|рис
+bread|bred|хлеб
+flour|ˈflaʊə|мука
+dairy products|ˈdeəri ˌprɒdʌkts|молочные продукты
+cheese|tʃiːz|сыр
+butter|ˈbʌtə|сливочное масло
+egg|eɡ|яйцо
+sugar|ˈʃʊɡə|сахар
+salt|sɔːlt|соль
+oil|ɔɪl|масло (растительное); нефть
+sauce|sɔːs|соус
+soup|suːp|суп
+dessert|dɪˈzɜːt|десерт
+beverage|ˈbevərɪdʒ|напиток
+soft drink|ˌsɒft ˈdrɪŋk|безалкогольный напиток
+appetite|ˈæpɪtaɪt|аппетит
+starving|ˈstɑːvɪŋ|очень голодный
+portion size|ˈpɔːʃn saɪz|размер порции
+eating habits|ˈiːtɪŋ ˌhæbɪts|пищевые привычки
+food waste|ˈfuːd weɪst|пищевые отходы
+food supply|ˈfuːd səˌplaɪ|продовольственное снабжение
+restaurant|ˈrestrɒnt|ресторан
+café|ˈkæfeɪ|кафе
+menu|ˈmenjuː|меню
+waiter|ˈweɪtə|официант
+order food|ˌɔːdə ˈfuːd|заказывать еду
+bill|bɪl|счёт; законопроект
+tip|tɪp|чаевые; совет
+supermarket|ˈsuːpəmɑːkɪt|супермаркет
+grocery|ˈɡrəʊsəri|продуктовый магазин
+shop|ʃɒp|магазин; делать покупки
+shopping|ˈʃɒpɪŋ|покупки, шопинг
+shopper|ˈʃɒpə|покупатель
+shop assistant|ˈʃɒp əˌsɪstənt|продавец
+cashier|kæˈʃɪə|кассир
+checkout|ˈtʃekaʊt|касса
+receipt|rɪˈsiːt|чек
+refund|ˈriːfʌnd|возврат денег
+discount|ˈdɪskaʊnt|скидка
+bargain|ˈbɑːɡən|выгодная покупка; торговаться
+sale|seɪl|распродажа; продажа
+second-hand|ˌsekənd ˈhænd|подержанный
+brand-new|ˌbrænd ˈnjuː|совершенно новый
+luxury|ˈlʌkʃəri|роскошь
+consumerism|kənˈsjuːmərɪzəm|потребительство
+impulse buying|ˈɪmpʌls ˌbaɪɪŋ|импульсивные покупки
+household|ˈhaʊshəʊld|домохозяйство
+housework|ˈhaʊswɜːk|работа по дому
+chores|tʃɔːz|домашние дела
+laundry|ˈlɔːndri|стирка
+washing machine|ˈwɒʃɪŋ məˌʃiːn|стиральная машина
+dishwasher|ˈdɪʃwɒʃə|посудомоечная машина
+fridge|frɪdʒ|холодильник
+oven|ˈʌvn|духовка
+microwave|ˈmaɪkrəweɪv|микроволновка
+kitchen|ˈkɪtʃɪn|кухня
+furniture|ˈfɜːnɪtʃə|мебель
+bedroom|ˈbedruːm|спальня
+living room|ˈlɪvɪŋ ruːm|гостиная
+bathroom|ˈbɑːθruːm|ванная
+garden|ˈɡɑːdn|сад
+balcony|ˈbælkəni|балкон
+heating|ˈhiːtɪŋ|отопление
+air conditioning|ˈeə kənˌdɪʃənɪŋ|кондиционер
+electricity bill|ɪˌlekˈtrɪsəti bɪl|счёт за электричество
+clothes|kləʊðz|одежда
+clothing|ˈkləʊðɪŋ|одежда
+fashion|ˈfæʃn|мода
+outfit|ˈaʊtfɪt|наряд
+jacket|ˈdʒækɪt|куртка
+shoes|ʃuːz|обувь
+wear|weə|носить (одежду)
+fit|fɪt|подходить (по размеру)
+size|saɪz|размер
+cotton|ˈkɒtn|хлопок
+wool|wʊl|шерсть
+leather|ˈleðə|кожа (материал)
+jewellery|ˈdʒuːəlri|украшения
+accessory|əkˈsesəri|аксессуар
+cosmetics|kɒzˈmetɪks|косметика
+daily routine|ˌdeɪli ruːˈtiːn|распорядок дня
+wake up|ˌweɪk ˈʌp|просыпаться
+get up|ˌɡet ˈʌp|вставать
+have a shower|ˌhæv ə ˈʃaʊə|принимать душ
+tidy|ˈtaɪdi|опрятный; убирать
+clean|kliːn|чистый; убирать
+messy|ˈmesi|неряшливый, грязный
+cosy|ˈkəʊzi|уютный
+# people|Люди, отношения, характер
+family|ˈfæməli|семья
+parent|ˈpeərənt|родитель
+parenting|ˈpeərəntɪŋ|воспитание детей
+upbringing|ˈʌpbrɪŋɪŋ|воспитание
+bring up|ˌbrɪŋ ˈʌp|воспитывать; поднимать (тему)
+sibling|ˈsɪblɪŋ|брат или сестра
+relative|ˈrelətɪv|родственник
+ancestor|ˈænsestə|предок
+descendant|dɪˈsendənt|потомок
+spouse|spaʊs|супруг(а)
+husband|ˈhʌzbənd|муж
+wife|waɪf|жена
+marriage|ˈmærɪdʒ|брак
+married|ˈmærid|женатый, замужняя
+divorce|dɪˈvɔːs|развод
+wedding|ˈwedɪŋ|свадьба
+couple|ˈkʌpl|пара
+friendship|ˈfrendʃɪp|дружба
+close friend|ˌkləʊs ˈfrend|близкий друг
+acquaintance|əˈkweɪntəns|знакомый
+stranger|ˈstreɪndʒə|незнакомец
+childhood|ˈtʃaɪldhʊd|детство
+adulthood|ˈædʌlthʊd|взрослая жизнь
+old age|ˌəʊld ˈeɪdʒ|старость
+grow up|ˌɡrəʊ ˈʌp|расти, взрослеть
+look after|ˌlʊk ˈɑːftə|заботиться о
+get on with|ˌɡet ˈɒn wɪð|ладить с
+fall out|ˌfɔːl ˈaʊt|поссориться
+argument|ˈɑːɡjumənt|ссора; аргумент
+quarrel|ˈkwɒrəl|ссора; ссориться
+support each other|səˌpɔːt iːtʃ ˈʌðə|поддерживать друг друга
+generous|ˈdʒenərəs|щедрый
+selfish|ˈselfɪʃ|эгоистичный
+kind|kaɪnd|добрый
+cruel|ˈkruːəl|жестокий
+impatient|ɪmˈpeɪʃnt|нетерпеливый
+trustworthy|ˈtrʌstwɜːði|заслуживающий доверия
+loyal|ˈlɔɪəl|верный
+sincere|sɪnˈsɪə|искренний
+modest|ˈmɒdɪst|скромный
+arrogant|ˈærəɡənt|высокомерный
+shy|ʃaɪ|застенчивый
+outgoing|ˌaʊtˈɡəʊɪŋ|общительный
+sociable|ˈsəʊʃəbl|общительный
+introvert|ˈɪntrəvɜːt|интроверт
+extrovert|ˈekstrəvɜːt|экстраверт
+cheerful|ˈtʃɪəfl|жизнерадостный
+optimistic|ˌɒptɪˈmɪstɪk|оптимистичный
+pessimistic|ˌpesɪˈmɪstɪk|пессимистичный
+easy-going|ˌiːzi ˈɡəʊɪŋ|лёгкий в общении
+hard-working|ˌhɑːd ˈwɜːkɪŋ|трудолюбивый
+lazy|ˈleɪzi|ленивый
+determined|dɪˈtɜːmɪnd|целеустремлённый
+stubborn|ˈstʌbən|упрямый
+sensitive|ˈsensətɪv|чувствительный
+sensible|ˈsensəbl|благоразумный
+immature|ˌɪməˈtʃʊə|незрелый
+wise|waɪz|мудрый
+clever|ˈklevə|умный
+intelligent|ɪnˈtelɪdʒənt|умный
+stupid|ˈstjuːpɪd|глупый
+funny|ˈfʌni|смешной
+sense of humour|ˌsens əv ˈhjuːmə|чувство юмора
+humble|ˈhʌmbl|скромный
+caring|ˈkeərɪŋ|заботливый
+thoughtful|ˈθɔːtfl|внимательный, заботливый
+rude|ruːd|грубый
+respectful|rɪˈspektfl|уважительный
+jealous|ˈdʒeləs|ревнивый, завистливый
+envy|ˈenvi|зависть; завидовать
+mean|miːn|злой, скупой; значить
+reserved|rɪˈzɜːvd|сдержанный
+talkative|ˈtɔːkətɪv|разговорчивый
+punctual|ˈpʌŋktʃuəl|пунктуальный
+organised|ˈɔːɡənaɪzd|организованный
+feeling|ˈfiːlɪŋ|чувство
+happy|ˈhæpi|счастливый
+happiness|ˈhæpinəs|счастье
+sad|sæd|грустный
+sadness|ˈsædnəs|грусть
+upset|ʌpˈset|расстроенный
+disappointed|ˌdɪsəˈpɔɪntɪd|разочарованный
+satisfied|ˈsætɪsfaɪd|довольный
+excited|ɪkˈsaɪtɪd|взволнованный, в восторге
+bored|bɔːd|скучающий
+scared|skeəd|напуганный
+frightened|ˈfraɪtnd|испуганный
+embarrassed|ɪmˈbærəst|смущённый
+ashamed|əˈʃeɪmd|пристыженный
+confused|kənˈfjuːzd|сбитый с толку
+surprised|səˈpraɪzd|удивлённый
+shocked|ʃɒkt|шокированный
+relieved|rɪˈliːvd|испытывающий облегчение
+frustrated|frʌˈstreɪtɪd|раздосадованный
+irritated|ˈɪrɪteɪtɪd|раздражённый
+furious|ˈfjʊəriəs|разъярённый
+delighted|dɪˈlaɪtɪd|восхищённый, очень довольный
+thrilled|θrɪld|в восторге
+grateful for|ˈɡreɪtfl fɔː|благодарный за
+loneliness|ˈləʊnlinəs|одиночество
+love|lʌv|любовь; любить
+hatred|ˈheɪtrɪd|ненависть
+appearance|əˈpɪərəns|внешность
+good-looking|ˌɡʊd ˈlʊkɪŋ|привлекательный
+handsome|ˈhænsəm|красивый (о мужчине)
+pretty|ˈprɪti|симпатичная; довольно
+tall|tɔːl|высокий
+slim|slɪm|стройный
+height|haɪt|рост, высота
+weight|weɪt|вес
+age|eɪdʒ|возраст
+middle-aged|ˌmɪdl ˈeɪdʒd|среднего возраста
+personal life|ˌpɜːsənl ˈlaɪf|личная жизнь
+neighbourly|ˈneɪbəli|добрососедский
+hospitable|hɒˈspɪtəbl|гостеприимный
+gossip|ˈɡɒsɪp|сплетни; сплетничать
+compliment|ˈkɒmplɪmənt|комплимент
+apologise|əˈpɒlədʒaɪz|извиняться
+apology|əˈpɒlədʒi|извинение
+forgiveness|fəˈɡɪvnəs|прощение
+# leisure|Спорт и свободное время
+free time|ˌfriː ˈtaɪm|свободное время
+spare time|ˌspeə ˈtaɪm|свободное время
+hobby|ˈhɒbi|хобби
+pastime|ˈpɑːstaɪm|времяпрепровождение
+leisure activity|ˈleʒər ækˌtɪvəti|досуговое занятие
+sport|spɔːt|спорт
+sports facility|ˈspɔːts fəˌsɪləti|спортивный объект
+team sport|ˌtiːm ˈspɔːt|командный вид спорта
+individual sport|ˌɪndɪˌvɪdʒuəl ˈspɔːt|индивидуальный вид спорта
+athlete|ˈæθliːt|спортсмен
+player|ˈpleɪə|игрок
+tournament|ˈtʊənəmənt|турнир
+championship|ˈtʃæmpiənʃɪp|чемпионат
+match|mætʃ|матч
+win|wɪn|побеждать
+lose|luːz|проигрывать; терять
+draw|drɔː|ничья; рисовать
+score a goal|ˌskɔːr ə ˈɡəʊl|забить гол
+referee|ˌrefəˈriː|судья (в спорте)
+spectator|spekˈteɪtə|зритель
+fan|fæn|болельщик, фанат
+stadium|ˈsteɪdiəm|стадион
+pitch|pɪtʃ|поле (футбольное)
+swimming pool|ˈswɪmɪŋ puːl|бассейн
+track and field|ˌtræk ən ˈfiːld|лёгкая атлетика
+football|ˈfʊtbɔːl|футбол
+basketball|ˈbɑːskɪtbɔːl|баскетбол
+volleyball|ˈvɒlibɔːl|волейбол
+tennis|ˈtenɪs|теннис
+swimming|ˈswɪmɪŋ|плавание
+running|ˈrʌnɪŋ|бег
+jogging|ˈdʒɒɡɪŋ|пробежка
+cycling|ˈsaɪklɪŋ|езда на велосипеде
+hiking|ˈhaɪkɪŋ|пеший поход
+climbing|ˈklaɪmɪŋ|скалолазание
+skiing|ˈskiːɪŋ|лыжи
+martial arts|ˌmɑːʃl ˈɑːts|боевые искусства
+boxing|ˈbɒksɪŋ|бокс
+yoga|ˈjəʊɡə|йога
+chess|tʃes|шахматы
+board game|ˈbɔːd ɡeɪm|настольная игра
+video game|ˈvɪdiəʊ ɡeɪm|видеоигра
+gaming|ˈɡeɪmɪŋ|видеоигры (занятие)
+extreme sports|ɪkˌstriːm ˈspɔːts|экстремальные виды спорта
+stamina|ˈstæmɪnə|выносливость
+endurance|ɪnˈdjʊərəns|выносливость
+strength training|ˈstreŋθ ˌtreɪnɪŋ|силовые тренировки
+warm up|ˌwɔːm ˈʌp|разминаться
+train|treɪn|тренироваться; поезд
+practise|ˈpræktɪs|практиковаться
+compete|kəmˈpiːt|соревноваться
+professional athlete|prəˌfeʃənl ˈæθliːt|профессиональный спортсмен
+amateur|ˈæmətə|любитель
+reading|ˈriːdɪŋ|чтение
+drawing|ˈdrɔːɪŋ|рисование
+photography|fəˈtɒɡrəfi|фотография (занятие)
+gardening|ˈɡɑːdnɪŋ|садоводство
+fishing|ˈfɪʃɪŋ|рыбалка
+camping|ˈkæmpɪŋ|кемпинг, поход с палаткой
+dancing|ˈdɑːnsɪŋ|танцы
+singing|ˈsɪŋɪŋ|пение
+musical instrument|ˌmjuːzɪkl ˈɪnstrəmənt|музыкальный инструмент
+guitar|ɡɪˈtɑː|гитара
+piano|piˈænəʊ|пианино
+collect stamps|kəˌlekt ˈstæmps|собирать марки
+go out|ˌɡəʊ ˈaʊt|выходить (развлечься)
+hang out|ˌhæŋ ˈaʊt|тусоваться
+socialise|ˈsəʊʃəlaɪz|общаться
+party|ˈpɑːti|вечеринка
+cinema|ˈsɪnəmə|кинотеатр
+watch a film|ˌwɒtʃ ə ˈfɪlm|смотреть фильм
+streaming service|ˈstriːmɪŋ ˌsɜːvɪs|стриминговый сервис
+relaxing|rɪˈlæksɪŋ|расслабляющий
+enjoyable|ɪnˈdʒɔɪəbl|приятный
+challenging|ˈtʃælɪndʒɪŋ|сложный, бросающий вызов
+rewarding|rɪˈwɔːdɪŋ|приносящий удовлетворение
+time-consuming|ˈtaɪm kənˌsjuːmɪŋ|отнимающий много времени
+weekend|ˌwiːkˈend|выходные
+day off|ˌdeɪ ˈɒf|выходной день
+club|klʌb|клуб, кружок
+membership|ˈmembəʃɪp|членство
+sports club|ˈspɔːts klʌb|спортивная секция
+healthy lifestyle|ˌhelθi ˈlaɪfstaɪl|здоровый образ жизни
+physical education|ˌfɪzɪkl edʒuˈkeɪʃn|физкультура
+# phr|Фразовые глаголы
+break down|ˌbreɪk ˈdaʊn|ломаться; расстраиваться
+break out|ˌbreɪk ˈaʊt|вспыхивать (о войне, пожаре)
+break up|ˌbreɪk ˈʌp|расставаться
+bring about|ˌbrɪŋ əˈbaʊt|вызывать, приводить к
+call off|ˌkɔːl ˈɒf|отменять
+carry on|ˌkæri ˈɒn|продолжать
+carry out|ˌkæri ˈaʊt|выполнять, проводить
+catch up|ˌkætʃ ˈʌp|догонять
+come across|ˌkʌm əˈkrɒs|наткнуться на
+come up with|ˌkʌm ˈʌp wɪð|придумать
+count on|ˈkaʊnt ɒn|рассчитывать на
+cut down on|ˌkʌt ˈdaʊn ɒn|сократить потребление
+deal with|ˈdiːl wɪð|иметь дело с, справляться
+end up|ˌend ˈʌp|в итоге оказаться
+fill in|ˌfɪl ˈɪn|заполнять (форму)
+figure out|ˌfɪɡər ˈaʊt|понять, разобраться
+find time|ˌfaɪnd ˈtaɪm|найти время
+get over|ˌɡet ˈəʊvə|оправиться от
+get rid of|ˌɡet ˈrɪd əv|избавиться от
+give in|ˌɡɪv ˈɪn|сдаться, уступить
+give up|ˌɡɪv ˈʌp|бросить, сдаться
+go on|ˌɡəʊ ˈɒn|продолжать(ся)
+go through|ˌɡəʊ ˈθruː|пережить; просмотреть
+grow out of|ˌɡrəʊ ˈaʊt əv|перерасти
+hand in|ˌhænd ˈɪn|сдавать (работу)
+hold on|ˌhəʊld ˈɒn|подождать
+keep up with|ˌkiːp ˈʌp wɪð|не отставать от
+lay off|ˌleɪ ˈɒf|увольнять (по сокращению)
+let down|ˌlet ˈdaʊn|подводить
+look for|ˈlʊk fɔː|искать
+look into|ˌlʊk ˈɪntuː|изучать, расследовать
+look up|ˌlʊk ˈʌp|искать (в словаре)
+look up to|ˌlʊk ˈʌp tə|уважать, равняться на
+make up for|ˌmeɪk ˈʌp fə|компенсировать
+pass away|ˌpɑːs əˈweɪ|умереть
+pay off|ˌpeɪ ˈɒf|окупиться; выплатить
+pick up|ˌpɪk ˈʌp|подобрать; освоить
+point out|ˌpɔɪnt ˈaʊt|указывать
+put off|ˌpʊt ˈɒf|откладывать
+put up with|ˌpʊt ˈʌp wɪð|мириться с
+run out of|ˌrʌn ˈaʊt əv|израсходовать
+set up|ˌset ˈʌp|основать, установить
+settle down|ˌsetl ˈdaʊn|остепениться
+show off|ˌʃəʊ ˈɒf|хвастаться
+sort out|ˌsɔːt ˈaʊt|разобраться, уладить
+stand for|ˈstænd fɔː|означать
+stand out|ˌstænd ˈaʊt|выделяться
+take after|ˌteɪk ˈɑːftə|быть похожим на (родителя)
+take off|ˌteɪk ˈɒf|взлетать; снимать
+take on|ˌteɪk ˈɒn|брать на себя
+take over|ˌteɪk ˈəʊvə|взять под контроль
+take up|ˌteɪk ˈʌp|начать заниматься
+think over|ˌθɪŋk ˈəʊvə|обдумать
+turn down|ˌtɜːn ˈdaʊn|отклонить; убавить
+turn into|ˌtɜːn ˈɪntuː|превращаться в
+turn out|ˌtɜːn ˈaʊt|оказаться
+turn up|ˌtɜːn ˈʌp|появиться; прибавить
+use up|ˌjuːz ˈʌp|израсходовать
+wear out|ˌweər ˈaʊt|изнашивать(ся)
+work on|ˈwɜːk ɒn|работать над
+call for|ˈkɔːl fɔː|требовать, призывать
+cut off|ˌkʌt ˈɒf|отрезать, отключить
+fall behind|ˌfɔːl bɪˈhaɪnd|отставать
+get along|ˌɡet əˈlɒŋ|ладить
+get by|ˌɡet ˈbaɪ|сводить концы с концами
+look down on|ˌlʊk ˈdaʊn ɒn|смотреть свысока
+opt for|ˈɒpt fɔː|выбрать
+rule out|ˌruːl ˈaʊt|исключать
+sign up|ˌsaɪn ˈʌp|записаться
+speak up|ˌspiːk ˈʌp|высказаться
+step down|ˌstep ˈdaʊn|уйти с поста
+stick to|ˈstɪk tə|придерживаться
+take into account|ˌteɪk ˌɪntu əˈkaʊnt|принимать во внимание
+think ahead|ˌθɪŋk əˈhed|думать наперёд
+wipe out|ˌwaɪp ˈaʊt|уничтожить
+back up|ˌbæk ˈʌp|поддержать; сделать копию
+boil down to|ˌbɔɪl ˈdaʊn tə|сводиться к
+die out|ˌdaɪ ˈaʊt|вымирать
+draw up|ˌdrɔː ˈʌp|составлять (документ)
+fit in|ˌfɪt ˈɪn|вписываться
+iron out|ˌaɪən ˈaʊt|уладить
+live up to|ˌlɪv ˈʌp tə|оправдать (ожидания)
+phase out|ˌfeɪz ˈaʊt|постепенно отказаться
+pull down|ˌpʊl ˈdaʊn|сносить
+set off|ˌset ˈɒf|отправляться
+slow down|ˌsləʊ ˈdaʊn|замедлиться
+speed up|ˌspiːd ˈʌp|ускорить
+tear down|ˌteə ˈdaʊn|снести
+throw away|ˌθrəʊ əˈweɪ|выбросить
+try out|ˌtraɪ ˈaʊt|опробовать
+# nature|Природа и животные
+animal|ˈænɪml|животное
+mammal|ˈmæml|млекопитающее
+reptile|ˈreptaɪl|рептилия
+insect|ˈɪnsekt|насекомое
+bird|bɜːd|птица
+predator|ˈpredətə|хищник
+prey|preɪ|добыча, жертва
+herd|hɜːd|стадо
+flock|flɒk|стая (птиц), отара
+nest|nest|гнездо
+feather|ˈfeðə|перо
+fur|fɜː|мех
+wing|wɪŋ|крыло
+tail|teɪl|хвост
+claw|klɔː|коготь
+paw|pɔː|лапа
+pet|pet|домашнее животное
+domesticated|dəˈmestɪkeɪtɪd|одомашненный
+wild animal|ˌwaɪld ˈænɪml|дикое животное
+breed|briːd|порода; разводить
+hibernate|ˈhaɪbəneɪt|впадать в спячку
+survival|səˈvaɪvl|выживание
+adaptation|ˌædæpˈteɪʃn|адаптация
+instinct|ˈɪnstɪŋkt|инстинкт
+food chain|ˈfuːd tʃeɪn|пищевая цепь
+plant|plɑːnt|растение; сажать; завод
+tree|triː|дерево
+forest|ˈfɒrɪst|лес
+woodland|ˈwʊdlənd|лесистая местность
+leaf|liːf|лист
+root|ruːt|корень
+seed|siːd|семя
+flower|ˈflaʊə|цветок
+grass|ɡrɑːs|трава
+bush|bʊʃ|куст
+branch|brɑːntʃ|ветка; филиал
+bloom|bluːm|цвести
+wither|ˈwɪðə|увядать
+photosynthesis|ˌfəʊtəʊˈsɪnθəsɪs|фотосинтез
+oxygen|ˈɒksɪdʒən|кислород
+hydrogen|ˈhaɪdrədʒən|водород
+mineral|ˈmɪnərəl|минерал
+rock|rɒk|камень, скала
+sand|sænd|песок
+mud|mʌd|грязь
+stone|stəʊn|камень
+cliff|klɪf|утёс
+cave|keɪv|пещера
+hill|hɪl|холм
+volcano|vɒlˈkeɪnəʊ|вулкан
+continent|ˈkɒntɪnənt|континент
+equator|ɪˈkweɪtə|экватор
+hemisphere|ˈhemɪsfɪə|полушарие
+tide|taɪd|прилив и отлив
+wave|weɪv|волна
+stream|striːm|ручей; поток
+pond|pɒnd|пруд
+swamp|swɒmp|болото
+moon|muːn|луна
+sun|sʌn|солнце
+star|stɑː|звезда
+universe|ˈjuːnɪvɜːs|вселенная
+gravity|ˈɡrævəti|гравитация
+orbit|ˈɔːbɪt|орбита
+solar system|ˈsəʊlə ˌsɪstəm|Солнечная система
+sunlight|ˈsʌnlaɪt|солнечный свет
+shade|ʃeɪd|тень
+frost|frɒst|мороз, иней
+snow|snəʊ|снег
+ice|aɪs|лёд
+fog|fɒɡ|туман
+thunder|ˈθʌndə|гром
+lightning|ˈlaɪtnɪŋ|молния
+breeze|briːz|лёгкий ветер
+tornado|tɔːˈneɪdəʊ|торнадо
+monsoon|mɒnˈsuːn|муссон
+tsunami|tsuːˈnɑːmi|цунами
+avalanche|ˈævəlɑːnʃ|лавина
+landslide|ˈlændslaɪd|оползень
+climate zone|ˈklaɪmət zəʊn|климатический пояс
+arid|ˈærɪd|засушливый
+fertile|ˈfɜːtaɪl|плодородный
+barren|ˈbærən|бесплодный
+dense|dens|густой, плотный
+abundant|əˈbʌndənt|обильный
+scarce resources|ˌskeəs rɪˈzɔːsɪz|скудные ресурсы
+habitat loss|ˈhæbɪtæt lɒs|потеря среды обитания
+# science|Наука и цифры
+number|ˈnʌmbə|число
+digit|ˈdɪdʒɪt|цифра
+total|ˈtəʊtl|итог; общий
+sum|sʌm|сумма
+multiply|ˈmʌltɪplaɪ|умножать
+subtract|səbˈtrækt|вычитать
+divide by|dɪˈvaɪd baɪ|делить на
+decimal|ˈdesɪml|десятичный
+fraction|ˈfrækʃn|дробь
+equal to|ˈiːkwəl tə|равный
+dimension|daɪˈmenʃn|измерение, размер
+length|leŋθ|длина
+width|wɪdθ|ширина
+depth|depθ|глубина
+volume|ˈvɒljuːm|объём; громкость
+weigh|weɪ|весить
+mass|mæs|масса
+density|ˈdensəti|плотность
+speed|spiːd|скорость
+velocity|vəˈlɒsəti|скорость (физ.)
+energy|ˈenədʒi|энергия
+heat|hiːt|тепло, жара
+liquid|ˈlɪkwɪd|жидкость
+solid|ˈsɒlɪd|твёрдое тело; твёрдый
+gas|ɡæs|газ
+substance|ˈsʌbstəns|вещество
+material|məˈtɪəriəl|материал
+metal|ˈmetl|металл
+iron|ˈaɪən|железо; утюг
+steel|stiːl|сталь
+copper|ˈkɒpə|медь
+gold|ɡəʊld|золото
+silver|ˈsɪlvə|серебро
+plastic|ˈplæstɪk|пластик
+glass|ɡlɑːs|стекло
+wood|wʊd|дерево (материал)
+paper|ˈpeɪpə|бумага
+fibre|ˈfaɪbə|волокно
+atom|ˈætəm|атом
+molecule|ˈmɒlɪkjuːl|молекула
+cell|sel|клетка
+gene|dʒiːn|ген
+DNA|ˌdiː en ˈeɪ|ДНК
+organism|ˈɔːɡənɪzəm|организм
+reaction|riˈækʃn|реакция
+chemical reaction|ˌkemɪkl riˈækʃn|химическая реакция
+dissolve|dɪˈzɒlv|растворять(ся)
+evaporate|ɪˈvæpəreɪt|испаряться
+condense|kənˈdens|конденсироваться
+freeze|friːz|замерзать
+melt|melt|таять
+sample|ˈsɑːmpl|образец
+specimen|ˈspesɪmən|образец, экземпляр
+observe|əbˈzɜːv|наблюдать
+observation|ˌɒbzəˈveɪʃn|наблюдение
+finding|ˈfaɪndɪŋ|результат исследования
+data collection|ˈdeɪtə kəˌlekʃn|сбор данных
+graph|ɡrɑːf|график
+calculation|ˌkælkjuˈleɪʃn|вычисление
+accuracy|ˈækjərəsi|точность
+error|ˈerə|ошибка, погрешность
+laboratory equipment|ləˈbɒrətri ɪˈkwɪpmənt|лабораторное оборудование
+scientific method|ˌsaɪənˌtɪfɪk ˈmeθəd|научный метод
+astronomy|əˈstrɒnəmi|астрономия
+geology|dʒiˈɒlədʒi|геология
+anthropology|ˌænθrəˈpɒlədʒi|антропология
+archaeology|ˌɑːkiˈɒlədʒi|археология
+sociology|ˌsəʊsiˈɒlədʒi|социология
+linguistics|lɪŋˈɡwɪstɪks|лингвистика
+statistician|ˌstætɪˈstɪʃn|статистик
+fossil|ˈfɒsl|окаменелость
+dinosaur|ˈdaɪnəsɔː|динозавр
+# adv2|Продвинутые слова (C1)
+abolish|əˈbɒlɪʃ|отменять, упразднять
+absurd|əbˈsɜːd|абсурдный
+accelerate|əkˈseləreɪt|ускорять(ся)
+acknowledge|əkˈnɒlɪdʒ|признавать
+adverse|ˈædvɜːs|неблагоприятный
+alleviate|əˈliːvieɪt|облегчать, смягчать
+ample|ˈæmpl|достаточный, обильный
+apprehensive|ˌæprɪˈhensɪv|опасающийся
+articulate|ɑːˈtɪkjələt|красноречивый; чётко выражать
+astonishing|əˈstɒnɪʃɪŋ|поразительный
+bewildered|bɪˈwɪldəd|сбитый с толку
+burden|ˈbɜːdn|бремя
+catastrophe|kəˈtæstrəfi|катастрофа
+cherish|ˈtʃerɪʃ|дорожить
+coerce|kəʊˈɜːs|принуждать
+commence|kəˈmens|начинать(ся)
+compelling|kəmˈpelɪŋ|убедительный
+comply|kəmˈplaɪ|соблюдать, подчиняться
+conceal|kənˈsiːl|скрывать
+concede|kənˈsiːd|признавать, уступать
+condemn|kənˈdem|осуждать
+conscientious|ˌkɒnʃiˈenʃəs|добросовестный
+conspicuous|kənˈspɪkjuəs|заметный, бросающийся в глаза
+contemplate|ˈkɒntəmpleɪt|размышлять, обдумывать
+counterpart|ˈkaʊntəpɑːt|аналог, коллега
+curb|kɜːb|обуздывать, ограничивать
+daunting|ˈdɔːntɪŋ|пугающий, обескураживающий
+decisive|dɪˈsaɪsɪv|решительный
+deliberate|dɪˈlɪbərət|преднамеренный
+detrimental|ˌdetrɪˈmentl|вредный
+devastating|ˈdevəsteɪtɪŋ|разрушительный
+dilemma|dɪˈlemə|дилемма
+diligent|ˈdɪlɪdʒənt|усердный
+disparity|dɪˈspærəti|неравенство, различие
+drastic|ˈdræstɪk|радикальный, крутой
+eloquent|ˈeləkwənt|красноречивый
+embrace|ɪmˈbreɪs|принимать, обнимать
+endeavour|ɪnˈdevə|стремление; стараться
+enhance quality|ɪnˌhɑːns ˈkwɒləti|повышать качество
+exacerbate|ɪɡˈzæsəbeɪt|усугублять
+exaggerate|ɪɡˈzædʒəreɪt|преувеличивать
+excel|ɪkˈsel|преуспевать
+feasible|ˈfiːzəbl|осуществимый
+flourish|ˈflʌrɪʃ|процветать
+foster|ˈfɒstə|способствовать, развивать
+frugal|ˈfruːɡl|бережливый
+futile|ˈfjuːtaɪl|бесполезный, тщетный
+hamper|ˈhæmpə|мешать, препятствовать
+hinder|ˈhɪndə|препятствовать
+hostile|ˈhɒstaɪl|враждебный
+imminent|ˈɪmɪnənt|неминуемый
+impair|ɪmˈpeə|ухудшать, ослаблять
+impartial|ɪmˈpɑːʃl|беспристрастный
+incentive scheme|ɪnˈsentɪv skiːm|система поощрений
+indispensable|ˌɪndɪˈspensəbl|незаменимый
+inevitably|ɪnˈevɪtəbli|неизбежно
+inferior|ɪnˈfɪəriə|худший, низший
+inflict|ɪnˈflɪkt|наносить (ущерб)
+ingenious|ɪnˈdʒiːniəs|изобретательный
+innate|ɪˈneɪt|врождённый
+jeopardise|ˈdʒepədaɪz|ставить под угрозу
+lucrative|ˈluːkrətɪv|прибыльный
+meticulous|məˈtɪkjələs|тщательный
+mundane|mʌnˈdeɪn|обыденный
+negligible|ˈneɡlɪdʒəbl|ничтожный, незначительный
+notorious|nəʊˈtɔːriəs|печально известный
+nurture|ˈnɜːtʃə|воспитывать, взращивать
+obstacle|ˈɒbstəkl|препятствие
+overwhelming|ˌəʊvəˈwelmɪŋ|подавляющий, ошеломляющий
+paramount|ˈpærəmaʊnt|первостепенный
+perpetuate|pəˈpetʃueɪt|увековечивать, сохранять
+pervasive|pəˈveɪsɪv|всепроникающий
+pinpoint|ˈpɪnpɔɪnt|точно определить
+pragmatic|præɡˈmætɪk|прагматичный
+precarious|prɪˈkeəriəs|ненадёжный, шаткий
+predominant|prɪˈdɒmɪnənt|преобладающий
+prevalent|ˈprevələnt|распространённый
+profound|prəˈfaʊnd|глубокий
+prolong|prəˈlɒŋ|продлевать
+prominent|ˈprɒmɪnənt|выдающийся, видный
+prosperity|prɒˈsperəti|процветание
+prosperous|ˈprɒspərəs|процветающий
+rampant|ˈræmpənt|безудержный
+reconcile|ˈrekənsaɪl|примирять
+relentless|rɪˈlentləs|неустанный, беспощадный
+resilient|rɪˈzɪliənt|стойкий, жизнестойкий
+resilience|rɪˈzɪliəns|стойкость
+scrutiny|ˈskruːtəni|тщательная проверка
+setback|ˈsetbæk|неудача, препятствие
+skeptical|ˈskeptɪkl|скептический
+soaring|ˈsɔːrɪŋ|стремительно растущий
+spontaneous|spɒnˈteɪniəs|спонтанный
+stagnant|ˈstæɡnənt|застойный
+stringent|ˈstrɪndʒənt|строгий
+subtle|ˈsʌtl|тонкий, едва заметный
+superficial|ˌsuːpəˈfɪʃl|поверхностный
+susceptible|səˈseptəbl|восприимчивый
+tangible|ˈtændʒəbl|ощутимый
+tedious|ˈtiːdiəs|утомительный, нудный
+thrive|θraɪv|процветать
+trivial|ˈtrɪviəl|незначительный
+turmoil|ˈtɜːmɔɪl|смятение, беспорядки
+unprecedented|ʌnˈpresɪdentɪd|беспрецедентный
+upheaval|ʌpˈhiːvl|переворот, потрясение
+vulnerable|ˈvʌlnərəbl|уязвимый
+wholesome|ˈhəʊlsəm|полезный, здоровый
+yield|jiːld|приносить (урожай); уступать
+zealous|ˈzeləs|усердный, рьяный
+# speak|Для Speaking
+absolutely love|ˌæbsəluːtli ˈlʌv|обожать
+be keen on|bi ˈkiːn ɒn|увлекаться
+be fond of|bi ˈfɒnd əv|любить, увлекаться
+be into|bi ˈɪntuː|увлекаться (разг.)
+can't stand|ˌkɑːnt ˈstænd|терпеть не могу
+to be honest|tə bi ˈɒnɪst|честно говоря
+as far as I know|əz ˌfɑːr əz aɪ ˈnəʊ|насколько я знаю
+it depends|ɪt dɪˈpendz|зависит от обстоятельств
+I would say|aɪ wʊd ˈseɪ|я бы сказал
+off the top of my head|ˌɒf ðə ˌtɒp əv maɪ ˈhed|навскидку
+to tell the truth|tə ˌtel ðə ˈtruːθ|по правде говоря
+broadly speaking|ˌbrɔːdli ˈspiːkɪŋ|в широком смысле
+come to mind|ˌkʌm tə ˈmaɪnd|приходить на ум
+look back|ˌlʊk ˈbæk|оглядываться назад
+memorable|ˈmemərəbl|запоминающийся
+unforgettable|ˌʌnfəˈɡetəbl|незабываемый
+once in a lifetime|ˌwʌns ɪn ə ˈlaɪftaɪm|раз в жизни
+from time to time|frəm ˌtaɪm tə ˈtaɪm|время от времени
+every now and then|ˌevri ˌnaʊ ən ˈðen|время от времени
+on a daily basis|ɒn ə ˈdeɪli ˌbeɪsɪs|ежедневно
+these days|ˈðiːz deɪz|в наши дни
+in the future|ɪn ðə ˈfjuːtʃə|в будущем
+hometown|ˈhəʊmtaʊn|родной город
+dream job|ˌdriːm ˈdʒɒb|работа мечты
+favourite|ˈfeɪvərɪt|любимый
+childhood memory|ˌtʃaɪldhʊd ˈmeməri|детское воспоминание
+make friends|ˌmeɪk ˈfrendz|заводить друзей
+keep in touch|ˌkiːp ɪn ˈtʌtʃ|поддерживать связь
+spend time with|ˈspend taɪm wɪð|проводить время с
+take a break|ˌteɪk ə ˈbreɪk|сделать перерыв
+recharge my batteries|riːˌtʃɑːdʒ maɪ ˈbætriz|восстановить силы
+unwind|ˌʌnˈwaɪnd|расслабиться
+let off steam|ˌlet ɒf ˈstiːm|выпустить пар
+a piece of cake|ə ˌpiːs əv ˈkeɪk|проще простого
+over the moon|ˌəʊvə ðə ˈmuːn|на седьмом небе
+under the weather|ˌʌndə ðə ˈweðə|неважно себя чувствовать
+hit the books|ˌhɪt ðə ˈbʊks|засесть за учёбу
+in the long term|ɪn ðə ˈlɒŋ tɜːm|в долгосрочной перспективе
+pros and cons|ˌprəʊz ən ˈkɒnz|плюсы и минусы
+a great deal of|ə ˌɡreɪt ˈdiːl əv|большое количество
+a wide range of|ə ˌwaɪd ˈreɪndʒ əv|широкий спектр
+play a role|ˌpleɪ ə ˈrəʊl|играть роль
+have an impact|ˌhæv ən ˈɪmpækt|оказывать влияние
+make a difference|ˌmeɪk ə ˈdɪfrəns|иметь значение, влиять
+take advantage of|ˌteɪk ədˈvɑːntɪdʒ əv|воспользоваться
+pay attention|ˌpeɪ əˈtenʃn|обращать внимание
+make progress|ˌmeɪk ˈprəʊɡres|добиваться прогресса
+make a decision|ˌmeɪk ə dɪˈsɪʒn|принимать решение
+do research|ˌduː rɪˈsɜːtʃ|проводить исследование
+gain experience|ˌɡeɪn ɪkˈspɪəriəns|набираться опыта
+meet a deadline|ˌmiːt ə ˈdedlaɪn|уложиться в срок
+face a problem|ˌfeɪs ə ˈprɒbləm|столкнуться с проблемой
+tackle a problem|ˌtækl ə ˈprɒbləm|решать проблему
+pose a threat|ˌpəʊz ə ˈθret|представлять угрозу
+reach a conclusion|ˌriːtʃ ə kənˈkluːʒn|прийти к выводу
+draw a conclusion|ˌdrɔː ə kənˈkluːʒn|сделать вывод
+strike a balance|ˌstraɪk ə ˈbæləns|найти баланс
+meet the needs|ˌmiːt ðə ˈniːdz|удовлетворять потребности
+set an example|ˌset ən ɪɡˈzɑːmpl|подавать пример
+take responsibility|ˌteɪk rɪˌspɒnsəˈbɪləti|брать ответственность
+a matter of time|ə ˌmætər əv ˈtaɪm|вопрос времени
+at the same time|ət ðə ˌseɪm ˈtaɪm|в то же время
+by and large|ˌbaɪ ən ˈlɑːdʒ|в целом
+all in all|ˌɔːl ɪn ˈɔːl|в общем и целом
+first and foremost|ˌfɜːst ən ˈfɔːməʊst|прежде всего
+last but not least|ˌlɑːst bət nɒt ˈliːst|последнее по порядку, но не по важности
+needless to say|ˌniːdləs tə ˈseɪ|само собой разумеется
+it goes without saying|ɪt ˌɡəʊz wɪˌðaʊt ˈseɪɪŋ|само собой разумеется
+the bottom line|ðə ˌbɒtəm ˈlaɪn|суть, итог
+in a nutshell|ɪn ə ˈnʌtʃel|в двух словах

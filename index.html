@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1E6A86">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>IELTS Слова</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: one narrow study column; the word card is the only raised object */
+:root{
+  --bg:#F3F5F7; --surface:#FFFFFF; --ink:#16213A; --muted:#5D6880; --line:#DDE2EA;
+  --accent:#1E6A86; --accent-soft:#E1EEF3; --good:#2E7A4C; --good-soft:#E3F1E8; --bad:#B8402B; --bad-soft:#F7E4E0;
+  --f-display:"Onest","Segoe UI",system-ui,sans-serif;
+  --f-body:"Onest","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0F1522; --surface:#182133; --ink:#E6EAF2; --muted:#9AA5BB; --line:#2A3550;
+  --accent:#5DB3D1; --accent-soft:#1B3442; --good:#5CC48A; --good-soft:#173326; --bad:#F08A73; --bad-soft:#3A1F1A; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0F1522; --surface:#182133; --ink:#E6EAF2; --muted:#9AA5BB; --line:#2A3550;
+  --accent:#5DB3D1; --accent-soft:#1B3442; --good:#5CC48A; --good-soft:#173326; --bad:#F08A73; --bad-soft:#3A1F1A; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.5}
+.wrap{max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-family:var(--f-display);font-weight:700;font-size:1.35rem;margin:0;letter-spacing:-.01em}
+h1 span{color:var(--accent)}
+.today{display:flex;align-items:center;gap:10px;font-size:.88rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.meter{height:6px;width:110px;background:var(--line);border-radius:3px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent)}
+nav.tabs{display:flex;flex-wrap:wrap;gap:2px;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+nav.tabs button{font:inherit;font-weight:600;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 14px;color:var(--muted);cursor:pointer;white-space:nowrap}
+nav.tabs button[aria-selected="true"]{color:var(--ink);border-color:var(--accent)}
+.label{font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600;margin:20px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:.9rem;padding:6px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;cursor:pointer}
+.chip small{opacity:.7;margin-left:6px;font-variant-numeric:tabular-nums}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;font-weight:500;border:0;background:none;color:var(--ink);padding:9px 16px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.hint{color:var(--muted);font-size:.9rem;margin:8px 0 0}
+.btn{font:inherit;font-weight:600;padding:12px 20px;border-radius:10px;border:1px solid transparent;cursor:pointer}
+.btn.primary{background:var(--accent);color:var(--surface)}
+.btn.ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.btn.good{background:var(--good-soft);color:var(--good);border-color:var(--good)}
+.btn.bad{background:var(--bad-soft);color:var(--bad);border-color:var(--bad)}
+.btn small{font-weight:400;opacity:.7;margin-left:6px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;margin-top:16px}
+.plan{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.plan p{margin:0}
+.plan .big{font-weight:600;font-size:1.05rem}
+.topline{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.linkbtn{font:inherit;font-size:.85rem;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;padding:4px}
+.word{font-family:var(--f-display);font-weight:700;font-size:clamp(1.7rem,6vw,2.4rem);letter-spacing:-.01em;margin:22px 0 4px;text-align:center;overflow-wrap:anywhere;text-wrap:balance}
+.ipa{display:flex;justify-content:center;align-items:center;gap:10px;color:var(--muted);font-size:1.05rem}
+.speak{background:none;border:1px solid var(--line);border-radius:50%;width:34px;height:34px;color:var(--muted);cursor:pointer;display:inline-grid;place-items:center}
+.ru{text-align:center;font-size:1.25rem;font-weight:600;margin-top:16px;text-wrap:balance}
+.ex{text-align:center;color:var(--muted);font-style:italic;margin-top:6px;max-width:52ch;margin-inline:auto}
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.opts{display:grid;gap:10px;margin-top:22px}
+.opt{display:flex;gap:12px;align-items:baseline;text-align:left;font:inherit;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);cursor:pointer}
+.opt kbd{font-family:inherit;font-size:.8rem;color:var(--muted)}
+.opt.right{border-color:var(--good);background:var(--good-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt:disabled{cursor:default}
+input.answer{font:inherit;font-size:1.2rem;width:100%;box-sizing:border-box;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);text-align:center;margin-top:20px}
+.feedback{text-align:center;margin-top:14px;font-weight:600}
+.feedback.good{color:var(--good)} .feedback.bad{color:var(--bad)}
+.summary{display:flex;gap:24px;justify-content:center;margin:16px 0;font-variant-numeric:tabular-nums}
+.summary b{display:block;font-family:var(--f-display);font-size:1.8rem;text-align:center}
+.summary .g{color:var(--good)} .summary .r{color:var(--bad)}
+ul.miss{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px}
+ul.miss li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:6px 0}
+ul.miss span{color:var(--muted);text-align:right}
+input.search{font:inherit;width:100%;box-sizing:border-box;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);margin-top:14px}
+.tbl{overflow-x:auto;margin-top:10px}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+td.en{font-weight:600} td.ipa-c{color:var(--muted);white-space:nowrap}
+.pill{font-size:.75rem;padding:2px 8px;border-radius:999px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pill.new{background:var(--line);color:var(--muted)}
+.pill.learning{background:var(--accent-soft);color:var(--accent)}
+.pill.learned{background:var(--good-soft);color:var(--good)}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+.kpi b{display:block;font-family:var(--f-display);font-weight:600;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.kpi span{font-size:.8rem;color:var(--muted)}
+.bars{display:grid;gap:4px}
+.bar-row{display:grid;grid-template-columns:minmax(0,9rem) minmax(0,1fr) auto;gap:12px;align-items:center;padding:6px 0;font-size:.92rem}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;display:flex}
+.bar i.l{background:var(--good)} .bar i.p{background:var(--accent);opacity:.55}
+.num{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.85rem}
+.legend{display:flex;gap:16px;font-size:.8rem;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.empty{color:var(--muted)}
+.sync{font-size:.8rem;color:var(--muted);margin-top:28px}
+textarea.backup{font:inherit;font-size:.85rem;width:100%;box-sizing:border-box;margin-top:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);resize:vertical}
+@media (max-width:480px){.kpi b{font-size:1.2rem}.bar-row{grid-template-columns:minmax(0,6.5rem) minmax(0,1fr) auto}}
+@media (prefers-reduced-motion:no-preference){.card{animation:rise .18s ease-out}}
+@keyframes rise{from{transform:translateY(4px)}to{transform:none}}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>IELTS <span>Слова</span></h1>
+    <div class="today" id="today"></div>
+  </header>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-act="tab" data-v="learn" id="tab-learn">Учить</button>
+    <button role="tab" data-act="tab" data-v="words" id="tab-words">Все слова</button>
+    <button role="tab" data-act="tab" data-v="stats" id="tab-stats">Статистика</button>
+  </nav>
+  <main id="main"></main>
+  <p class="sync" id="sync">Прогресс сохраняется в этом браузере.</p>
+</div>
+
+<script>
+let TOPICS = [], ALL = []; // filled from words.txt
+function parseWords(txt) {
+  const topics = []; let cur = null;
+  for (const raw of txt.split("\n")) {
+    const l = raw.trim(); if (!l) continue;
+    if (l[0] === "#") { const [key, name] = l.slice(1).trim().split("|"); cur = {key, name, words: []}; topics.push(cur); continue; }
+    if (!cur) continue;
+    const [en, ipa, ru, ex = ""] = l.split("|");
+    if (en && ru) cur.words.push({en, ipa, ru, ex, topic: cur.key});
+  }
+  return topics;
+}
+const INTERVALS = [0, 1, 3, 7, 14, 30]; // days until next review, by box
+const LEARNED = 4, DAILY_NEW = 15, SESSION = 15, DAY = 864e5, LS = "ielts-words-v1";
+const MODES = {flash: ["Карточки", "Смотришь слово, вспоминаешь перевод и честно отвечаешь: знал или нет."],
+               quiz: ["Тест", "Выбираешь правильный перевод из четырёх вариантов. Клавиши 1–4."],
+               write: ["Написание", "Видишь перевод и пример, пишешь слово по-английски. Проверяет орфографию."]};
+
+const todayStr = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+const fresh = () => ({w: {}, day: {date: todayStr(), fresh: 0}});
+function loadLocal() { try { const v = JSON.parse(localStorage.getItem(LS)); if (v && v.w) return v; } catch (e) {} return fresh(); }
+let P = loadLocal();
+function rollDay() { if (!P.day || P.day.date !== todayStr()) P.day = {date: todayStr(), fresh: 0}; }
+
+// Leitner step: correct moves one box up, wrong drops to box 0 (due again now)
+function nextState(s, correct, now) {
+  s = {...s};
+  if (correct) { s.b = Math.min(s.b + 1, INTERVALS.length - 1); s.ok++; s.d = now + INTERVALS[s.b] * DAY; }
+  else { s.b = 0; s.er++; s.d = now; }
+  return s;
+}
+console.assert(nextState({b:0,d:0,ok:0,er:0}, true, 0).d === DAY, "new word answered right -> due tomorrow");
+console.assert(nextState({b:3,d:0,ok:3,er:0}, false, 5).b === 0 && nextState({b:3,d:0,ok:3,er:0}, false, 5).d === 5, "wrong -> box 0, due now");
+console.assert(nextState({b:5,d:0,ok:5,er:0}, true, 0).b === 5, "box is capped");
+
+const st = w => P.w[w.en];
+const status = w => { const s = st(w); return !s ? "new" : s.b >= LEARNED ? "learned" : "learning"; };
+const isDue = (w, now) => { const s = st(w); return !!s && s.d <= now; };
+const pool = key => key === "all" ? ALL : TOPICS.find(t => t.key === key).words;
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const norm = s => s.toLowerCase().replace(/[^a-z]/g, "");
+const fmtDate = t => new Date(t).toLocaleDateString("ru-RU", {day: "numeric", month: "long"});
+
+function answer(w, correct) {
+  rollDay();
+  let s = st(w);
+  if (!s) { s = {b: 0, d: 0, ok: 0, er: 0}; P.day.fresh++; }
+  P.w[w.en] = nextState(s, correct, Date.now());
+  persist();
+}
+
+function plan(key, extra) {
+  rollDay();
+  const now = Date.now(), words = pool(key);
+  const due = words.filter(w => isDue(w, now)).sort((a, b) => st(a).d - st(b).d).slice(0, SESSION);
+  const newLeft = extra ? SESSION : Math.max(0, DAILY_NEW - P.day.fresh);
+  const news = shuffle(words.filter(w => !st(w))).slice(0, Math.min(newLeft, SESSION - due.length));
+  return {due, news};
+}
+
+/* ---------- storage: browser always, Claude account when available ---------- */
+let db = null, uid = null, saving = false, dirty = false;
+function persist() {
+  try { localStorage.setItem(LS, JSON.stringify(P)); } catch (e) {}
+  if (!db || !uid) return;
+  if (saving) { dirty = true; return; }
+  saving = true;
+  db.doc("data/users/" + uid + "/progress").set(P).catch(() => {}).finally(() => { saving = false; if (dirty) { dirty = false; persist(); } });
+}
+function mergeRemote(remote) {
+  const r = JSON.parse(JSON.stringify(remote)); r.w = r.w || {};
+  let changed = false;
+  for (const [k, v] of Object.entries(P.w)) {
+    const rv = r.w[k];
+    if (!rv || v.ok + v.er > rv.ok + rv.er) { r.w[k] = v; changed = true; }
+  }
+  if (!r.day || (P.day && P.day.date === todayStr() && (r.day.date !== P.day.date || P.day.fresh > r.day.fresh))) { r.day = P.day; changed = true; }
+  P = r; return changed;
+}
+(async () => {
+  if (!window.claude || !window.claude.use) return;
+  try {
+    const [d, u] = await Promise.all([claude.use("db"), claude.use("user")]);
+    if (!d || !u) return;
+    const id = await u.id();
+    if (!id) return;
+    const snap = await d.doc("data/users/" + id + "/progress").get();
+    db = d; uid = id;
+    const changed = snap.exists ? mergeRemote(snap.data()) : Object.keys(P.w).length > 0;
+    document.getElementById("sync").textContent = "Прогресс сохраняется в твоём аккаунте Claude и виден с любого устройства.";
+    if (changed) persist();
+    if (!ui.session) render();
+  } catch (e) {}
+})();
+
+/* ---------- UI ---------- */
+const ui = {tab: "learn", topic: "all", mode: "flash", wtopic: "all", q: "", session: null};
+const main = document.getElementById("main");
+const canSpeak = "speechSynthesis" in window;
+const speakIcon = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>`;
+function speak(t) { try { const u = new SpeechSynthesisUtterance(t); u.lang = "en-GB"; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} }
+
+function renderHeader() {
+  rollDay();
+  const now = Date.now(), due = ALL.filter(w => isDue(w, now)).length;
+  const n = Math.min(P.day.fresh, DAILY_NEW);
+  document.getElementById("today").innerHTML =
+    `<span>Новых сегодня ${P.day.fresh}/${DAILY_NEW}</span><span class="meter" aria-hidden="true"><i style="width:${n / DAILY_NEW * 100}%"></i></span><span>Повторить: ${due}</span>`;
+  for (const t of ["learn", "words", "stats"]) document.getElementById("tab-" + t).setAttribute("aria-selected", ui.tab === t);
+}
+
+function render() {
+  if (!ALL.length) return;
+  renderHeader();
+  if (ui.tab === "learn") ui.session ? renderStep() : renderSetup();
+  else if (ui.tab === "words") renderWords();
+  else renderStats();
+}
+
+function topicChips(sel, act) {
+  const all = [{key: "all", name: "Все темы", words: ALL}, ...TOPICS];
+  return `<div class="chips">${all.map(t => {
+    const learned = t.words.filter(w => status(w) === "learned").length;
+    return `<button class="chip" data-act="${act}" data-v="${t.key}" aria-pressed="${sel === t.key}">${t.name}<small>${learned}/${t.words.length}</small></button>`;
+  }).join("")}</div>`;
+}
+
+function renderSetup(extra) {
+  const {due, news} = plan(ui.topic, extra);
+  let box;
+  if (due.length + news.length) {
+    box = `<div><p class="big">${due.length + news.length} слов в сессии</p><p class="hint">${due.length} на повторение · ${news.length} новых</p></div>
+      <button class="btn primary" data-act="start"${extra ? ' data-extra="1"' : ""}>Начать</button>`;
+  } else {
+    const unseen = pool(ui.topic).filter(w => !st(w)).length;
+    if (unseen) box = `<div><p class="big">На сегодня всё</p><p class="hint">Норма ${DAILY_NEW} новых слов выполнена, повторять пока нечего.</p></div>
+      <button class="btn ghost" data-act="extra">Взять ещё новые</button>`;
+    else {
+      const next = Math.min(...pool(ui.topic).map(w => st(w).d));
+      box = `<div><p class="big">Все слова темы уже в работе</p><p class="hint">Следующее повторение: ${fmtDate(next)}. Выбери другую тему.</p></div>`;
+    }
+  }
+  main.innerHTML = `
+    <div class="label">Тема</div>${topicChips(ui.topic, "topic")}
+    <div class="label">Режим</div>
+    <div class="seg">${Object.entries(MODES).map(([k, [n]]) => `<button data-act="mode" data-v="${k}" aria-pressed="${ui.mode === k}">${n}</button>`).join("")}</div>
+    <p class="hint">${MODES[ui.mode][1]}</p>
+    <div class="card plan">${box}</div>
+    <p class="hint">Слово считается выученным после ${LEARNED} правильных ответов подряд, с паузами 1, 3, 7 и 14 дней. Ошибка возвращает слово в начало.</p>`;
+}
+
+function startSession(extra) {
+  const {due, news} = plan(ui.topic, extra);
+  const queue = [...due, ...news];
+  if (!queue.length) return;
+  ui.session = {mode: ui.mode, queue, i: 0, right: 0, wrong: 0, mistakes: [], requeued: new Set(), phase: "ask", opts: null, picked: null, typed: "", ok: null};
+  render();
+}
+
+function grade(correct) {
+  const s = ui.session, w = s.queue[s.i];
+  answer(w, correct);
+  s.ok = correct; s.phase = "shown";
+  if (correct) s.right++;
+  else {
+    s.wrong++;
+    if (!s.mistakes.includes(w)) s.mistakes.push(w);
+    if (!s.requeued.has(w.en)) { s.requeued.add(w.en); s.queue.push(w); } // ask once more at the end
+  }
+}
+function next() { const s = ui.session; s.i++; s.phase = "ask"; s.opts = null; s.picked = null; s.typed = ""; s.ok = null; render(); }
+
+function maskedExample(w) {
+  const re = new RegExp("\\b" + w.en.split(" ").map(p => esc(p) + "\\w*").join("\\s+"), "i");
+  return w.ex.replace(re, "_____");
+}
+
+function renderStep() {
+  const s = ui.session;
+  if (s.i >= s.queue.length) return renderSummary();
+  const w = s.queue[s.i];
+  const top = `<div class="topline"><span>Слово ${s.i + 1} / ${s.queue.length}</span><button class="linkbtn" data-act="stop">Закончить</button></div>`;
+  const ipa = `<div class="ipa"><span>/${w.ipa}/</span>${canSpeak ? `<button class="speak" data-act="speak" aria-label="Произнести">${speakIcon}</button>` : ""}</div>`;
+  let body = "";
+  if (s.mode === "flash") {
+    body = `<div class="word">${w.en}</div>${ipa}` + (s.phase === "ask"
+      ? `<div class="actions"><button class="btn primary" data-act="reveal">Показать перевод <small>Пробел</small></button></div>`
+      : `<div class="ru">${w.ru}</div>${w.ex ? `<div class="ex">${w.ex}</div>` : ""}
+         <div class="actions"><button class="btn bad" data-act="dontknow">Не знал <small>←</small></button><button class="btn good" data-act="know">Знал <small>→</small></button></div>`);
+  } else if (s.mode === "quiz") {
+    if (!s.opts) {
+      const others = shuffle(pool(w.topic).filter(x => x.en !== w.en && x.ru !== w.ru)).slice(0, 3).map(x => x.ru);
+      s.opts = shuffle([w.ru, ...others]);
+    }
+    body = `<div class="word">${w.en}</div>${ipa}<div class="opts">${s.opts.map((o, i) => {
+      let cls = "";
+      if (s.phase === "shown") cls = o === w.ru ? "right" : o === s.picked ? "wrong" : "";
+      return `<button class="opt ${cls}" data-act="opt" data-v="${i}"${s.phase === "shown" ? " disabled" : ""}><kbd>${i + 1}</kbd><span>${o}</span></button>`;
+    }).join("")}</div>` + (s.phase === "shown"
+      ? (w.ex ? `<div class="ex">${w.ex}</div>` : "") + (s.ok ? "" : `<div class="actions"><button class="btn primary" data-act="next">Дальше <small>Enter</small></button></div>`)
+      : "");
+  } else {
+    const letters = w.en.replace(/[^a-z]/gi, "").length;
+    body = `<div class="ru" style="margin-top:22px">${w.ru}</div>${w.ex ? `<div class="ex">${maskedExample(w)}</div>` : ""}
+      <p class="hint" style="text-align:center">Начинается на «${w.en[0]}», букв: ${letters}${w.en.includes(" ") ? ", несколько слов" : ""}</p>`;
+    if (s.phase === "ask") {
+      body += `<input class="answer" id="answer" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Слово по-английски" placeholder="Напиши слово по-английски">
+        <div class="actions"><button class="btn primary" data-act="check">Проверить <small>Enter</small></button><button class="btn ghost" data-act="giveup">Не помню</button></div>`;
+    } else {
+      body += `<div class="feedback ${s.ok ? "good" : "bad"}">${s.ok ? "Верно" : `Ошибка${s.typed ? `: ты написал «${s.typed.replace(/[<>&"]/g, "")}»` : ""}`}</div>
+        <div class="word" style="margin-top:8px">${w.en}</div>${ipa}
+        <div class="actions"><button class="btn primary" data-act="next">Дальше <small>Enter</small></button></div>`;
+    }
+  }
+  main.innerHTML = `<div class="card">${top}${body}</div>`;
+  const inp = document.getElementById("answer");
+  if (inp) inp.focus({preventScroll: true});
+}
+
+function renderSummary() {
+  const s = ui.session;
+  main.innerHTML = `<div class="card">
+    <div class="word" style="margin-top:0">Сессия окончена</div>
+    <div class="summary"><div class="g"><b>${s.right}</b>верно</div><div class="r"><b>${s.wrong}</b>ошибок</div></div>
+    ${s.mistakes.length ? `<div class="label">Повтори эти слова</div><ul class="miss">${s.mistakes.map(w => `<li><b>${w.en}</b><span>${w.ru}</span></li>`).join("")}</ul>` : `<p class="hint" style="text-align:center">Без единой ошибки.</p>`}
+    <div class="actions"><button class="btn primary" data-act="again">Ещё сессия</button><button class="btn ghost" data-act="stop">К выбору темы</button></div>
+  </div>`;
+}
+
+function wordRows() {
+  const q = ui.q.trim().toLowerCase();
+  const list = pool(ui.wtopic).filter(w => !q || w.en.toLowerCase().includes(q) || w.ru.toLowerCase().includes(q));
+  if (!list.length) return `<tr><td colspan="4" class="empty">Ничего не найдено.</td></tr>`;
+  return list.map(w => {
+    const k = status(w), s = st(w);
+    const pill = k === "new" ? `<span class="pill new">новое</span>` : k === "learned" ? `<span class="pill learned">выучено</span>` : `<span class="pill learning">учу ${s.b}/${LEARNED}</span>`;
+    return `<tr><td class="en">${w.en}</td><td class="ipa-c">/${w.ipa}/</td><td>${w.ru}</td><td>${pill}</td></tr>`;
+  }).join("");
+}
+function renderWords() {
+  main.innerHTML = `${topicChips(ui.wtopic, "wtopic")}
+    <input class="search" id="search" type="search" placeholder="Поиск по-английски или по-русски" aria-label="Поиск слова" value="${ui.q.replace(/"/g, "&quot;")}">
+    <div class="tbl"><table><thead><tr><th>Слово</th><th>Транскрипция</th><th>Перевод</th><th>Статус</th></tr></thead><tbody id="rows">${wordRows()}</tbody></table></div>`;
+}
+
+function renderStats() {
+  const now = Date.now();
+  const learned = ALL.filter(w => status(w) === "learned").length;
+  const learning = ALL.filter(w => status(w) === "learning").length;
+  const due = ALL.filter(w => isDue(w, now)).length;
+  const hard = ALL.filter(w => st(w) && st(w).er > 0)
+    .map(w => ({w, rate: st(w).er / (st(w).ok + st(w).er)}))
+    .sort((a, b) => b.rate - a.rate || st(b.w).er - st(a.w).er).slice(0, 8);
+  main.innerHTML = `
+    <div class="kpis">
+      <div class="kpi"><b>${learned}<span style="font-size:.9rem;color:var(--muted)"> / ${ALL.length}</span></b><span>выучено</span></div>
+      <div class="kpi"><b>${learning}</b><span>в процессе</span></div>
+      <div class="kpi"><b>${due}</b><span>повторить сегодня</span></div>
+    </div>
+    <div class="label">По темам</div>
+    <div class="bars">${TOPICS.map(t => {
+      const l = t.words.filter(w => status(w) === "learned").length, p = t.words.filter(w => status(w) === "learning").length;
+      return `<div class="bar-row"><span>${t.name}</span><span class="bar"><i class="l" style="width:${l / t.words.length * 100}%"></i><i class="p" style="width:${p / t.words.length * 100}%"></i></span><span class="num">${l}/${t.words.length}</span></div>`;
+    }).join("")}</div>
+    <div class="legend"><span><i style="background:var(--good)"></i>выучено</span><span><i style="background:var(--accent);opacity:.55"></i>учу</span></div>
+    <div class="label">Самые трудные слова</div>
+    ${hard.length ? `<ul class="miss">${hard.map(h => `<li><b>${h.w.en}</b><span>${h.w.ru} · ошибок ${Math.round(h.rate * 100)}%</span></li>`).join("")}</ul>`
+      : `<p class="empty">Здесь появятся слова, в которых ты чаще всего ошибаешься.</p>`}
+    <div class="label">Резервная копия прогресса</div>
+    <p class="hint">Скопируй прогресс и сохрани его, например, в «Избранное» в Telegram. Чтобы перенести на другой сайт или телефон, вставь текст в поле и нажми «Загрузить».</p>
+    <div class="actions" style="justify-content:flex-start;margin-top:12px"><button class="btn ghost" data-act="export">Скопировать прогресс</button></div>
+    <textarea id="backup" class="backup" rows="3" aria-label="Текст прогресса" placeholder="Вставь сюда скопированный прогресс"></textarea>
+    <div class="actions" style="justify-content:flex-start;margin-top:10px"><button class="btn ghost" data-act="import">Загрузить прогресс</button></div>
+    <p class="hint" id="backup-msg" role="status"></p>`;
+}
+
+function exportProgress() {
+  const text = "IELTS1:" + JSON.stringify(P), box = document.getElementById("backup"), msg = document.getElementById("backup-msg");
+  const n = Object.keys(P.w).length;
+  const fallback = () => { box.value = text; box.select(); msg.textContent = `Текст прогресса в поле выше (${n} слов). Скопируй его вручную.`; };
+  try { navigator.clipboard.writeText(text).then(() => { msg.textContent = `Скопировано: ${n} слов в прогрессе. Вставь в «Избранное» Telegram.`; }, fallback); } catch (e) { fallback(); }
+}
+function importProgress() {
+  const box = document.getElementById("backup"), msg = document.getElementById("backup-msg");
+  let obj;
+  try { obj = JSON.parse(box.value.trim().replace(/^IELTS1:/, "")); } catch (e) { msg.textContent = "Не получилось прочитать текст. Скопируй прогресс целиком и вставь ещё раз."; return; }
+  if (!obj || typeof obj.w !== "object") { msg.textContent = "Это не похоже на прогресс тренажёра."; return; }
+  const clean = {w: {}, day: null}; // keep only numbers: pasted text is untrusted
+  for (const [k, v] of Object.entries(obj.w)) {
+    const s = {b: Math.min(Math.max(Math.floor(+v.b) || 0, 0), INTERVALS.length - 1), d: +v.d || 0, ok: Math.max(+v.ok || 0, 0), er: Math.max(+v.er || 0, 0)};
+    if (typeof k === "string" && k.length < 80) clean.w[k] = s;
+  }
+  if (obj.day && typeof obj.day.date === "string") clean.day = {date: obj.day.date.slice(0, 10), fresh: Math.max(+obj.day.fresh || 0, 0)};
+  mergeRemote(clean); persist();
+  render();
+  document.getElementById("backup-msg").textContent = `Загружено: ${Object.keys(clean.w).length} слов. Прогресс объединён с текущим.`;
+}
+
+/* ---------- events ---------- */
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-act]"); if (!b) return;
+  const v = b.dataset.v, s = ui.session;
+  switch (b.dataset.act) {
+    case "tab": ui.tab = v; render(); break;
+    case "topic": ui.topic = v; render(); break;
+    case "wtopic": ui.wtopic = v; render(); break;
+    case "mode": ui.mode = v; render(); break;
+    case "start": startSession(b.dataset.extra === "1"); break;
+    case "extra": renderHeader(); renderSetup(true); break;
+    case "again": ui.session = null; startSession(false); if (!ui.session) render(); break;
+    case "stop": ui.session = null; render(); break;
+    case "speak": speak(s.queue[s.i].en); break;
+    case "reveal": s.phase = "shown"; render(); break;
+    case "know": grade(true); next(); break;
+    case "dontknow": grade(false); next(); break;
+    case "opt": pick(+v); break;
+    case "check": check(); break;
+    case "giveup": s.typed = ""; grade(false); render(); break;
+    case "next": next(); break;
+    case "export": exportProgress(); break;
+    case "import": importProgress(); break;
+  }
+});
+function pick(i) {
+  const s = ui.session; if (s.phase !== "ask") return;
+  const w = s.queue[s.i]; s.picked = s.opts[i];
+  grade(s.picked === w.ru); render();
+  if (s.ok) setTimeout(() => { if (ui.session === s && s.phase === "shown") next(); }, 800);
+}
+function check() {
+  const s = ui.session, inp = document.getElementById("answer");
+  if (!inp || !inp.value.trim()) return;
+  s.typed = inp.value.trim();
+  grade(norm(s.typed) === norm(s.queue[s.i].en)); render();
+}
+document.addEventListener("input", e => {
+  if (e.target.id === "search") { ui.q = e.target.value; document.getElementById("rows").innerHTML = wordRows(); }
+});
+document.addEventListener("keydown", e => {
+  const s = ui.session;
+  if (ui.tab !== "learn" || !s || s.i >= s.queue.length || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.target.id === "answer") { if (e.key === "Enter") { e.preventDefault(); check(); } return; }
+  if (e.target.tagName === "INPUT") return;
+  if (s.mode === "flash") {
+    if (s.phase === "ask" && (e.key === " " || e.key === "Enter")) { e.preventDefault(); s.phase = "shown"; render(); }
+    else if (s.phase === "shown" && (e.key === "ArrowLeft" || e.key === "1")) { grade(false); next(); }
+    else if (s.phase === "shown" && (e.key === "ArrowRight" || e.key === "2")) { grade(true); next(); }
+  } else if (s.mode === "quiz") {
+    if (s.phase === "ask" && /^[1-4]$/.test(e.key)) pick(+e.key - 1);
+    else if (s.phase === "shown" && e.key === "Enter") { e.preventDefault(); next(); }
+  } else if (s.phase === "shown" && e.key === "Enter") { e.preventDefault(); next(); }
+});
+
+main.innerHTML = `<p class="empty">Загружаю слова…</p>`;
+fetch("words.txt")
+  .then(r => r.ok ? r.text() : Promise.reject(r.status))
+  .then(t => { TOPICS = parseWords(t); ALL = TOPICS.flatMap(x => x.words); render(); })
+  .catch(() => { main.innerHTML = `<p class="empty">Не удалось загрузить слова. Обнови страницу.</p>`; });
+</script>
+
+</body>
+</html>
