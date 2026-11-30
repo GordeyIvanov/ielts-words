@@ -4,11 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1E6A86">
+<title>Словоход</title>
+<meta name="description" content="Тренажёр английских слов: 3024 слова, карточки, тест и написание. Работает без интернета.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <style>body{margin:0}[hidden]{display:none!important}</style>
 </head>
 <body>
-<title>IELTS Слова</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap">
 <style>
 /* Layout: one narrow study column; the word card is the only raised object */
@@ -29,9 +32,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:1
 header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 h1{font-family:var(--f-display);font-weight:700;font-size:1.35rem;margin:0;letter-spacing:-.01em}
 h1 span{color:var(--accent)}
-.today{display:flex;align-items:center;gap:10px;font-size:.88rem;color:var(--muted);font-variant-numeric:tabular-nums}
-.meter{height:6px;width:110px;background:var(--line);border-radius:3px;overflow:hidden}
-.meter i{display:block;height:100%;background:var(--accent)}
+.today{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;font-size:.88rem;color:var(--muted);font-variant-numeric:tabular-nums}
 nav.tabs{display:flex;flex-wrap:wrap;gap:2px;margin:18px 0 6px;border-bottom:1px solid var(--line)}
 nav.tabs button{font:inherit;font-weight:600;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 14px;color:var(--muted);cursor:pointer;white-space:nowrap}
 nav.tabs button[aria-selected="true"]{color:var(--ink);border-color:var(--accent)}
@@ -79,12 +80,13 @@ ul.miss{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px}
 ul.miss li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:6px 0}
 ul.miss span{color:var(--muted);text-align:right}
 input.search{font:inherit;width:100%;box-sizing:border-box;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);margin-top:14px}
-.tbl{overflow-x:auto;margin-top:10px}
-table{width:100%;border-collapse:collapse;font-size:.95rem}
+.tbl{margin-top:10px}
+table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:.95rem;overflow-wrap:break-word}
+th{box-sizing:border-box} th:first-child{width:47%}
 th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
-td.en{font-weight:600} td.ipa-c{color:var(--muted);white-space:nowrap}
-.pill{font-size:.75rem;padding:2px 8px;border-radius:999px;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.en{font-weight:600} .ipa-c{display:block;font-weight:400;font-size:.85rem;color:var(--muted)}
+.pill{display:inline-block;font-size:.75rem;line-height:1.35;padding:2px 8px;border-radius:10px;font-variant-numeric:tabular-nums}
 .pill.new{background:var(--line);color:var(--muted)}
 .pill.learning{background:var(--accent-soft);color:var(--accent)}
 .pill.learned{background:var(--good-soft);color:var(--good)}
@@ -95,7 +97,7 @@ td.en{font-weight:600} td.ipa-c{color:var(--muted);white-space:nowrap}
 .bars{display:grid;gap:4px}
 .bar-row{display:grid;grid-template-columns:minmax(0,9rem) minmax(0,1fr) auto;gap:12px;align-items:center;padding:6px 0;font-size:.92rem}
 .bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;display:flex}
-.bar i.l{background:var(--good)} .bar i.p{background:var(--accent);opacity:.55}
+.bar i{min-width:4px} .bar i.l{background:var(--good)} .bar i.p{background:var(--accent);opacity:.55}
 .num{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.85rem}
 .legend{display:flex;gap:16px;font-size:.8rem;color:var(--muted);margin-top:6px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
@@ -109,7 +111,7 @@ textarea.backup{font:inherit;font-size:.85rem;width:100%;box-sizing:border-box;m
 
 <div class="wrap">
   <header>
-    <h1>IELTS <span>Слова</span></h1>
+    <h1>Слово<span>ход</span></h1>
     <div class="today" id="today"></div>
   </header>
   <nav class="tabs" role="tablist">
@@ -135,7 +137,7 @@ function parseWords(txt) {
   return topics;
 }
 const INTERVALS = [0, 1, 3, 7, 14, 30]; // days until next review, by box
-const LEARNED = 4, DAILY_NEW = 15, SESSION = 15, DAY = 864e5, LS = "ielts-words-v1";
+const LEARNED = 4, SESSION = 15, DAY = 864e5, LS = "ielts-words-v1";
 const MODES = {flash: ["Карточки", "Смотришь слово, вспоминаешь перевод и честно отвечаешь: знал или нет."],
                quiz: ["Тест", "Выбираешь правильный перевод из четырёх вариантов. Клавиши 1–4."],
                write: ["Написание", "Видишь перевод и пример, пишешь слово по-английски. Проверяет орфографию."]};
@@ -159,7 +161,10 @@ console.assert(nextState({b:5,d:0,ok:5,er:0}, true, 0).b === 5, "box is capped")
 
 const st = w => P.w[w.en];
 const status = w => { const s = st(w); return !s ? "new" : s.b >= LEARNED ? "learned" : "learning"; };
-const isDue = (w, now) => { const s = st(w); return !!s && s.d <= now; };
+const dayEnd = now => new Date(now).setHours(24, 0, 0, 0); // a review is due all day, not from the exact minute
+const isDue = (w, now) => { const s = st(w); return !!s && s.d < dayEnd(now); };
+console.assert(dayEnd(new Date(2026, 10, 30, 8, 22)) > +new Date(2026, 10, 30, 12, 13), "answered 12:13 yesterday -> due at 8:22 today");
+console.assert(nextState({b:0,d:0,ok:0,er:0}, true, +new Date(2026, 10, 30, 0, 1)).d >= dayEnd(new Date(2026, 10, 30, 0, 1)), "right answer is never due again the same day");
 const pool = key => key === "all" ? ALL : TOPICS.find(t => t.key === key).words;
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -174,12 +179,11 @@ function answer(w, correct) {
   persist();
 }
 
-function plan(key, extra) {
+function plan(key) {
   rollDay();
   const now = Date.now(), words = pool(key);
   const due = words.filter(w => isDue(w, now)).sort((a, b) => st(a).d - st(b).d).slice(0, SESSION);
-  const newLeft = extra ? SESSION : Math.max(0, DAILY_NEW - P.day.fresh);
-  const news = shuffle(words.filter(w => !st(w))).slice(0, Math.min(newLeft, SESSION - due.length));
+  const news = shuffle(words.filter(w => !st(w))).slice(0, SESSION - due.length);
   return {due, news};
 }
 
@@ -228,9 +232,8 @@ function speak(t) { try { const u = new SpeechSynthesisUtterance(t); u.lang = "e
 function renderHeader() {
   rollDay();
   const now = Date.now(), due = ALL.filter(w => isDue(w, now)).length;
-  const n = Math.min(P.day.fresh, DAILY_NEW);
   document.getElementById("today").innerHTML =
-    `<span>Новых сегодня ${P.day.fresh}/${DAILY_NEW}</span><span class="meter" aria-hidden="true"><i style="width:${n / DAILY_NEW * 100}%"></i></span><span>Повторить: ${due}</span>`;
+    `<span>Новых сегодня: ${P.day.fresh}</span><span>Повторить: ${due}</span>`;
   for (const t of ["learn", "words", "stats"]) document.getElementById("tab-" + t).setAttribute("aria-selected", ui.tab === t);
 }
 
@@ -245,25 +248,20 @@ function render() {
 function topicChips(sel, act) {
   const all = [{key: "all", name: "Все темы", words: ALL}, ...TOPICS];
   return `<div class="chips">${all.map(t => {
-    const learned = t.words.filter(w => status(w) === "learned").length;
-    return `<button class="chip" data-act="${act}" data-v="${t.key}" aria-pressed="${sel === t.key}">${t.name}<small>${learned}/${t.words.length}</small></button>`;
+    const started = t.words.filter(w => st(w)).length;
+    return `<button class="chip" data-act="${act}" data-v="${t.key}" aria-pressed="${sel === t.key}">${t.name}<small>${started}/${t.words.length}</small></button>`;
   }).join("")}</div>`;
 }
 
-function renderSetup(extra) {
-  const {due, news} = plan(ui.topic, extra);
+function renderSetup() {
+  const {due, news} = plan(ui.topic);
   let box;
   if (due.length + news.length) {
     box = `<div><p class="big">${due.length + news.length} слов в сессии</p><p class="hint">${due.length} на повторение · ${news.length} новых</p></div>
-      <button class="btn primary" data-act="start"${extra ? ' data-extra="1"' : ""}>Начать</button>`;
+      <button class="btn primary" data-act="start">Начать</button>`;
   } else {
-    const unseen = pool(ui.topic).filter(w => !st(w)).length;
-    if (unseen) box = `<div><p class="big">На сегодня всё</p><p class="hint">Норма ${DAILY_NEW} новых слов выполнена, повторять пока нечего.</p></div>
-      <button class="btn ghost" data-act="extra">Взять ещё новые</button>`;
-    else {
-      const next = Math.min(...pool(ui.topic).map(w => st(w).d));
-      box = `<div><p class="big">Все слова темы уже в работе</p><p class="hint">Следующее повторение: ${fmtDate(next)}. Выбери другую тему.</p></div>`;
-    }
+    const next = Math.min(...pool(ui.topic).map(w => st(w).d));
+    box = `<div><p class="big">Все слова темы уже начаты</p><p class="hint">Следующее повторение: ${fmtDate(next)}. Выбери другую тему.</p></div>`;
   }
   main.innerHTML = `
     <div class="label">Тема</div>${topicChips(ui.topic, "topic")}
@@ -271,11 +269,11 @@ function renderSetup(extra) {
     <div class="seg">${Object.entries(MODES).map(([k, [n]]) => `<button data-act="mode" data-v="${k}" aria-pressed="${ui.mode === k}">${n}</button>`).join("")}</div>
     <p class="hint">${MODES[ui.mode][1]}</p>
     <div class="card plan">${box}</div>
-    <p class="hint">Слово считается выученным после ${LEARNED} правильных ответов подряд, с паузами 1, 3, 7 и 14 дней. Ошибка возвращает слово в начало.</p>`;
+    <p class="hint">Слово считается выученным после ${LEARNED} верных ответов подряд в разные дни: через 1, 3 и 7 дней. Быстрее чем за 11 дней выучить слово нельзя. Ошибка возвращает слово в начало.</p>`;
 }
 
-function startSession(extra) {
-  const {due, news} = plan(ui.topic, extra);
+function startSession() {
+  const {due, news} = plan(ui.topic);
   const queue = [...due, ...news];
   if (!queue.length) return;
   ui.session = {mode: ui.mode, queue, i: 0, right: 0, wrong: 0, mistakes: [], requeued: new Set(), phase: "ask", opts: null, picked: null, typed: "", ok: null};
@@ -355,17 +353,18 @@ function renderSummary() {
 function wordRows() {
   const q = ui.q.trim().toLowerCase();
   const list = pool(ui.wtopic).filter(w => !q || w.en.toLowerCase().includes(q) || w.ru.toLowerCase().includes(q));
-  if (!list.length) return `<tr><td colspan="4" class="empty">Ничего не найдено.</td></tr>`;
+  if (!list.length) return `<tr><td colspan="2" class="empty">Ничего не найдено.</td></tr>`;
   return list.map(w => {
     const k = status(w), s = st(w);
-    const pill = k === "new" ? `<span class="pill new">новое</span>` : k === "learned" ? `<span class="pill learned">выучено</span>` : `<span class="pill learning">учу ${s.b}/${LEARNED}</span>`;
-    return `<tr><td class="en">${w.en}</td><td class="ipa-c">/${w.ipa}/</td><td>${w.ru}</td><td>${pill}</td></tr>`;
+    const pill = k === "new" ? `<span class="pill new">новое</span>` : k === "learned" ? `<span class="pill learned">выучено</span>` : `<span class="pill learning">${s.b ? `верно ${s.b} из ${LEARNED}` : "повторить"}</span>`;
+    return `<tr><td class="en">${w.en}<span class="ipa-c">/${w.ipa}/</span></td><td>${w.ru}<div>${pill}</div></td></tr>`;
   }).join("");
 }
 function renderWords() {
   main.innerHTML = `${topicChips(ui.wtopic, "wtopic")}
     <input class="search" id="search" type="search" placeholder="Поиск по-английски или по-русски" aria-label="Поиск слова" value="${ui.q.replace(/"/g, "&quot;")}">
-    <div class="tbl"><table><thead><tr><th>Слово</th><th>Транскрипция</th><th>Перевод</th><th>Статус</th></tr></thead><tbody id="rows">${wordRows()}</tbody></table></div>`;
+    <p class="hint">«Верно 1 из ${LEARNED}» значит, что ты правильно ответил 1 раз. Когда будет ${LEARNED} из ${LEARNED}, слово выучено. «Повторить» значит, что в последний раз была ошибка.</p>
+    <div class="tbl"><table><thead><tr><th>Слово</th><th>Перевод</th></tr></thead><tbody id="rows">${wordRows()}</tbody></table></div>`;
 }
 
 function renderStats() {
@@ -373,19 +372,25 @@ function renderStats() {
   const learned = ALL.filter(w => status(w) === "learned").length;
   const learning = ALL.filter(w => status(w) === "learning").length;
   const due = ALL.filter(w => isDue(w, now)).length;
+  const right = ALL.reduce((n, w) => n + (st(w) ? st(w).ok : 0), 0);
+  const answers = right + ALL.reduce((n, w) => n + (st(w) ? st(w).er : 0), 0);
   const hard = ALL.filter(w => st(w) && st(w).er > 0)
     .map(w => ({w, rate: st(w).er / (st(w).ok + st(w).er)}))
     .sort((a, b) => b.rate - a.rate || st(b.w).er - st(a.w).er).slice(0, 8);
   main.innerHTML = `
     <div class="kpis">
-      <div class="kpi"><b>${learned}<span style="font-size:.9rem;color:var(--muted)"> / ${ALL.length}</span></b><span>выучено</span></div>
-      <div class="kpi"><b>${learning}</b><span>в процессе</span></div>
+      <div class="kpi"><b>${learned + learning}</b><span>начато из ${ALL.length}</span></div>
+      <div class="kpi"><b>${learned}</b><span>выучено</span></div>
       <div class="kpi"><b>${due}</b><span>повторить сегодня</span></div>
+      <div class="kpi"><b>${P.day.fresh}</b><span>новых сегодня</span></div>
+      <div class="kpi"><b>${answers}</b><span>ответов всего</span></div>
+      <div class="kpi"><b>${answers ? Math.round(right / answers * 100) + "%" : "–"}</b><span>верных ответов</span></div>
     </div>
-    <div class="label">По темам</div>
+    <p class="hint">Слово сразу попадает в «начато», а в «выучено» переходит после ${LEARNED} верных ответов подряд, не раньше чем через 11 дней.</p>
+    <div class="label">По темам: начато из всех слов</div>
     <div class="bars">${TOPICS.map(t => {
       const l = t.words.filter(w => status(w) === "learned").length, p = t.words.filter(w => status(w) === "learning").length;
-      return `<div class="bar-row"><span>${t.name}</span><span class="bar"><i class="l" style="width:${l / t.words.length * 100}%"></i><i class="p" style="width:${p / t.words.length * 100}%"></i></span><span class="num">${l}/${t.words.length}</span></div>`;
+      return `<div class="bar-row"><span>${t.name}</span><span class="bar">${l ? `<i class="l" style="width:${l / t.words.length * 100}%"></i>` : ""}${p ? `<i class="p" style="width:${p / t.words.length * 100}%"></i>` : ""}</span><span class="num">${l + p}/${t.words.length}</span></div>`;
     }).join("")}</div>
     <div class="legend"><span><i style="background:var(--good)"></i>выучено</span><span><i style="background:var(--accent);opacity:.55"></i>учу</span></div>
     <div class="label">Самые трудные слова</div>
@@ -430,9 +435,8 @@ document.addEventListener("click", e => {
     case "topic": ui.topic = v; render(); break;
     case "wtopic": ui.wtopic = v; render(); break;
     case "mode": ui.mode = v; render(); break;
-    case "start": startSession(b.dataset.extra === "1"); break;
-    case "extra": renderHeader(); renderSetup(true); break;
-    case "again": ui.session = null; startSession(false); if (!ui.session) render(); break;
+    case "start": startSession(); break;
+    case "again": ui.session = null; startSession(); if (!ui.session) render(); break;
     case "stop": ui.session = null; render(); break;
     case "speak": speak(s.queue[s.i].en); break;
     case "reveal": s.phase = "shown"; render(); break;
@@ -475,6 +479,14 @@ document.addEventListener("keydown", e => {
     else if (s.phase === "shown" && e.key === "Enter") { e.preventDefault(); next(); }
   } else if (s.phase === "shown" && e.key === "Enter") { e.preventDefault(); next(); }
 });
+
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+  navigator.serviceWorker.ready.then(() => {
+    document.getElementById("sync").textContent = "Работает и без интернета. Прогресс сохраняется в этом браузере.";
+  });
+}
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); // ask the browser not to evict progress
 
 main.innerHTML = `<p class="empty">Загружаю слова…</p>`;
 fetch("words.txt")

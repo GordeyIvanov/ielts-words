@@ -1,0 +1,16 @@
+{
+  "name": "Словоход",
+  "short_name": "Словоход",
+  "description": "Тренажёр английских слов: 3024 слова, карточки, тест и написание. Работает без интернета.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0F1522",
+  "theme_color": "#1E6A86",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
