@@ -157,7 +157,7 @@ function parseWords(txt) {
 console.assert(parseWords("# k|T\na|b|c||B1")[0].words[0].level === "B1", "level is the 5th field");
 console.assert(parseWords("# k|T\na|b|c")[0].words[0].level === "", "a word without a level still loads");
 const INTERVALS = [0, 1, 3, 7, 14, 30]; // days until next review, by box
-const LEARNED = 4, SESSION = 15, DAY = 864e5, LS = "ielts-words-v1";
+const LEARNED = 4, DAY = 864e5, LS = "ielts-words-v1";
 const MODES = {flash: ["Карточки", "Смотришь слово, вспоминаешь перевод и честно отвечаешь: знал или нет."],
                quiz: ["Тест", "Выбираешь правильный перевод из четырёх вариантов. Клавиши 1–4."],
                write: ["Написание", "Видишь перевод и пример, пишешь слово по-английски. Проверяет орфографию."]};
@@ -300,8 +300,8 @@ const chosen = () => ui.list ? listWords(ui.list) : pool(ui.topic, ui.level);
 function plan() {
   rollDay();
   const now = Date.now(), words = chosen().filter(w => !isKnown(w));
-  const due = words.filter(w => isDue(w, now)).sort((a, b) => st(a).d - st(b).d).slice(0, SESSION);
-  const news = shuffle(words.filter(w => !st(w))).slice(0, SESSION - due.length);
+  const due = words.filter(w => isDue(w, now)).sort((a, b) => st(a).d - st(b).d);
+  const news = shuffle(words.filter(w => !st(w)));
   return {due, news};
 }
 
@@ -498,7 +498,7 @@ function renderSetup() {
   const {due, news} = plan(), words = chosen(), left = words.filter(w => !isKnown(w));
   let box;
   if (due.length + news.length) {
-    box = `<div><p class="big">${due.length + news.length} слов в сессии</p><p class="hint">${due.length} на повторение · ${news.length} новых</p></div>
+    box = `<div><p class="big">Доступно слов: ${due.length + news.length}</p><p class="hint">На повторение: ${due.length}, новых: ${news.length}. Лимита нет: закончить можно в любой момент, каждый ответ сохраняется.</p></div>
       <button class="btn primary" data-act="start">Начать</button>`;
   } else if (!words.length) {
     box = `<div><p class="big">В этом списке пока нет слов</p><p class="hint">Открой слова и нажми «В список» у тех, которые хочешь учить.</p></div>
@@ -525,7 +525,7 @@ function startSession() {
   const {due, news} = plan();
   const queue = [...due, ...news];
   if (!queue.length) return;
-  ui.session = {mode: ui.mode, queue, i: 0, right: 0, wrong: 0, known: 0, lastKnown: null, mistakes: [], requeued: new Set(), phase: "ask", opts: null, picked: null, typed: "", ok: null};
+  ui.session = {mode: ui.mode, queue, i: 0, right: 0, wrong: 0, known: 0, lastKnown: null, mistakes: [], phase: "ask", opts: null, picked: null, typed: "", ok: null};
   render();
 }
 
@@ -537,15 +537,24 @@ function grade(correct) {
   else {
     s.wrong++;
     if (!s.mistakes.includes(w)) s.mistakes.push(w);
-    if (!s.requeued.has(w.en)) { s.requeued.add(w.en); s.queue.push(w); } // ask once more at the end
+    s.queue.splice(s.i + 10, 0, w); // ask again about 10 words later; near the end it goes last
   }
 }
 function ask() { Object.assign(ui.session, {phase: "ask", opts: null, picked: null, typed: "", ok: null}); render(); }
 function next() { ui.session.i++; ask(); }
+function finish() {
+  const s = ui.session;
+  if (!(s.right + s.wrong + s.known)) ui.session = null; // nothing to sum up yet
+  else {
+    s.lastKnown = null;
+    s.i = s.queue.length; // shows the summary
+  }
+  render();
+}
 function skipKnown() {
   const s = ui.session, w = s.queue[s.i];
   setKnown(w, true);
-  s.queue = s.queue.filter((x, j) => j < s.i || x !== w); // also drops its repeat at the end
+  s.queue = s.queue.filter((x, j) => j < s.i || x !== w); // also drops its repeat
   s.known++; s.lastKnown = w; ask();
 }
 function undoKnown() {
@@ -565,7 +574,7 @@ function renderStep() {
   const s = ui.session;
   if (s.i >= s.queue.length) return renderSummary();
   const w = s.queue[s.i];
-  const top = `<div class="topline"><span>Слово ${s.i + 1} / ${s.queue.length}${w.level ? ` · ${w.level}` : ""}</span><button class="linkbtn" data-act="stop">Закончить</button></div>`;
+  const top = `<div class="topline"><span>Слово ${s.i + 1} / ${s.queue.length}${w.level ? ` · ${w.level}` : ""}</span><button class="linkbtn" data-act="finish">Закончить</button></div>`;
   const ipa = `<div class="ipa"><span>/${w.ipa}/</span>${canSpeak ? `<button class="speak" data-act="speak" aria-label="Произнести">${speakIcon}</button>` : ""}</div>`;
   let body = "";
   if (s.mode === "flash") {
@@ -767,6 +776,7 @@ document.addEventListener("click", e => {
     case "start": startSession(); break;
     case "again": ui.session = null; startSession(); if (!ui.session) render(); break;
     case "stop": ui.session = null; render(); break;
+    case "finish": finish(); break;
     case "speak": speak(s.queue[s.i].en); break;
     case "reveal": s.phase = "shown"; render(); break;
     case "know": grade(true); next(); break;
