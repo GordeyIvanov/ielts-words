@@ -33,6 +33,9 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px;fl
 h1{font-family:var(--f-display);font-weight:700;font-size:1.35rem;margin:0;letter-spacing:-.01em}
 h1 span{color:var(--accent)}
 .today{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;font-size:.88rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.account{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:12px;font-size:.88rem;color:var(--muted)}
+.account b{color:var(--ink);font-weight:600;overflow-wrap:anywhere}
+.account button:disabled{opacity:.55;cursor:default}
 nav.tabs{display:flex;flex-wrap:wrap;gap:2px;margin:18px 0 6px;border-bottom:1px solid var(--line)}
 nav.tabs button{font:inherit;font-weight:600;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 14px;color:var(--muted);cursor:pointer;white-space:nowrap}
 nav.tabs button[aria-selected="true"]{color:var(--ink);border-color:var(--accent)}
@@ -126,6 +129,8 @@ textarea.backup{font:inherit;font-size:.85rem;width:100%;box-sizing:border-box;m
     <h1>Слово<span>ход</span></h1>
     <div class="today" id="today"></div>
   </header>
+  <div class="account"><span id="acc-text" role="status"></span><span id="acc-btn"></span></div>
+  <div id="acc-guest"></div>
   <nav class="tabs" role="tablist">
     <button role="tab" data-act="tab" data-v="learn" id="tab-learn">Учить</button>
     <button role="tab" data-act="tab" data-v="words" id="tab-words">Все слова</button>
@@ -159,35 +164,86 @@ const MODES = {flash: ["Карточки", "Смотришь слово, всп�
 
 const todayStr = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
 const DEFAULT_LIST = "Мой список";
-// known: {word: 1}; lists: {id: {name, words: [word]}}; cur: the list that "В список" adds to
-function withDefaults(p) {
-  p.known = p.known || {};
-  if (!p.lists || !Object.keys(p.lists).length) p.lists = {main: {name: DEFAULT_LIST, words: []}};
-  if (!p.lists[p.cur]) p.cur = Object.keys(p.lists)[0];
+// P.known and every list's words map a word to the time of its last change: positive = on, negative = off.
+// The newest change wins on all devices, so a removed mark or word does not come back.
+// lists: {id: {name, named: time of renaming, words, gone: 1 if deleted}}; cur: the list that "В список" adds to (this device only)
+const newer = (a = 0, b = 0) => Math.abs(b) > Math.abs(a) || (Math.abs(b) === Math.abs(a) && b > a) ? b : a;
+const stamp = (last = 0) => Math.max(Date.now(), Math.abs(last) + 1); // always later than the last change, even if a clock is wrong
+const GONE = () => ({name: "", named: 0, words: {}, gone: 1});
+const fresh = () => ({w: {}, known: {}, lists: {}, day: {date: todayStr(), fresh: 0}});
+
+// Reads progress from the browser, the account or a pasted copy, in any saved format. Keeps only numbers and short text.
+// Words missing from this device's word list are kept too: another device may have a newer list.
+function clean(obj) {
+  const p = {w: {}, known: {}, lists: {}, day: null};
+  const num = (v, max = 1e9) => Math.min(Math.max(Math.floor(+v) || 0, 0), max);
+  const time = v => { const n = Math.trunc(+v) || 0; return Math.abs(n) <= Date.now() + DAY ? n : 0; };
+  const words = o => Object.entries(o && typeof o === "object" ? o : {}).filter(([en]) => en.length < 80 && en !== "__proto__");
+  const times = o => Object.fromEntries(words(o).map(([en, v]) => [en, time(v)]).filter(([, v]) => v));
+  for (const [en, v] of words(obj.w)) if (v) p.w[en] = {b: num(v.b, INTERVALS.length - 1), d: num(v.d, Date.now() + 31 * DAY), ok: num(v.ok), er: num(v.er)};
+  p.known = times(obj.known);
+  for (const [id, l] of Object.entries(obj.lists || {})) {
+    if (!/^(main|l[0-9a-z]{1,20})$/.test(id) || !l) continue;
+    if (l.gone) { p.lists[id] = GONE(); continue; }
+    const name = String(l.name || DEFAULT_LIST).slice(0, 40);
+    // before accounts existed, words were a plain array and names had no time
+    const list = Array.isArray(l.words) ? Object.fromEntries(l.words.map((en, i) => [String(en), i + 1])) : l.words;
+    p.lists[id] = {name, named: time(l.named) || (name === DEFAULT_LIST ? 0 : 1), words: times(list), gone: 0};
+  }
+  if (obj.day && /^\d{4}-\d\d-\d\d$/.test(obj.day.date)) p.day = {date: obj.day.date, fresh: num(obj.day.fresh)};
   return p;
 }
-// Adds the marks and lists of `from` to `to`; nothing in `to` is removed
-function mergeMarks(to, from) {
-  let changed = false;
-  for (const en of Object.keys(from.known)) if (!to.known[en]) { to.known[en] = 1; changed = true; }
+function mergeInto(to, from) {
+  for (const [en, v] of Object.entries(from.w)) {
+    const t = to.w[en], more = t ? v.ok + v.er - t.ok - t.er : 1;
+    if (more > 0 || (more === 0 && v.d > t.d)) to.w[en] = v;
+  }
+  for (const [en, v] of Object.entries(from.known)) to.known[en] = newer(to.known[en], v);
   for (const [id, l] of Object.entries(from.lists)) {
     const t = to.lists[id];
-    if (!t) { to.lists[id] = l; changed = true; continue; }
-    const add = l.words.filter(en => !t.words.includes(en));
-    if (add.length) { t.words.push(...add); changed = true; }
-    if (l.name !== DEFAULT_LIST && l.name !== t.name) { t.name = l.name; changed = true; }
+    if (l.gone || (t && t.gone)) { to.lists[id] = GONE(); continue; }
+    if (!t) { to.lists[id] = {...l, words: {...l.words}}; continue; }
+    for (const [en, v] of Object.entries(l.words)) t.words[en] = newer(t.words[en], v);
+    if (l.named > t.named || (l.named === t.named && l.name > t.name)) { t.name = l.name; t.named = l.named; }
   }
-  return changed;
+  if (from.day && (!to.day || from.day.date > to.day.date || (from.day.date === to.day.date && from.day.fresh > to.day.fresh))) to.day = {...from.day};
+  return to;
+}
+// The same progress always gives the same text, so nothing is sent when nothing changed
+function toText(p) {
+  const sorted = o => Object.fromEntries(Object.entries(o).sort(([a], [b]) => a < b ? -1 : 1));
+  return JSON.stringify({w: sorted(p.w), known: sorted(p.known), day: p.day || null,
+    lists: sorted(Object.fromEntries(Object.entries(p.lists).map(([id, l]) => [id, {name: l.name, named: l.named, words: sorted(l.words), gone: l.gone}])))});
+}
+// There is always at least one list, and cur points to a list that is not deleted
+function ensureList(p) {
+  const live = () => Object.keys(p.lists).filter(id => !p.lists[id].gone);
+  if (!live().length) p.lists[p.lists.main ? "l" + Date.now().toString(36) : "main"] = {name: DEFAULT_LIST, named: 0, words: {}, gone: 0};
+  if (!live().includes(p.cur)) p.cur = live()[0];
+  return p;
 }
 (() => {
-  const old = withDefaults({w: {}});
-  console.assert(old.cur === "main" && old.lists.main.words.length === 0, "progress saved before lists existed still loads");
-  const to = withDefaults({known: {a: 1}, lists: {main: {name: "Экзамен", words: ["a"]}}});
-  mergeMarks(to, withDefaults({known: {b: 1}, lists: {main: {name: DEFAULT_LIST, words: ["a", "b"]}, l1: {name: "X", words: []}}}));
-  console.assert(to.known.a && to.known.b && to.lists.main.words.join() === "a,b" && to.lists.main.name === "Экзамен" && to.lists.l1, "merge keeps both sides");
+  const old = ensureList(clean({w: {a: {b: 1, d: 5, ok: 1, er: 0}}, known: {b: 1}, lists: {main: {name: "Экзамен", words: ["x", "y"]}}}));
+  console.assert(old.w.a.ok === 1 && old.known.b > 0 && old.cur === "main" && old.lists.main.name === "Экзамен" && old.lists.main.words.y > old.lists.main.words.x, "the old format still loads");
+  const phone = clean({w: {a: {b: 2, d: 9, ok: 2, er: 0}}, known: {k: -200, n: 50}, lists: {main: {name: "A", named: 10, words: {x: -300, z: 40}}, l1: {gone: 1}}});
+  const pc = clean({w: {a: {b: 1, d: 5, ok: 1, er: 0}}, known: {k: 100}, lists: {main: {name: "B", named: 20, words: {x: 30}}, l1: {name: "C", words: {q: 1}}}});
+  const ab = toText(mergeInto(clean(phone), pc)), ba = toText(mergeInto(clean(pc), phone)), r = JSON.parse(ab);
+  console.assert(ab === ba && toText(mergeInto(clean(r), pc)) === ab, "devices agree whatever the order, and merging again changes nothing");
+  console.assert(r.w.a.ok === 2 && r.known.k < 0 && r.known.n > 0 && r.lists.main.words.x < 0 && r.lists.main.name === "B" && r.lists.l1.gone, "the newest change wins, including removals");
 })();
-const fresh = () => ({w: {}, day: {date: todayStr(), fresh: 0}});
-function loadLocal() { try { const v = JSON.parse(localStorage.getItem(LS)); if (v && v.w) return withDefaults(v); } catch (e) {} return withDefaults(fresh()); }
+
+/* ---------- whose progress is on screen: each account has its own copy on this device, separate from progress without an account ---------- */
+const WHO = LS + ":who";
+const readJson = key => { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } };
+const writeText = (key, text) => { try { text === null ? localStorage.removeItem(key) : localStorage.setItem(key, text); return true; } catch (e) { return false; } };
+let who = readJson(WHO); // {uid, name} of the signed-in person, or null
+const storeKey = () => who ? LS + ":" + who.uid : LS;
+function loadLocal() {
+  const v = readJson(storeKey());
+  const p = v && v.w ? clean(v) : fresh();
+  p.cur = v && v.cur;
+  return ensureList(p);
+}
 let P = loadLocal();
 function rollDay() { if (!P.day || P.day.date !== todayStr()) P.day = {date: todayStr(), fresh: 0}; }
 
@@ -203,7 +259,9 @@ console.assert(nextState({b:3,d:0,ok:3,er:0}, false, 5).b === 0 && nextState({b:
 console.assert(nextState({b:5,d:0,ok:5,er:0}, true, 0).b === 5, "box is capped");
 
 const st = w => P.w[w.en];
-const isKnown = w => !!P.known[w.en];
+const isKnown = w => P.known[w.en] > 0;
+const liveLists = () => Object.entries(P.lists).filter(([, l]) => !l.gone);
+const inList = w => P.lists[P.cur].words[w.en] > 0;
 const status = w => { const s = st(w); return isKnown(w) ? "known" : !s ? "new" : s.b >= LEARNED ? "learned" : "learning"; };
 const dayEnd = now => new Date(now).setHours(24, 0, 0, 0); // a review is due all day, not from the exact minute
 const isDue = (w, now) => { const s = st(w); return !!s && !isKnown(w) && s.d < dayEnd(now); };
@@ -214,7 +272,8 @@ const pool = (key, level = "all") => inLevel(key === "all" ? ALL : TOPICS.find(t
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const html = s => s.replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";"); // list names are typed by the user
-const listWords = id => P.lists[id].words.map(en => ALL.find(w => w.en === en)).filter(Boolean);
+const listWords = id => Object.entries(P.lists[id].words).filter(([, t]) => t > 0).sort((a, b) => a[1] - b[1])
+  .map(([en]) => ALL.find(w => w.en === en)).filter(Boolean);
 const norm = s => s.toLowerCase().replace(/[^a-z]/g, "");
 const fmtDate = t => new Date(t).toLocaleDateString("ru-RU", {day: "numeric", month: "long"});
 
@@ -227,14 +286,14 @@ function answer(w, correct) {
 }
 
 function setKnown(w, on) {
-  if (on) P.known[w.en] = 1; else delete P.known[w.en];
+  P.known[w.en] = (on ? 1 : -1) * stamp(P.known[w.en]);
   persist();
 }
 function toggleInList(w) {
-  const words = P.lists[P.cur].words, i = words.indexOf(w.en);
-  if (i >= 0) words.splice(i, 1);
-  else { words.push(w.en); delete P.known[w.en]; } // adding means "I want to study it"
-  persist();
+  const words = P.lists[P.cur].words, add = !inList(w);
+  words[w.en] = (add ? 1 : -1) * stamp(words[w.en]);
+  if (add && isKnown(w)) setKnown(w, false); // adding means "I want to study it"
+  else persist();
 }
 
 const chosen = () => ui.list ? listWords(ui.list) : pool(ui.topic, ui.level);
@@ -246,41 +305,158 @@ function plan() {
   return {due, news};
 }
 
-/* ---------- storage: browser always, Claude account when available ---------- */
-let db = null, uid = null, saving = false, dirty = false;
-function persist() {
-  try { localStorage.setItem(LS, JSON.stringify(P)); } catch (e) {}
-  if (!db || !uid) return;
-  if (saving) { dirty = true; return; }
-  saving = true;
-  db.doc("data/users/" + uid + "/progress").set(P).catch(() => {}).finally(() => { saving = false; if (dirty) { dirty = false; persist(); } });
-}
-function mergeRemote(remote) {
-  const r = withDefaults(JSON.parse(JSON.stringify(remote))); r.w = r.w || {};
-  let changed = mergeMarks(r, P);
-  r.cur = P.cur;
-  for (const [k, v] of Object.entries(P.w)) {
-    const rv = r.w[k];
-    if (!rv || v.ok + v.er > rv.ok + rv.er) { r.w[k] = v; changed = true; }
-  }
-  if (!r.day || (P.day && P.day.date === todayStr() && (r.day.date !== P.day.date || P.day.fresh > r.day.fresh))) { r.day = P.day; changed = true; }
-  P = r; return changed;
-}
-(async () => {
-  if (!window.claude || !window.claude.use) return;
+/* ---------- saving: always on this device first, then in the Google account ---------- */
+function save() { return writeText(storeKey(), JSON.stringify(P)); }
+function persist() { const ok = save(); queueSync(); return ok; }
+
+// Public by design: it only names the project. firestore.rules decide who can read and write what.
+const FIREBASE = {
+  apiKey: "AIzaSyDBSPWLkpa0t5S4NnV8G772KB7n1zVi0MA",
+  authDomain: "slovohod-e7faf.firebaseapp.com",
+  projectId: "slovohod-e7faf",
+  appId: "1:747538395663:web:fd7db2ae9b7a670737e97a"
+};
+// cloud is null until the Firebase code has loaded. cloud.user: undefined while checking, null = signed out
+let cloud = null, cloudState = "loading", syncState = "", accError = "", syncing = null, syncTimer = 0;
+
+async function loadCloud() {
+  if (cloud || cloudState === "busy") return;
+  cloudState = "busy"; renderAccount();
   try {
-    const [d, u] = await Promise.all([claude.use("db"), claude.use("user")]);
-    if (!d || !u) return;
-    const id = await u.id();
-    if (!id) return;
-    const snap = await d.doc("data/users/" + id + "/progress").get();
-    db = d; uid = id;
-    const changed = snap.exists ? mergeRemote(snap.data()) : Object.keys(P.w).length > 0;
-    document.getElementById("sync").textContent = "Прогресс сохраняется в твоём аккаунте Claude и виден с любого устройства.";
-    if (changed) persist();
-    if (!ui.session) render();
-  } catch (e) {}
-})();
+    const [app, auth, store] = await Promise.all(["app", "auth", "firestore-lite"].map(n =>
+      import(`https://www.gstatic.com/firebasejs/13.4.0/firebase-${n}.js`)));
+    const a = app.initializeApp(FIREBASE), me = auth.getAuth(a), db = store.getFirestore(a);
+    const google = new auth.GoogleAuthProvider();
+    google.setCustomParameters({prompt: "select_account"}); // a shared phone must not pick the last person by itself
+    cloud = {
+      user: undefined,
+      signIn: () => auth.signInWithPopup(me, google),
+      signOut: () => auth.signOut(me),
+      // change(savedText or null) returns the text to save. It can run again if another device saves at the same moment
+      update: (uid, change) => store.runTransaction(db, async tx => {
+        const ref = store.doc(db, "users", uid), snap = await tx.get(ref);
+        const before = snap.exists() ? snap.data().data : null, after = change(before);
+        if (after !== before) tx.set(ref, {data: after, updatedAt: store.serverTimestamp()});
+      })
+    };
+    cloudState = "ready";
+    auth.onAuthStateChanged(me, onUser);
+  } catch (e) { cloudState = "failed"; }
+  renderAccount();
+}
+
+const signedIn = () => !!(cloud && cloud.user && who && cloud.user.uid === who.uid);
+function queueSync(ms = 5000) { if (who && !syncTimer) syncTimer = setTimeout(sync, ms); }
+function sync() {
+  clearTimeout(syncTimer); syncTimer = 0;
+  if (!signedIn()) return Promise.resolve(false);
+  if (!navigator.onLine) { syncState = "offline"; renderAccount(); return Promise.resolve(false); }
+  if (syncing) { queueSync(); return syncing; }
+  const uid = who.uid, mine = clean(JSON.parse(toText(P))); // a copy: the account may change while this runs
+  syncState = "saving"; renderAccount();
+  syncing = (async () => {
+    try {
+      let all;
+      await cloud.update(uid, text => {
+        all = mergeInto(text === null ? clean({}) : clean(JSON.parse(text)), mine); // unreadable data throws here and is never overwritten
+        return toText(all);
+      });
+      if (!who || who.uid !== uid) return false;
+      const before = toText(P);
+      mergeInto(P, all); ensureList(P);
+      if (toText(P) !== before) { save(); refresh(); }
+      syncState = "saved";
+      return true;
+    } catch (e) {
+      if (who && who.uid === uid) { syncState = navigator.onLine ? "error" : "offline"; queueSync(30000); }
+      return false;
+    } finally { syncing = null; renderAccount(); }
+  })();
+  return syncing;
+}
+// Shows changes from another device without interrupting a card or typing
+function refresh() {
+  if (!ALL.length) return;
+  renderHeader();
+  const typing = /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName);
+  if (!(ui.tab === "learn" && ui.session) && !typing) render();
+}
+
+function switchTo(person) {
+  clearTimeout(syncTimer); syncTimer = 0; syncState = ""; accError = "";
+  who = person;
+  writeText(WHO, person && JSON.stringify(person));
+  P = loadLocal();
+  Object.assign(ui, {session: null, list: "", wshow: "all", shown: PAGE, q: ""});
+  render();
+}
+function onUser(user) {
+  cloud.user = user || null;
+  if (user) {
+    if (!who || who.uid !== user.uid) switchTo({uid: user.uid, name: user.displayName || user.email || "Google"});
+    accError = "";
+    sync();
+  } else if (who && !readJson(WHO)) switchTo(null); // signed out on purpose, here or in another tab
+  // otherwise Google ended the session: keep showing this person's progress and ask to sign in again
+  renderAccount();
+}
+const LOGIN_ERRORS = {
+  "auth/popup-blocked": "Браузер не открыл окно Google. Разреши всплывающие окна и нажми ещё раз.",
+  "auth/network-request-failed": "Нет связи с Google. Проверь интернет и нажми ещё раз.",
+  "auth/popup-closed-by-user": "Окно Google закрылось, вход не выполнен.",
+  "auth/cancelled-popup-request": ""
+};
+function login() { // the window must open right on the tap, so nothing is awaited before it
+  accError = ""; renderAccount();
+  cloud.signIn().catch(e => {
+    accError = e.code in LOGIN_ERRORS ? LOGIN_ERRORS[e.code] : `Не получилось войти. Открой сайт в Chrome или Safari и попробуй ещё раз (${String(e.code || "ошибка").replace("auth/", "")}).`;
+    renderAccount();
+  });
+}
+async function logout() {
+  const person = who, pause = new Promise(done => setTimeout(done, 4000));
+  // Last save before leaving. If it fails, the changes wait on this device until this person signs in again
+  await Promise.race([pause, (async () => { if (syncing) await syncing; await sync(); })()]);
+  writeText(WHO, null);
+  try { await cloud.signOut(); }
+  catch (e) { writeText(WHO, JSON.stringify(person)); accError = "Не получилось выйти. Попробуй ещё раз."; renderAccount(); }
+}
+
+// Progress made without an account can belong to someone else, so it is added only after a yes
+function guestWords() {
+  const g = readJson(LS);
+  if (!g || !g.w) return 0;
+  const p = clean(g);
+  return new Set([p.w, p.known, ...Object.values(p.lists).map(l => l.words)].flatMap(Object.keys)).size;
+}
+function addGuest() {
+  mergeInto(P, clean(readJson(LS))); ensureList(P);
+  if (persist()) writeText(LS, null); // removed only after the account copy is saved
+  else accError = "На устройстве не хватает места. Прогресс не перенесён, он остался на месте.";
+  render(); renderAccount();
+}
+
+const setHtml = (id, text) => { const el = document.getElementById(id); if (el.dataset.html !== text) { el.innerHTML = text; el.dataset.html = text; } }; // keeps focus when nothing changed
+let offlineReady = false;
+function renderAccount() {
+  const button = (act, text, off) => `<button class="mini" data-act="${act}"${off ? " disabled" : ""}>${text}</button>`;
+  const states = {saving: "сохраняю…", saved: "сохранено в аккаунте", offline: "нет интернета, сохраню позже", error: "не получилось сохранить, попробую ещё раз"};
+  const waiting = {failed: "вход сейчас недоступен, обнови страницу с интернетом"}[cloudState] || "подключаюсь…";
+  if (who) {
+    const state = signedIn() ? states[syncState] || waiting : !cloud || cloud.user === undefined ? (navigator.onLine ? waiting : states.offline) : "нужно войти снова, пока сохраняю только здесь";
+    setHtml("acc-text", `<b>${html(who.name)}</b>: ${state}${accError ? `. ${html(accError)}` : ""}`);
+    setHtml("acc-btn", signedIn() ? button("logout", "Выйти") : cloud && cloud.user === null ? button("login", "Войти снова") : "");
+  } else {
+    setHtml("acc-text", html(accError) || (cloud ? "Войди, чтобы прогресс был на всех устройствах." : navigator.onLine ? `Вход через Google: ${waiting}` : "Для входа нужен интернет."));
+    setHtml("acc-btn", button("login", "Войти через Google", !cloud));
+  }
+  const n = signedIn() ? guestWords() : 0;
+  setHtml("acc-guest", n && readJson(`${LS}:skip:${who.uid}`) !== n ? `<div class="card plan"><div><p class="big">Добавить прогресс с этого устройства?</p>
+    <p class="hint">Здесь есть прогресс без входа, слов: ${n}. Если он твой, добавь его в аккаунт «${html(who.name)}». Если здесь занимался кто-то другой, не добавляй.</p></div>
+    <div class="rowbtns">${button("addguest", "Да, это мой")}${button("skipguest", "Не добавлять")}</div></div>` : "");
+  document.getElementById("sync").textContent = (offlineReady ? "Работает и без интернета. " : "") +
+    (who ? "Прогресс сохраняется на этом устройстве и в аккаунте Google." : "Прогресс сохраняется только в этом браузере.");
+}
 
 /* ---------- UI ---------- */
 const PAGE = 100; // words shown at once in the table
@@ -318,7 +494,7 @@ function chips(items, sel, act) {
 }
 
 function renderSetup() {
-  if (!P.lists[ui.list]) ui.list = "";
+  if (!P.lists[ui.list] || P.lists[ui.list].gone) ui.list = "";
   const {due, news} = plan(), words = chosen(), left = words.filter(w => !isKnown(w));
   let box;
   if (due.length + news.length) {
@@ -333,7 +509,7 @@ function renderSetup() {
     const next = Math.min(...left.map(w => st(w).d));
     box = `<div><p class="big">Все эти слова уже начаты</p><p class="hint">Следующее повторение: ${fmtDate(next)}. А пока выбери другие слова.</p></div>`;
   }
-  const lists = Object.entries(P.lists).map(([key, l]) => ({key, name: l.name, words: listWords(key)}));
+  const lists = liveLists().map(([key, l]) => ({key, name: l.name, words: listWords(key)}));
   main.innerHTML = `
     <div class="label">Что учить</div>${chips([{key: "", name: "Все слова", words: ALL}, ...lists], ui.list, "list")}
     ${ui.list ? "" : `<div class="label">Уровень</div>${chips(levelItems(), ui.level, "level")}
@@ -447,10 +623,10 @@ function foundWords() {
     (!q || w.en.toLowerCase().includes(q) || w.ru.toLowerCase().includes(q)));
 }
 function wordRow(w) {
-  const k = status(w), s = st(w), inList = P.lists[P.cur].words.includes(w.en);
+  const k = status(w), s = st(w), added = inList(w);
   const pill = k === "known" ? `<span class="pill learned">знаю</span>` : k === "new" ? `<span class="pill new">новое</span>` : k === "learned" ? `<span class="pill learned">выучено</span>` : `<span class="pill learning">${s.b ? `верно ${s.b} из ${LEARNED}` : "повторить"}</span>`;
   return `<tr data-w="${html(w.en)}"><td class="en">${w.en}<span class="ipa-c">/${w.ipa}/</span></td><td>${w.ru}<div>${w.level ? `<span class="pill lvl">${w.level}</span> ` : ""}${pill}</div>
-    <div class="rowbtns"><button class="mini" data-act="rowlist" aria-pressed="${inList}">${inList ? "✓ В списке" : "В список"}</button><button class="mini k" data-act="rowknown" aria-pressed="${k === "known"}">${k === "known" ? "✓ Знаю" : "Знаю"}</button></div></td></tr>`;
+    <div class="rowbtns"><button class="mini" data-act="rowlist" aria-pressed="${added}">${added ? "✓ В списке" : "В список"}</button><button class="mini k" data-act="rowknown" aria-pressed="${k === "known"}">${k === "known" ? "✓ Знаю" : "Знаю"}</button></div></td></tr>`;
 }
 function fillRows() {
   const found = foundWords(), rest = found.length - ui.shown;
@@ -466,11 +642,11 @@ function listCount() {
 const select = (id, label, items, sel) => `<label class="field">${label}<select id="${id}">${items.map(([v, n]) =>
   `<option value="${v}"${v === sel ? " selected" : ""}>${html(n)}</option>`).join("")}</select></label>`;
 function renderWords() {
-  const lists = Object.entries(P.lists), name = P.lists[P.cur].name;
+  const lists = liveLists(), name = P.lists[P.cur].name;
   main.innerHTML = `<section class="card listbox" aria-label="Список для изучения">
       <div class="fields">
         ${lists.length > 1 ? select("pick-list", "Добавлять слова в", lists.map(([id, l]) => [id, l.name]), P.cur) : ""}
-        <label class="field">Название списка<input id="list-name" maxlength="40" autocomplete="off" value="${html(name)}"></label>
+        <label class="field">Название списка<input id="list-name" data-list="${P.cur}" maxlength="40" autocomplete="off" value="${html(name)}"></label>
       </div>
       <p class="hint" id="list-count" role="status">${listCount()}</p>
       <div class="actions"><button class="btn primary" style="flex-basis:100%" data-act="studylist">Учить список</button><button class="mini" data-act="newlist">Новый список</button><button class="mini" data-act="dellist">Удалить список</button></div>
@@ -540,7 +716,7 @@ function renderStats() {
 }
 
 function exportProgress() {
-  const text = "IELTS1:" + JSON.stringify(P), box = document.getElementById("backup"), msg = document.getElementById("backup-msg");
+  const text = "IELTS1:" + toText(P), box = document.getElementById("backup"), msg = document.getElementById("backup-msg");
   const n = Object.keys({...P.w, ...P.known}).length;
   const fallback = () => { box.value = text; box.select(); msg.textContent = `Текст прогресса в поле выше (${n} слов). Скопируй его вручную.`; };
   try { navigator.clipboard.writeText(text).then(() => { msg.textContent = `Скопировано: ${n} слов в прогрессе. Вставь в «Избранное» Telegram.`; }, fallback); } catch (e) { fallback(); }
@@ -550,21 +726,10 @@ function importProgress() {
   let obj;
   try { obj = JSON.parse(box.value.trim().replace(/^IELTS1:/, "")); } catch (e) { msg.textContent = "Не получилось прочитать текст. Скопируй прогресс целиком и вставь ещё раз."; return; }
   if (!obj || !obj.w || typeof obj.w !== "object") { msg.textContent = "Это не похоже на прогресс тренажёра."; return; }
-  const clean = {w: {}, day: null, known: {}, lists: {}}; // pasted text is untrusted: keep only numbers, our own words and short names
-  const ours = new Set(ALL.map(w => w.en));
-  for (const en of Object.keys(obj.known || {})) if (ours.has(en)) clean.known[en] = 1;
-  for (const [id, l] of Object.entries(obj.lists || {})) {
-    if (!/^(main|l[0-9a-z]+)$/.test(id) || !l || !Array.isArray(l.words)) continue;
-    clean.lists[id] = {name: String(l.name || DEFAULT_LIST).slice(0, 40), words: [...new Set(l.words)].filter(en => ours.has(en))};
-  }
-  for (const [k, v] of Object.entries(obj.w)) {
-    const s = {b: Math.min(Math.max(Math.floor(+v.b) || 0, 0), INTERVALS.length - 1), d: +v.d || 0, ok: Math.max(+v.ok || 0, 0), er: Math.max(+v.er || 0, 0)};
-    if (typeof k === "string" && k.length < 80) clean.w[k] = s;
-  }
-  if (obj.day && typeof obj.day.date === "string") clean.day = {date: obj.day.date.slice(0, 10), fresh: Math.max(+obj.day.fresh || 0, 0)};
-  mergeRemote(clean); persist();
+  const copy = clean(obj);
+  mergeInto(P, copy); ensureList(P); persist();
   render();
-  document.getElementById("backup-msg").textContent = `Загружено: ${Object.keys({...clean.w, ...clean.known}).length} слов. Прогресс, отметки и списки объединены с текущими.`;
+  document.getElementById("backup-msg").textContent = `Загружено слов: ${Object.keys({...copy.w, ...copy.known}).length}. Прогресс, отметки и списки объединены с текущими.`;
 }
 
 /* ---------- events ---------- */
@@ -575,6 +740,10 @@ document.addEventListener("click", e => {
     case "tab": ui.tab = v; render(); break;
     case "level": ui.level = v; if (!pool(ui.topic, v).length) ui.topic = "all"; render(); break;
     case "topic": ui.topic = v; render(); break;
+    case "login": login(); break;
+    case "logout": b.disabled = true; logout(); break;
+    case "addguest": addGuest(); break;
+    case "skipguest": writeText(`${LS}:skip:${who.uid}`, String(guestWords())); renderAccount(); break;
     case "list": ui.list = v; render(); break;
     case "fill": P.cur = v; persist(); ui.tab = "words"; ui.wshow = "all"; ui.shown = PAGE; render(); break;
     case "skipknown": skipKnown(); break;
@@ -585,14 +754,14 @@ document.addEventListener("click", e => {
     case "studylist": ui.tab = "learn"; ui.list = P.cur; ui.session = null; startSession(); if (!ui.session) render(); window.scrollTo(0, 0); break;
     case "newlist": {
       const id = "l" + Date.now().toString(36);
-      P.lists[id] = {name: `Список ${Object.keys(P.lists).length + 1}`, words: []};
+      P.lists[id] = {name: `Список ${liveLists().length + 1}`, named: stamp(), words: {}, gone: 0};
       P.cur = id; persist(); render();
       document.getElementById("list-name").select();
       break;
     }
     case "dellist":
       if (!b.dataset.sure) { b.dataset.sure = "1"; b.classList.add("sure"); b.textContent = "Точно удалить? Прогресс слов останется"; break; }
-      delete P.lists[P.cur]; withDefaults(P); persist(); render();
+      P.lists[P.cur] = GONE(); ensureList(P); persist(); render();
       break;
     case "mode": ui.mode = v; render(); break;
     case "start": startSession(); break;
@@ -627,7 +796,11 @@ document.addEventListener("input", e => {
 });
 document.addEventListener("change", e => {
   const {id, value} = e.target;
-  if (id === "list-name") { P.lists[P.cur].name = value.trim() || P.lists[P.cur].name; persist(); }
+  if (id === "list-name") {
+    if (e.target.dataset.list !== P.cur) { render(); return; } // the list was deleted on another device while its name was being typed
+    const l = P.lists[P.cur], name = value.trim();
+    if (name && name !== l.name) { l.name = name; l.named = stamp(l.named); persist(); }
+  }
   else if (id === "pick-list") { P.cur = value; persist(); }
   else if (id === "f-show") ui.wshow = value;
   else if (id === "f-topic") ui.wtopic = value;
@@ -661,10 +834,16 @@ document.addEventListener("keydown", e => {
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js").catch(() => {});
   navigator.serviceWorker.ready.then(() => {
-    document.getElementById("sync").textContent = "Работает и без интернета. Прогресс сохраняется в этом браузере.";
+    offlineReady = true; renderAccount();
   });
 }
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); // ask the browser not to evict progress
+
+window.addEventListener("online", () => { if (cloud) sync(); else loadCloud(); renderAccount(); });
+window.addEventListener("offline", () => { if (signedIn()) syncState = "offline"; renderAccount(); });
+document.addEventListener("visibilitychange", () => { if (!document.hidden || syncTimer) sync(); }); // save when leaving, get news when coming back
+renderAccount();
+loadCloud();
 
 main.innerHTML = `<p class="empty">Загружаю слова…</p>`;
 fetch("words.txt", {cache: "no-cache"})

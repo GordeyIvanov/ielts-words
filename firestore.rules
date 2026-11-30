@@ -1,0 +1,15 @@
+// Copy of the rules published in the Firebase console (project slovohod-e7faf). Editing this file alone changes nothing.
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Each signed-in person can read and save only their own record. Nobody can list or delete records from the site.
+    match /users/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['data', 'updatedAt'])
+        && request.resource.data.data is string
+        && request.resource.data.data.size() < 900000
+        && request.resource.data.updatedAt == request.time;
+    }
+  }
+}
