@@ -91,6 +91,17 @@ td.en{font-weight:600} .ipa-c{display:block;font-weight:400;font-size:.85rem;col
 .pill.new{background:var(--line);color:var(--muted)}
 .pill.learning{background:var(--accent-soft);color:var(--accent)}
 .pill.learned{background:var(--good-soft);color:var(--good)}
+.rowbtns{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.mini{font:inherit;font-size:.82rem;min-height:36px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);cursor:pointer}
+.mini[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.mini.k[aria-pressed="true"]{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.mini.sure{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.5rem),1fr));gap:10px}
+.field{display:grid;gap:4px;min-width:0;font-size:.85rem;color:var(--muted)}
+.field select,.field input{font:inherit;font-size:1rem;width:100%;min-width:0;box-sizing:border-box;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)}
+.listbox .actions,.more{justify-content:flex-start;margin-top:12px}
+.known-note{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px;margin-top:14px;color:var(--muted);font-size:.9rem;text-align:center}
+.center{text-align:center;margin-top:16px}
 .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
 .kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
 .kpi b{display:block;font-family:var(--f-display);font-weight:600;font-size:1.5rem;font-variant-numeric:tabular-nums}
@@ -105,7 +116,7 @@ td.en{font-weight:600} .ipa-c{display:block;font-weight:400;font-size:.85rem;col
 .empty{color:var(--muted)}
 .sync{font-size:.8rem;color:var(--muted);margin-top:28px}
 textarea.backup{font:inherit;font-size:.85rem;width:100%;box-sizing:border-box;margin-top:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);resize:vertical}
-@media (max-width:480px){.kpi b{font-size:1.2rem}.bar-row{grid-template-columns:minmax(0,6.5rem) minmax(0,1fr) auto}}
+@media (max-width:480px){.listbox{padding:16px}.fields .field:nth-child(3){grid-column:1/-1}.kpi b{font-size:1.2rem}.bar-row{grid-template-columns:minmax(0,6.5rem) minmax(0,1fr) auto}}
 @media (prefers-reduced-motion:no-preference){.card{animation:rise .18s ease-out}}
 @keyframes rise{from{transform:translateY(4px)}to{transform:none}}
 </style>
@@ -147,8 +158,36 @@ const MODES = {flash: ["Карточки", "Смотришь слово, всп�
                write: ["Написание", "Видишь перевод и пример, пишешь слово по-английски. Проверяет орфографию."]};
 
 const todayStr = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+const DEFAULT_LIST = "Мой список";
+// known: {word: 1}; lists: {id: {name, words: [word]}}; cur: the list that "В список" adds to
+function withDefaults(p) {
+  p.known = p.known || {};
+  if (!p.lists || !Object.keys(p.lists).length) p.lists = {main: {name: DEFAULT_LIST, words: []}};
+  if (!p.lists[p.cur]) p.cur = Object.keys(p.lists)[0];
+  return p;
+}
+// Adds the marks and lists of `from` to `to`; nothing in `to` is removed
+function mergeMarks(to, from) {
+  let changed = false;
+  for (const en of Object.keys(from.known)) if (!to.known[en]) { to.known[en] = 1; changed = true; }
+  for (const [id, l] of Object.entries(from.lists)) {
+    const t = to.lists[id];
+    if (!t) { to.lists[id] = l; changed = true; continue; }
+    const add = l.words.filter(en => !t.words.includes(en));
+    if (add.length) { t.words.push(...add); changed = true; }
+    if (l.name !== DEFAULT_LIST && l.name !== t.name) { t.name = l.name; changed = true; }
+  }
+  return changed;
+}
+(() => {
+  const old = withDefaults({w: {}});
+  console.assert(old.cur === "main" && old.lists.main.words.length === 0, "progress saved before lists existed still loads");
+  const to = withDefaults({known: {a: 1}, lists: {main: {name: "Экзамен", words: ["a"]}}});
+  mergeMarks(to, withDefaults({known: {b: 1}, lists: {main: {name: DEFAULT_LIST, words: ["a", "b"]}, l1: {name: "X", words: []}}}));
+  console.assert(to.known.a && to.known.b && to.lists.main.words.join() === "a,b" && to.lists.main.name === "Экзамен" && to.lists.l1, "merge keeps both sides");
+})();
 const fresh = () => ({w: {}, day: {date: todayStr(), fresh: 0}});
-function loadLocal() { try { const v = JSON.parse(localStorage.getItem(LS)); if (v && v.w) return v; } catch (e) {} return fresh(); }
+function loadLocal() { try { const v = JSON.parse(localStorage.getItem(LS)); if (v && v.w) return withDefaults(v); } catch (e) {} return withDefaults(fresh()); }
 let P = loadLocal();
 function rollDay() { if (!P.day || P.day.date !== todayStr()) P.day = {date: todayStr(), fresh: 0}; }
 
@@ -164,15 +203,18 @@ console.assert(nextState({b:3,d:0,ok:3,er:0}, false, 5).b === 0 && nextState({b:
 console.assert(nextState({b:5,d:0,ok:5,er:0}, true, 0).b === 5, "box is capped");
 
 const st = w => P.w[w.en];
-const status = w => { const s = st(w); return !s ? "new" : s.b >= LEARNED ? "learned" : "learning"; };
+const isKnown = w => !!P.known[w.en];
+const status = w => { const s = st(w); return isKnown(w) ? "known" : !s ? "new" : s.b >= LEARNED ? "learned" : "learning"; };
 const dayEnd = now => new Date(now).setHours(24, 0, 0, 0); // a review is due all day, not from the exact minute
-const isDue = (w, now) => { const s = st(w); return !!s && s.d < dayEnd(now); };
+const isDue = (w, now) => { const s = st(w); return !!s && !isKnown(w) && s.d < dayEnd(now); };
 console.assert(dayEnd(new Date(2026, 10, 30, 8, 22)) > +new Date(2026, 10, 30, 12, 13), "answered 12:13 yesterday -> due at 8:22 today");
 console.assert(nextState({b:0,d:0,ok:0,er:0}, true, +new Date(2026, 10, 30, 0, 1)).d >= dayEnd(new Date(2026, 10, 30, 0, 1)), "right answer is never due again the same day");
 const inLevel = (words, level) => level === "all" ? words : words.filter(w => w.level === level);
 const pool = (key, level = "all") => inLevel(key === "all" ? ALL : TOPICS.find(t => t.key === key).words, level);
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const html = s => s.replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";"); // list names are typed by the user
+const listWords = id => P.lists[id].words.map(en => ALL.find(w => w.en === en)).filter(Boolean);
 const norm = s => s.toLowerCase().replace(/[^a-z]/g, "");
 const fmtDate = t => new Date(t).toLocaleDateString("ru-RU", {day: "numeric", month: "long"});
 
@@ -184,9 +226,21 @@ function answer(w, correct) {
   persist();
 }
 
-function plan(key) {
+function setKnown(w, on) {
+  if (on) P.known[w.en] = 1; else delete P.known[w.en];
+  persist();
+}
+function toggleInList(w) {
+  const words = P.lists[P.cur].words, i = words.indexOf(w.en);
+  if (i >= 0) words.splice(i, 1);
+  else { words.push(w.en); delete P.known[w.en]; } // adding means "I want to study it"
+  persist();
+}
+
+const chosen = () => ui.list ? listWords(ui.list) : pool(ui.topic, ui.level);
+function plan() {
   rollDay();
-  const now = Date.now(), words = pool(key, ui.level);
+  const now = Date.now(), words = chosen().filter(w => !isKnown(w));
   const due = words.filter(w => isDue(w, now)).sort((a, b) => st(a).d - st(b).d).slice(0, SESSION);
   const news = shuffle(words.filter(w => !st(w))).slice(0, SESSION - due.length);
   return {due, news};
@@ -202,8 +256,9 @@ function persist() {
   db.doc("data/users/" + uid + "/progress").set(P).catch(() => {}).finally(() => { saving = false; if (dirty) { dirty = false; persist(); } });
 }
 function mergeRemote(remote) {
-  const r = JSON.parse(JSON.stringify(remote)); r.w = r.w || {};
-  let changed = false;
+  const r = withDefaults(JSON.parse(JSON.stringify(remote))); r.w = r.w || {};
+  let changed = mergeMarks(r, P);
+  r.cur = P.cur;
   for (const [k, v] of Object.entries(P.w)) {
     const rv = r.w[k];
     if (!rv || v.ok + v.er > rv.ok + rv.er) { r.w[k] = v; changed = true; }
@@ -228,7 +283,8 @@ function mergeRemote(remote) {
 })();
 
 /* ---------- UI ---------- */
-const ui = {tab: "learn", level: "all", topic: "all", mode: "flash", wlevel: "all", wtopic: "all", q: "", session: null};
+const PAGE = 100; // words shown at once in the table
+const ui = {tab: "learn", list: "", level: "all", topic: "all", mode: "flash", wlevel: "all", wtopic: "all", wshow: "all", shown: PAGE, q: "", session: null};
 const main = document.getElementById("main");
 const canSpeak = "speechSynthesis" in window;
 const speakIcon = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>`;
@@ -250,52 +306,57 @@ function render() {
   else renderStats();
 }
 
-function levelChips(sel, act) {
-  return chips([{key: "all", name: "Все уровни", words: ALL},
-    ...Object.entries(LEVELS).map(([key, name]) => ({key, name: `${key} ${name}`, words: inLevel(ALL, key)}))], sel, act);
-}
-function topicChips(sel, act, level) {
-  return chips([{key: "all", name: "Все темы", words: ALL}, ...TOPICS].map(t => ({...t, words: inLevel(t.words, level)})), sel, act);
-}
+const levelItems = () => [{key: "all", name: "Все уровни", words: ALL},
+  ...Object.entries(LEVELS).map(([key, name]) => ({key, name: `${key} ${name}`, words: inLevel(ALL, key)}))].filter(t => t.words.length);
+const topicItems = level => [{key: "all", name: "Все темы", words: ALL}, ...TOPICS]
+  .map(t => ({...t, words: inLevel(t.words, level)})).filter(t => t.words.length);
 function chips(items, sel, act) {
-  return `<div class="chips">${items.filter(t => t.words.length).map(t => {
-    const started = t.words.filter(w => st(w)).length;
-    return `<button class="chip" data-act="${act}" data-v="${t.key}" aria-pressed="${sel === t.key}">${t.name}<small>${started}/${t.words.length}</small></button>`;
+  return `<div class="chips">${items.map(t => {
+    const started = t.words.filter(w => status(w) !== "new").length;
+    return `<button class="chip" data-act="${act}" data-v="${t.key}" aria-pressed="${sel === t.key}">${html(t.name)}<small>${started}/${t.words.length}</small></button>`;
   }).join("")}</div>`;
 }
 
 function renderSetup() {
-  const {due, news} = plan(ui.topic);
+  if (!P.lists[ui.list]) ui.list = "";
+  const {due, news} = plan(), words = chosen(), left = words.filter(w => !isKnown(w));
   let box;
   if (due.length + news.length) {
     box = `<div><p class="big">${due.length + news.length} слов в сессии</p><p class="hint">${due.length} на повторение · ${news.length} новых</p></div>
       <button class="btn primary" data-act="start">Начать</button>`;
+  } else if (!words.length) {
+    box = `<div><p class="big">В этом списке пока нет слов</p><p class="hint">Открой слова и нажми «В список» у тех, которые хочешь учить.</p></div>
+      <button class="btn primary" data-act="fill" data-v="${ui.list}">Добавить слова</button>`;
+  } else if (!left.length) {
+    box = `<div><p class="big">Ты знаешь все эти слова</p><p class="hint">У каждого стоит отметка «Знаю». Снять её можно во вкладке «Все слова».</p></div>`;
   } else {
-    const next = Math.min(...pool(ui.topic, ui.level).map(w => st(w).d));
-    box = `<div><p class="big">Все эти слова уже начаты</p><p class="hint">Следующее повторение: ${fmtDate(next)}. Выбери другой уровень или тему.</p></div>`;
+    const next = Math.min(...left.map(w => st(w).d));
+    box = `<div><p class="big">Все эти слова уже начаты</p><p class="hint">Следующее повторение: ${fmtDate(next)}. А пока выбери другие слова.</p></div>`;
   }
+  const lists = Object.entries(P.lists).map(([key, l]) => ({key, name: l.name, words: listWords(key)}));
   main.innerHTML = `
-    <div class="label">Уровень</div>${levelChips(ui.level, "level")}
-    <div class="label">Тема</div>${topicChips(ui.topic, "topic", ui.level)}
+    <div class="label">Что учить</div>${chips([{key: "", name: "Все слова", words: ALL}, ...lists], ui.list, "list")}
+    ${ui.list ? "" : `<div class="label">Уровень</div>${chips(levelItems(), ui.level, "level")}
+    <div class="label">Тема</div>${chips(topicItems(ui.level), ui.topic, "topic")}`}
     <div class="label">Режим</div>
     <div class="seg">${Object.entries(MODES).map(([k, [n]]) => `<button data-act="mode" data-v="${k}" aria-pressed="${ui.mode === k}">${n}</button>`).join("")}</div>
     <p class="hint">${MODES[ui.mode][1]}</p>
     <div class="card plan">${box}</div>
-    <p class="hint">Слово считается выученным после ${LEARNED} верных ответов подряд в разные дни: через 1, 3 и 7 дней. Быстрее чем за 11 дней выучить слово нельзя. Ошибка возвращает слово в начало.</p>`;
+    <p class="hint">Слово считается выученным после ${LEARNED} верных ответов подряд в разные дни: через 1, 3 и 7 дней. Быстрее чем за 11 дней выучить слово нельзя. Ошибка возвращает слово в начало. Если уже знаешь слово, нажми «Уже знаю», и тренировки его пропустят.</p>`;
 }
 
 function startSession() {
-  const {due, news} = plan(ui.topic);
+  const {due, news} = plan();
   const queue = [...due, ...news];
   if (!queue.length) return;
-  ui.session = {mode: ui.mode, queue, i: 0, right: 0, wrong: 0, mistakes: [], requeued: new Set(), phase: "ask", opts: null, picked: null, typed: "", ok: null};
+  ui.session = {mode: ui.mode, queue, i: 0, right: 0, wrong: 0, known: 0, lastKnown: null, mistakes: [], requeued: new Set(), phase: "ask", opts: null, picked: null, typed: "", ok: null};
   render();
 }
 
 function grade(correct) {
   const s = ui.session, w = s.queue[s.i];
   answer(w, correct);
-  s.ok = correct; s.phase = "shown";
+  s.ok = correct; s.phase = "shown"; s.lastKnown = null;
   if (correct) s.right++;
   else {
     s.wrong++;
@@ -303,7 +364,21 @@ function grade(correct) {
     if (!s.requeued.has(w.en)) { s.requeued.add(w.en); s.queue.push(w); } // ask once more at the end
   }
 }
-function next() { const s = ui.session; s.i++; s.phase = "ask"; s.opts = null; s.picked = null; s.typed = ""; s.ok = null; render(); }
+function ask() { Object.assign(ui.session, {phase: "ask", opts: null, picked: null, typed: "", ok: null}); render(); }
+function next() { ui.session.i++; ask(); }
+function skipKnown() {
+  const s = ui.session, w = s.queue[s.i];
+  setKnown(w, true);
+  s.queue = s.queue.filter((x, j) => j < s.i || x !== w); // also drops its repeat at the end
+  s.known++; s.lastKnown = w; ask();
+}
+function undoKnown() {
+  const s = ui.session;
+  setKnown(s.lastKnown, false);
+  s.queue.splice(s.i, 0, s.lastKnown);
+  s.known--; s.lastKnown = null; ask();
+}
+const knownNote = s => s.lastKnown ? `<div class="known-note" role="status"><span>«${s.lastKnown.en}» отмечено как «Знаю».</span><button class="linkbtn" data-act="undoknown">Отменить</button></div>` : "";
 
 function maskedExample(w) {
   const re = new RegExp("\\b" + w.en.split(" ").map(p => esc(p) + "\\w*").join("\\s+"), "i");
@@ -347,7 +422,8 @@ function renderStep() {
         <div class="actions"><button class="btn primary" data-act="next">Дальше <small>Enter</small></button></div>`;
     }
   }
-  main.innerHTML = `<div class="card">${top}${body}</div>`;
+  const skip = s.phase === "ask" || s.mode === "flash" ? `<div class="center"><button class="linkbtn" data-act="skipknown">Уже знаю, больше не спрашивать</button></div>` : "";
+  main.innerHTML = `<div class="card">${top}${body}${skip}</div>${knownNote(s)}`;
   const inp = document.getElementById("answer");
   if (inp) inp.focus({preventScroll: true});
 }
@@ -356,64 +432,107 @@ function renderSummary() {
   const s = ui.session;
   main.innerHTML = `<div class="card">
     <div class="word" style="margin-top:0">Сессия окончена</div>
-    <div class="summary"><div class="g"><b>${s.right}</b>верно</div><div class="r"><b>${s.wrong}</b>ошибок</div></div>
-    ${s.mistakes.length ? `<div class="label">Повтори эти слова</div><ul class="miss">${s.mistakes.map(w => `<li><b>${w.en}</b><span>${w.ru}</span></li>`).join("")}</ul>` : `<p class="hint" style="text-align:center">Без единой ошибки.</p>`}
-    <div class="actions"><button class="btn primary" data-act="again">Ещё сессия</button><button class="btn ghost" data-act="stop">К выбору темы</button></div>
-  </div>`;
+    <div class="summary"><div class="g"><b>${s.right}</b>верно</div><div class="r"><b>${s.wrong}</b>ошибок</div>${s.known ? `<div><b>${s.known}</b>уже знаю</div>` : ""}</div>
+    ${s.mistakes.length ? `<div class="label">Повтори эти слова</div><ul class="miss">${s.mistakes.map(w => `<li><b>${w.en}</b><span>${w.ru}</span></li>`).join("")}</ul>` : s.right ? `<p class="hint" style="text-align:center">Без единой ошибки.</p>` : ""}
+    <div class="actions"><button class="btn primary" data-act="again">Ещё сессия</button><button class="btn ghost" data-act="stop">К выбору слов</button></div>
+  </div>${knownNote(s)}`;
 }
 
-function wordRows() {
+const SHOW = {all: "Все", new: "Новые", learning: "Учу", known: "Знаю и выучено"};
+function foundWords() {
   const q = ui.q.trim().toLowerCase();
-  const list = pool(ui.wtopic, ui.wlevel).filter(w => !q || w.en.toLowerCase().includes(q) || w.ru.toLowerCase().includes(q));
-  if (!list.length) return `<tr><td colspan="2" class="empty">Ничего не найдено.</td></tr>`;
-  return list.map(w => {
-    const k = status(w), s = st(w);
-    const pill = k === "new" ? `<span class="pill new">новое</span>` : k === "learned" ? `<span class="pill learned">выучено</span>` : `<span class="pill learning">${s.b ? `верно ${s.b} из ${LEARNED}` : "повторить"}</span>`;
-    return `<tr><td class="en">${w.en}<span class="ipa-c">/${w.ipa}/</span></td><td>${w.ru}<div>${w.level ? `<span class="pill lvl">${w.level}</span> ` : ""}${pill}</div></td></tr>`;
-  }).join("");
+  return (ui.wshow === "list" ? listWords(P.cur) : ALL).filter(w =>
+    (ui.wlevel === "all" || w.level === ui.wlevel) && (ui.wtopic === "all" || w.topic === ui.wtopic) &&
+    (ui.wshow === "all" || ui.wshow === "list" || (status(w) === "learned" ? "known" : status(w)) === ui.wshow) &&
+    (!q || w.en.toLowerCase().includes(q) || w.ru.toLowerCase().includes(q)));
 }
+function wordRow(w) {
+  const k = status(w), s = st(w), inList = P.lists[P.cur].words.includes(w.en);
+  const pill = k === "known" ? `<span class="pill learned">знаю</span>` : k === "new" ? `<span class="pill new">новое</span>` : k === "learned" ? `<span class="pill learned">выучено</span>` : `<span class="pill learning">${s.b ? `верно ${s.b} из ${LEARNED}` : "повторить"}</span>`;
+  return `<tr data-w="${html(w.en)}"><td class="en">${w.en}<span class="ipa-c">/${w.ipa}/</span></td><td>${w.ru}<div>${w.level ? `<span class="pill lvl">${w.level}</span> ` : ""}${pill}</div>
+    <div class="rowbtns"><button class="mini" data-act="rowlist" aria-pressed="${inList}">${inList ? "✓ В списке" : "В список"}</button><button class="mini k" data-act="rowknown" aria-pressed="${k === "known"}">${k === "known" ? "✓ Знаю" : "Знаю"}</button></div></td></tr>`;
+}
+function fillRows() {
+  const found = foundWords(), rest = found.length - ui.shown;
+  document.getElementById("rows").innerHTML = found.slice(0, ui.shown).map(wordRow).join("")
+    || `<tr><td colspan="2" class="empty">${ui.wshow === "list" ? "В списке нет таких слов. Выбери «Все» и нажми «В список» у нужных слов." : "Ничего не найдено."}</td></tr>`;
+  document.getElementById("found").textContent = `Найдено слов: ${found.length}`;
+  document.getElementById("more").innerHTML = rest > 0 ? `<button class="btn ghost" id="more-btn" data-act="more">Показать ещё ${Math.min(rest, PAGE)}</button>` : "";
+}
+function listCount() {
+  const words = listWords(P.cur), known = words.filter(isKnown).length;
+  return words.length ? `Слов в списке: ${words.length}${known ? `, из них с отметкой «Знаю»: ${known}` : ""}.` : "Список пустой. Нажми «В список» у слов, которые хочешь учить.";
+}
+const select = (id, label, items, sel) => `<label class="field">${label}<select id="${id}">${items.map(([v, n]) =>
+  `<option value="${v}"${v === sel ? " selected" : ""}>${html(n)}</option>`).join("")}</select></label>`;
 function renderWords() {
-  main.innerHTML = `<div class="label">Уровень</div>${levelChips(ui.wlevel, "wlevel")}
-    <div class="label">Тема</div>${topicChips(ui.wtopic, "wtopic", ui.wlevel)}
-    <input class="search" id="search" type="search" placeholder="Поиск по-английски или по-русски" aria-label="Поиск слова" value="${ui.q.replace(/"/g, "&quot;")}">
-    <p class="hint">«Верно 1 из ${LEARNED}» значит, что ты правильно ответил 1 раз. Когда будет ${LEARNED} из ${LEARNED}, слово выучено. «Повторить» значит, что в последний раз была ошибка.</p>
-    <div class="tbl"><table><thead><tr><th>Слово</th><th>Перевод</th></tr></thead><tbody id="rows">${wordRows()}</tbody></table></div>`;
+  const lists = Object.entries(P.lists), name = P.lists[P.cur].name;
+  main.innerHTML = `<section class="card listbox" aria-label="Список для изучения">
+      <div class="fields">
+        ${lists.length > 1 ? select("pick-list", "Добавлять слова в", lists.map(([id, l]) => [id, l.name]), P.cur) : ""}
+        <label class="field">Название списка<input id="list-name" maxlength="40" autocomplete="off" value="${html(name)}"></label>
+      </div>
+      <p class="hint" id="list-count" role="status">${listCount()}</p>
+      <div class="actions"><button class="btn primary" style="flex-basis:100%" data-act="studylist">Учить список</button><button class="mini" data-act="newlist">Новый список</button><button class="mini" data-act="dellist">Удалить список</button></div>
+    </section>
+    <div class="label">Найти слова</div>
+    <div class="fields">
+      ${select("f-show", "Показать", [...Object.entries(SHOW), ["list", `Список «${name}»`]], ui.wshow)}
+      ${select("f-level", "Уровень", levelItems().map(t => [t.key, t.name]), ui.wlevel)}
+      ${select("f-topic", "Тема", topicItems(ui.wlevel).map(t => [t.key, t.name]), ui.wtopic)}
+    </div>
+    <input class="search" id="search" type="search" placeholder="Поиск по-английски или по-русски" aria-label="Поиск слова" value="${html(ui.q)}">
+    <p class="hint">«Знаю» убирает слово из тренировок, нажми ещё раз, чтобы вернуть. «Верно 1 из ${LEARNED}» значит, что ты правильно ответил 1 раз, а при ${LEARNED} из ${LEARNED} слово выучено. «Повторить» значит, что в последний раз была ошибка.</p>
+    <p class="hint" id="found" role="status"></p>
+    <div class="tbl"><table><thead><tr><th>Слово</th><th>Перевод</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="actions more" id="more"></div>`;
+  fillRows();
+}
+// Only this row changes, so the table does not jump and a wrong tap can be undone in place
+function changeRow(b, change) {
+  const tr = b.closest("tr"), w = ALL.find(x => x.en === tr.dataset.w), act = b.dataset.act;
+  change(w);
+  tr.outerHTML = wordRow(w);
+  [...document.querySelectorAll("#rows tr")].find(r => r.dataset.w === w.en).querySelector(`[data-act="${act}"]`).focus({preventScroll: true});
+  document.getElementById("list-count").textContent = listCount();
+  renderHeader();
 }
 
 function barRow(name, words) {
-  const l = words.filter(w => status(w) === "learned").length, p = words.filter(w => status(w) === "learning").length;
+  const l = words.filter(w => ["known", "learned"].includes(status(w))).length, p = words.filter(w => status(w) === "learning").length;
   return `<div class="bar-row"><span>${name}</span><span class="bar">${l ? `<i class="l" style="width:${l / words.length * 100}%"></i>` : ""}${p ? `<i class="p" style="width:${p / words.length * 100}%"></i>` : ""}</span><span class="num">${l + p}/${words.length}</span></div>`;
 }
 function renderStats() {
   const now = Date.now();
   const learned = ALL.filter(w => status(w) === "learned").length;
   const learning = ALL.filter(w => status(w) === "learning").length;
+  const known = ALL.filter(isKnown).length;
   const due = ALL.filter(w => isDue(w, now)).length;
   const right = ALL.reduce((n, w) => n + (st(w) ? st(w).ok : 0), 0);
   const answers = right + ALL.reduce((n, w) => n + (st(w) ? st(w).er : 0), 0);
-  const hard = ALL.filter(w => st(w) && st(w).er > 0)
+  const hard = ALL.filter(w => st(w) && st(w).er > 0 && !isKnown(w))
     .map(w => ({w, rate: st(w).er / (st(w).ok + st(w).er)}))
     .sort((a, b) => b.rate - a.rate || st(b.w).er - st(a.w).er).slice(0, 8);
   main.innerHTML = `
     <div class="kpis">
-      <div class="kpi"><b>${learned + learning}</b><span>начато из ${ALL.length}</span></div>
-      <div class="kpi"><b>${learned}</b><span>выучено</span></div>
+      <div class="kpi"><b>${known + learned}</b><span>знаю из ${ALL.length}</span></div>
+      <div class="kpi"><b>${learning}</b><span>учу сейчас</span></div>
       <div class="kpi"><b>${due}</b><span>повторить сегодня</span></div>
       <div class="kpi"><b>${P.day.fresh}</b><span>новых сегодня</span></div>
       <div class="kpi"><b>${answers}</b><span>ответов всего</span></div>
       <div class="kpi"><b>${answers ? Math.round(right / answers * 100) + "%" : "–"}</b><span>верных ответов</span></div>
     </div>
-    <p class="hint">Слово сразу попадает в «начато», а в «выучено» переходит после ${LEARNED} верных ответов подряд, не раньше чем через 11 дней.</p>
-    <div class="label">По уровням: начато из всех слов</div>
+    <p class="hint">«Знаю» складывается из двух чисел. С отметкой «Знаю»: ${known}. Выучено в тренировках: ${learned}. Чтобы выучить слово в тренировках, нужно ${LEARNED} верных ответа подряд, это не меньше 11 дней.</p>
+    <div class="label">По уровням: знаю и учу из всех слов</div>
     <div class="bars">${Object.entries(LEVELS).map(([k, name]) => [`${k} ${name}`, inLevel(ALL, k)]).filter(r => r[1].length).map(r => barRow(...r)).join("")}</div>
-    <div class="label">По темам: начато из всех слов</div>
+    <div class="label">По темам: знаю и учу из всех слов</div>
     <div class="bars">${TOPICS.map(t => barRow(t.name, t.words)).join("")}</div>
-    <div class="legend"><span><i style="background:var(--good)"></i>выучено</span><span><i style="background:var(--accent);opacity:.55"></i>учу</span></div>
+    <div class="legend"><span><i style="background:var(--good)"></i>знаю</span><span><i style="background:var(--accent);opacity:.55"></i>учу</span></div>
     <div class="label">Самые трудные слова</div>
     ${hard.length ? `<ul class="miss">${hard.map(h => `<li><b>${h.w.en}</b><span>${h.w.ru} · ошибок ${Math.round(h.rate * 100)}%</span></li>`).join("")}</ul>`
       : `<p class="empty">Здесь появятся слова, в которых ты чаще всего ошибаешься.</p>`}
     <div class="label">Резервная копия прогресса</div>
-    <p class="hint">Скопируй прогресс и сохрани его, например, в «Избранное» в Telegram. Чтобы перенести на другой сайт или телефон, вставь текст в поле и нажми «Загрузить».</p>
+    <p class="hint">В копию входят тренировки, отметки «Знаю» и твои списки. Скопируй прогресс и сохрани его, например, в «Избранное» в Telegram. Чтобы перенести на другой сайт или телефон, вставь текст в поле и нажми «Загрузить».</p>
     <div class="actions" style="justify-content:flex-start;margin-top:12px"><button class="btn ghost" data-act="export">Скопировать прогресс</button></div>
     <textarea id="backup" class="backup" rows="3" aria-label="Текст прогресса" placeholder="Вставь сюда скопированный прогресс"></textarea>
     <div class="actions" style="justify-content:flex-start;margin-top:10px"><button class="btn ghost" data-act="import">Загрузить прогресс</button></div>
@@ -422,7 +541,7 @@ function renderStats() {
 
 function exportProgress() {
   const text = "IELTS1:" + JSON.stringify(P), box = document.getElementById("backup"), msg = document.getElementById("backup-msg");
-  const n = Object.keys(P.w).length;
+  const n = Object.keys({...P.w, ...P.known}).length;
   const fallback = () => { box.value = text; box.select(); msg.textContent = `Текст прогресса в поле выше (${n} слов). Скопируй его вручную.`; };
   try { navigator.clipboard.writeText(text).then(() => { msg.textContent = `Скопировано: ${n} слов в прогрессе. Вставь в «Избранное» Telegram.`; }, fallback); } catch (e) { fallback(); }
 }
@@ -430,8 +549,14 @@ function importProgress() {
   const box = document.getElementById("backup"), msg = document.getElementById("backup-msg");
   let obj;
   try { obj = JSON.parse(box.value.trim().replace(/^IELTS1:/, "")); } catch (e) { msg.textContent = "Не получилось прочитать текст. Скопируй прогресс целиком и вставь ещё раз."; return; }
-  if (!obj || typeof obj.w !== "object") { msg.textContent = "Это не похоже на прогресс тренажёра."; return; }
-  const clean = {w: {}, day: null}; // keep only numbers: pasted text is untrusted
+  if (!obj || !obj.w || typeof obj.w !== "object") { msg.textContent = "Это не похоже на прогресс тренажёра."; return; }
+  const clean = {w: {}, day: null, known: {}, lists: {}}; // pasted text is untrusted: keep only numbers, our own words and short names
+  const ours = new Set(ALL.map(w => w.en));
+  for (const en of Object.keys(obj.known || {})) if (ours.has(en)) clean.known[en] = 1;
+  for (const [id, l] of Object.entries(obj.lists || {})) {
+    if (!/^(main|l[0-9a-z]+)$/.test(id) || !l || !Array.isArray(l.words)) continue;
+    clean.lists[id] = {name: String(l.name || DEFAULT_LIST).slice(0, 40), words: [...new Set(l.words)].filter(en => ours.has(en))};
+  }
   for (const [k, v] of Object.entries(obj.w)) {
     const s = {b: Math.min(Math.max(Math.floor(+v.b) || 0, 0), INTERVALS.length - 1), d: +v.d || 0, ok: Math.max(+v.ok || 0, 0), er: Math.max(+v.er || 0, 0)};
     if (typeof k === "string" && k.length < 80) clean.w[k] = s;
@@ -439,7 +564,7 @@ function importProgress() {
   if (obj.day && typeof obj.day.date === "string") clean.day = {date: obj.day.date.slice(0, 10), fresh: Math.max(+obj.day.fresh || 0, 0)};
   mergeRemote(clean); persist();
   render();
-  document.getElementById("backup-msg").textContent = `Загружено: ${Object.keys(clean.w).length} слов. Прогресс объединён с текущим.`;
+  document.getElementById("backup-msg").textContent = `Загружено: ${Object.keys({...clean.w, ...clean.known}).length} слов. Прогресс, отметки и списки объединены с текущими.`;
 }
 
 /* ---------- events ---------- */
@@ -449,9 +574,26 @@ document.addEventListener("click", e => {
   switch (b.dataset.act) {
     case "tab": ui.tab = v; render(); break;
     case "level": ui.level = v; if (!pool(ui.topic, v).length) ui.topic = "all"; render(); break;
-    case "wlevel": ui.wlevel = v; if (!pool(ui.wtopic, v).length) ui.wtopic = "all"; render(); break;
     case "topic": ui.topic = v; render(); break;
-    case "wtopic": ui.wtopic = v; render(); break;
+    case "list": ui.list = v; render(); break;
+    case "fill": P.cur = v; persist(); ui.tab = "words"; ui.wshow = "all"; ui.shown = PAGE; render(); break;
+    case "skipknown": skipKnown(); break;
+    case "undoknown": undoKnown(); break;
+    case "rowlist": changeRow(b, toggleInList); break;
+    case "rowknown": changeRow(b, w => setKnown(w, !isKnown(w))); break;
+    case "more": { ui.shown += PAGE; fillRows(); const m = document.getElementById("more-btn"); if (m) m.focus({preventScroll: true}); break; }
+    case "studylist": ui.tab = "learn"; ui.list = P.cur; ui.session = null; startSession(); if (!ui.session) render(); window.scrollTo(0, 0); break;
+    case "newlist": {
+      const id = "l" + Date.now().toString(36);
+      P.lists[id] = {name: `Список ${Object.keys(P.lists).length + 1}`, words: []};
+      P.cur = id; persist(); render();
+      document.getElementById("list-name").select();
+      break;
+    }
+    case "dellist":
+      if (!b.dataset.sure) { b.dataset.sure = "1"; b.classList.add("sure"); b.textContent = "Точно удалить? Прогресс слов останется"; break; }
+      delete P.lists[P.cur]; withDefaults(P); persist(); render();
+      break;
     case "mode": ui.mode = v; render(); break;
     case "start": startSession(); break;
     case "again": ui.session = null; startSession(); if (!ui.session) render(); break;
@@ -481,13 +623,31 @@ function check() {
   grade(norm(s.typed) === norm(s.queue[s.i].en)); render();
 }
 document.addEventListener("input", e => {
-  if (e.target.id === "search") { ui.q = e.target.value; document.getElementById("rows").innerHTML = wordRows(); }
+  if (e.target.id === "search") { ui.q = e.target.value; ui.shown = PAGE; fillRows(); }
+});
+document.addEventListener("change", e => {
+  const {id, value} = e.target;
+  if (id === "list-name") { P.lists[P.cur].name = value.trim() || P.lists[P.cur].name; persist(); }
+  else if (id === "pick-list") { P.cur = value; persist(); }
+  else if (id === "f-show") ui.wshow = value;
+  else if (id === "f-topic") ui.wtopic = value;
+  else if (id === "f-level") { ui.wlevel = value; if (!pool(ui.wtopic, value).length) ui.wtopic = "all"; }
+  else return;
+  if (id === "list-name") { // keep the page in place: the next tap may already be on a button
+    e.target.value = P.lists[P.cur].name;
+    document.querySelector('#f-show option[value="list"]').textContent = `Список «${P.lists[P.cur].name}»`;
+    const opt = document.querySelector("#pick-list option:checked"); if (opt) opt.textContent = P.lists[P.cur].name;
+    return;
+  }
+  ui.shown = PAGE; render();
+  document.getElementById(id).focus({preventScroll: true});
 });
 document.addEventListener("keydown", e => {
   const s = ui.session;
   if (ui.tab !== "learn" || !s || s.i >= s.queue.length || e.ctrlKey || e.metaKey || e.altKey) return;
   if (e.target.id === "answer") { if (e.key === "Enter") { e.preventDefault(); check(); } return; }
   if (e.target.tagName === "INPUT") return;
+  if ((e.key === " " || e.key === "Enter") && e.target.closest("button")) return; // let the focused button work
   if (s.mode === "flash") {
     if (s.phase === "ask" && (e.key === " " || e.key === "Enter")) { e.preventDefault(); s.phase = "shown"; render(); }
     else if (s.phase === "shown" && (e.key === "ArrowLeft" || e.key === "1")) { grade(false); next(); }
