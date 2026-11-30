@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1E6A86">
 <title>Словоход</title>
-<meta name="description" content="Тренажёр английских слов: 3024 слова, карточки, тест и написание. Работает без интернета.">
+<meta name="description" content="Тренажёр английских слов от A1 до C1: карточки, тест и написание. Работает без интернета.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -87,6 +87,7 @@ th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;verti
 th{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
 td.en{font-weight:600} .ipa-c{display:block;font-weight:400;font-size:.85rem;color:var(--muted)}
 .pill{display:inline-block;font-size:.75rem;line-height:1.35;padding:2px 8px;border-radius:10px;font-variant-numeric:tabular-nums}
+.pill.lvl{color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
 .pill.new{background:var(--line);color:var(--muted)}
 .pill.learning{background:var(--accent-soft);color:var(--accent)}
 .pill.learned{background:var(--good-soft);color:var(--good)}
@@ -124,18 +125,21 @@ textarea.backup{font:inherit;font-size:.85rem;width:100%;box-sizing:border-box;m
 </div>
 
 <script>
-let TOPICS = [], ALL = []; // filled from words.txt
+let TOPICS = [], ALL = []; // filled from words.txt: en|ipa|ru|example|level
+const LEVELS = {A1: "начальный", A2: "базовый", B1: "средний", B2: "выше среднего", C1: "продвинутый"};
 function parseWords(txt) {
   const topics = []; let cur = null;
   for (const raw of txt.split("\n")) {
     const l = raw.trim(); if (!l) continue;
     if (l[0] === "#") { const [key, name] = l.slice(1).trim().split("|"); cur = {key, name, words: []}; topics.push(cur); continue; }
     if (!cur) continue;
-    const [en, ipa, ru, ex = ""] = l.split("|");
-    if (en && ru) cur.words.push({en, ipa, ru, ex, topic: cur.key});
+    const [en, ipa, ru, ex = "", level = ""] = l.split("|");
+    if (en && ru) cur.words.push({en, ipa, ru, ex, level: LEVELS[level] ? level : "", topic: cur.key});
   }
   return topics;
 }
+console.assert(parseWords("# k|T\na|b|c||B1")[0].words[0].level === "B1", "level is the 5th field");
+console.assert(parseWords("# k|T\na|b|c")[0].words[0].level === "", "a word without a level still loads");
 const INTERVALS = [0, 1, 3, 7, 14, 30]; // days until next review, by box
 const LEARNED = 4, SESSION = 15, DAY = 864e5, LS = "ielts-words-v1";
 const MODES = {flash: ["Карточки", "Смотришь слово, вспоминаешь перевод и честно отвечаешь: знал или нет."],
@@ -165,7 +169,8 @@ const dayEnd = now => new Date(now).setHours(24, 0, 0, 0); // a review is due al
 const isDue = (w, now) => { const s = st(w); return !!s && s.d < dayEnd(now); };
 console.assert(dayEnd(new Date(2026, 10, 30, 8, 22)) > +new Date(2026, 10, 30, 12, 13), "answered 12:13 yesterday -> due at 8:22 today");
 console.assert(nextState({b:0,d:0,ok:0,er:0}, true, +new Date(2026, 10, 30, 0, 1)).d >= dayEnd(new Date(2026, 10, 30, 0, 1)), "right answer is never due again the same day");
-const pool = key => key === "all" ? ALL : TOPICS.find(t => t.key === key).words;
+const inLevel = (words, level) => level === "all" ? words : words.filter(w => w.level === level);
+const pool = (key, level = "all") => inLevel(key === "all" ? ALL : TOPICS.find(t => t.key === key).words, level);
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const norm = s => s.toLowerCase().replace(/[^a-z]/g, "");
@@ -181,7 +186,7 @@ function answer(w, correct) {
 
 function plan(key) {
   rollDay();
-  const now = Date.now(), words = pool(key);
+  const now = Date.now(), words = pool(key, ui.level);
   const due = words.filter(w => isDue(w, now)).sort((a, b) => st(a).d - st(b).d).slice(0, SESSION);
   const news = shuffle(words.filter(w => !st(w))).slice(0, SESSION - due.length);
   return {due, news};
@@ -223,7 +228,7 @@ function mergeRemote(remote) {
 })();
 
 /* ---------- UI ---------- */
-const ui = {tab: "learn", topic: "all", mode: "flash", wtopic: "all", q: "", session: null};
+const ui = {tab: "learn", level: "all", topic: "all", mode: "flash", wlevel: "all", wtopic: "all", q: "", session: null};
 const main = document.getElementById("main");
 const canSpeak = "speechSynthesis" in window;
 const speakIcon = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>`;
@@ -245,9 +250,15 @@ function render() {
   else renderStats();
 }
 
-function topicChips(sel, act) {
-  const all = [{key: "all", name: "Все темы", words: ALL}, ...TOPICS];
-  return `<div class="chips">${all.map(t => {
+function levelChips(sel, act) {
+  return chips([{key: "all", name: "Все уровни", words: ALL},
+    ...Object.entries(LEVELS).map(([key, name]) => ({key, name: `${key} ${name}`, words: inLevel(ALL, key)}))], sel, act);
+}
+function topicChips(sel, act, level) {
+  return chips([{key: "all", name: "Все темы", words: ALL}, ...TOPICS].map(t => ({...t, words: inLevel(t.words, level)})), sel, act);
+}
+function chips(items, sel, act) {
+  return `<div class="chips">${items.filter(t => t.words.length).map(t => {
     const started = t.words.filter(w => st(w)).length;
     return `<button class="chip" data-act="${act}" data-v="${t.key}" aria-pressed="${sel === t.key}">${t.name}<small>${started}/${t.words.length}</small></button>`;
   }).join("")}</div>`;
@@ -260,11 +271,12 @@ function renderSetup() {
     box = `<div><p class="big">${due.length + news.length} слов в сессии</p><p class="hint">${due.length} на повторение · ${news.length} новых</p></div>
       <button class="btn primary" data-act="start">Начать</button>`;
   } else {
-    const next = Math.min(...pool(ui.topic).map(w => st(w).d));
-    box = `<div><p class="big">Все слова темы уже начаты</p><p class="hint">Следующее повторение: ${fmtDate(next)}. Выбери другую тему.</p></div>`;
+    const next = Math.min(...pool(ui.topic, ui.level).map(w => st(w).d));
+    box = `<div><p class="big">Все эти слова уже начаты</p><p class="hint">Следующее повторение: ${fmtDate(next)}. Выбери другой уровень или тему.</p></div>`;
   }
   main.innerHTML = `
-    <div class="label">Тема</div>${topicChips(ui.topic, "topic")}
+    <div class="label">Уровень</div>${levelChips(ui.level, "level")}
+    <div class="label">Тема</div>${topicChips(ui.topic, "topic", ui.level)}
     <div class="label">Режим</div>
     <div class="seg">${Object.entries(MODES).map(([k, [n]]) => `<button data-act="mode" data-v="${k}" aria-pressed="${ui.mode === k}">${n}</button>`).join("")}</div>
     <p class="hint">${MODES[ui.mode][1]}</p>
@@ -302,7 +314,7 @@ function renderStep() {
   const s = ui.session;
   if (s.i >= s.queue.length) return renderSummary();
   const w = s.queue[s.i];
-  const top = `<div class="topline"><span>Слово ${s.i + 1} / ${s.queue.length}</span><button class="linkbtn" data-act="stop">Закончить</button></div>`;
+  const top = `<div class="topline"><span>Слово ${s.i + 1} / ${s.queue.length}${w.level ? ` · ${w.level}` : ""}</span><button class="linkbtn" data-act="stop">Закончить</button></div>`;
   const ipa = `<div class="ipa"><span>/${w.ipa}/</span>${canSpeak ? `<button class="speak" data-act="speak" aria-label="Произнести">${speakIcon}</button>` : ""}</div>`;
   let body = "";
   if (s.mode === "flash") {
@@ -352,21 +364,26 @@ function renderSummary() {
 
 function wordRows() {
   const q = ui.q.trim().toLowerCase();
-  const list = pool(ui.wtopic).filter(w => !q || w.en.toLowerCase().includes(q) || w.ru.toLowerCase().includes(q));
+  const list = pool(ui.wtopic, ui.wlevel).filter(w => !q || w.en.toLowerCase().includes(q) || w.ru.toLowerCase().includes(q));
   if (!list.length) return `<tr><td colspan="2" class="empty">Ничего не найдено.</td></tr>`;
   return list.map(w => {
     const k = status(w), s = st(w);
     const pill = k === "new" ? `<span class="pill new">новое</span>` : k === "learned" ? `<span class="pill learned">выучено</span>` : `<span class="pill learning">${s.b ? `верно ${s.b} из ${LEARNED}` : "повторить"}</span>`;
-    return `<tr><td class="en">${w.en}<span class="ipa-c">/${w.ipa}/</span></td><td>${w.ru}<div>${pill}</div></td></tr>`;
+    return `<tr><td class="en">${w.en}<span class="ipa-c">/${w.ipa}/</span></td><td>${w.ru}<div>${w.level ? `<span class="pill lvl">${w.level}</span> ` : ""}${pill}</div></td></tr>`;
   }).join("");
 }
 function renderWords() {
-  main.innerHTML = `${topicChips(ui.wtopic, "wtopic")}
+  main.innerHTML = `<div class="label">Уровень</div>${levelChips(ui.wlevel, "wlevel")}
+    <div class="label">Тема</div>${topicChips(ui.wtopic, "wtopic", ui.wlevel)}
     <input class="search" id="search" type="search" placeholder="Поиск по-английски или по-русски" aria-label="Поиск слова" value="${ui.q.replace(/"/g, "&quot;")}">
     <p class="hint">«Верно 1 из ${LEARNED}» значит, что ты правильно ответил 1 раз. Когда будет ${LEARNED} из ${LEARNED}, слово выучено. «Повторить» значит, что в последний раз была ошибка.</p>
     <div class="tbl"><table><thead><tr><th>Слово</th><th>Перевод</th></tr></thead><tbody id="rows">${wordRows()}</tbody></table></div>`;
 }
 
+function barRow(name, words) {
+  const l = words.filter(w => status(w) === "learned").length, p = words.filter(w => status(w) === "learning").length;
+  return `<div class="bar-row"><span>${name}</span><span class="bar">${l ? `<i class="l" style="width:${l / words.length * 100}%"></i>` : ""}${p ? `<i class="p" style="width:${p / words.length * 100}%"></i>` : ""}</span><span class="num">${l + p}/${words.length}</span></div>`;
+}
 function renderStats() {
   const now = Date.now();
   const learned = ALL.filter(w => status(w) === "learned").length;
@@ -387,11 +404,10 @@ function renderStats() {
       <div class="kpi"><b>${answers ? Math.round(right / answers * 100) + "%" : "–"}</b><span>верных ответов</span></div>
     </div>
     <p class="hint">Слово сразу попадает в «начато», а в «выучено» переходит после ${LEARNED} верных ответов подряд, не раньше чем через 11 дней.</p>
+    <div class="label">По уровням: начато из всех слов</div>
+    <div class="bars">${Object.entries(LEVELS).map(([k, name]) => [`${k} ${name}`, inLevel(ALL, k)]).filter(r => r[1].length).map(r => barRow(...r)).join("")}</div>
     <div class="label">По темам: начато из всех слов</div>
-    <div class="bars">${TOPICS.map(t => {
-      const l = t.words.filter(w => status(w) === "learned").length, p = t.words.filter(w => status(w) === "learning").length;
-      return `<div class="bar-row"><span>${t.name}</span><span class="bar">${l ? `<i class="l" style="width:${l / t.words.length * 100}%"></i>` : ""}${p ? `<i class="p" style="width:${p / t.words.length * 100}%"></i>` : ""}</span><span class="num">${l + p}/${t.words.length}</span></div>`;
-    }).join("")}</div>
+    <div class="bars">${TOPICS.map(t => barRow(t.name, t.words)).join("")}</div>
     <div class="legend"><span><i style="background:var(--good)"></i>выучено</span><span><i style="background:var(--accent);opacity:.55"></i>учу</span></div>
     <div class="label">Самые трудные слова</div>
     ${hard.length ? `<ul class="miss">${hard.map(h => `<li><b>${h.w.en}</b><span>${h.w.ru} · ошибок ${Math.round(h.rate * 100)}%</span></li>`).join("")}</ul>`
@@ -432,6 +448,8 @@ document.addEventListener("click", e => {
   const v = b.dataset.v, s = ui.session;
   switch (b.dataset.act) {
     case "tab": ui.tab = v; render(); break;
+    case "level": ui.level = v; if (!pool(ui.topic, v).length) ui.topic = "all"; render(); break;
+    case "wlevel": ui.wlevel = v; if (!pool(ui.wtopic, v).length) ui.wtopic = "all"; render(); break;
     case "topic": ui.topic = v; render(); break;
     case "wtopic": ui.wtopic = v; render(); break;
     case "mode": ui.mode = v; render(); break;
@@ -489,7 +507,7 @@ if ("serviceWorker" in navigator) {
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); // ask the browser not to evict progress
 
 main.innerHTML = `<p class="empty">Загружаю слова…</p>`;
-fetch("words.txt")
+fetch("words.txt", {cache: "no-cache"})
   .then(r => r.ok ? r.text() : Promise.reject(r.status))
   .then(t => { TOPICS = parseWords(t); ALL = TOPICS.flatMap(x => x.words); render(); })
   .catch(() => { main.innerHTML = `<p class="empty">Не удалось загрузить слова. Обнови страницу.</p>`; });

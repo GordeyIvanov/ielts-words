@@ -1,10 +1,10 @@
 // Offline support: fresh files from the network when it answers within 3 s, otherwise the saved copy.
-const PREFIX = "slovohod-", CACHE = PREFIX + "v1";
+const PREFIX = "slovohod-", CACHE = PREFIX + "v2";
 const CORE = ["./", "words.txt", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 const FONT_HOSTS = ["fonts.googleapis.com", "fonts.gstatic.com"];
 
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE.map(u => new Request(u, {cache: "reload"})))).then(() => self.skipWaiting()));
 });
 
 // Caches are shared by every site on this github.io address, so only this app's old ones are removed.
@@ -24,7 +24,8 @@ async function fonts(req) {
 
 async function networkFirst(e) {
   const cache = await caches.open(CACHE);
-  const net = fetch(e.request).then(async res => {
+  // no-cache: ask the server, or the browser may return its own old copy of words.txt next to a new page
+  const net = fetch(e.request, {cache: "no-cache"}).then(async res => {
     if (res.ok) await cache.put(e.request, res.clone());
     return res;
   });
