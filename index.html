@@ -562,10 +562,10 @@ function skipKnown() {
 function quickList() {
   const s = ui.session;
   if (!s || s.i >= s.queue.length) return;
-  const typed = document.getElementById("answer")?.value;
   toggleInList(s.queue[s.i]);
-  render();
-  if (typed !== undefined) document.getElementById("answer").value = typed;
+  // Enter is an answer shortcut, so continue immediately just like Space.
+  // This keeps the learner from having to click or press a third key for every word.
+  next();
 }
 function undoKnown() {
   const s = ui.session;
