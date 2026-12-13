@@ -908,12 +908,12 @@ document.addEventListener("change", e => {
 document.addEventListener("keydown", e => {
   if (ui.tab === "words") {
     if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA" || e.target.isContentEditable) return;
-    if (e.target.closest("button")) return;
     if (e.key === "Backspace") {
       e.preventDefault();
       if (ui.wordUndo) rowBackspace();
       return;
     }
+    if (e.target.closest("button")) return;
     if (e.key === " " || e.key === "Enter") {
       if (!ui.wordSel) return;
       e.preventDefault();
