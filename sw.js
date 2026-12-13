@@ -1,5 +1,5 @@
 // Offline support: fresh files from the network when it answers within 3 s, otherwise the saved copy.
-const PREFIX = "slovohod-", CACHE = PREFIX + "v4";
+const PREFIX = "slovohod-", CACHE = PREFIX + "v5";
 const CORE = ["./", "words.txt", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 const FONT_HOSTS = ["fonts.googleapis.com", "fonts.gstatic.com"];
 

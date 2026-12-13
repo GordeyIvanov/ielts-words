@@ -706,6 +706,7 @@ function selectNextRow() {
   next.focus({preventScroll: true});
   next.scrollIntoView({block: "nearest"});
 }
+const rowHistory = [];
 function rowShortcut(act) {
   const tr = document.querySelector(`#rows tr[data-w="${CSS.escape(ui.wordSel)}"]`);
   if (!tr) return;
@@ -715,40 +716,44 @@ function rowShortcut(act) {
   if (!b) return;
   if (act === "rowlist") changeRow(b, toggleInList);
   else changeRow(b, w => setKnown(w, !isKnown(w)));
-  ui.wordUndo = {en: w.en, act, previous, undone: false};
+  rowHistory.push({en: w.en, act, previous, list: P.cur, undone: false});
   selectNextRow();
 }
 function rememberClickedRowAction(b, act) {
   const tr = b.closest("tr[data-w]"), w = ALL.find(x => x.en === tr?.dataset.w);
   if (!tr || !w) return;
   ui.wordSel = w.en;
-  ui.wordUndo = {en: w.en, act, previous: {inList: inList(w), known: isKnown(w)}, undone: false};
-  if (act === "rowlist") changeRow(b, toggleInList);
-  else changeRow(b, x => setKnown(x, !isKnown(x)));
+  rowShortcut(act);
 }
 function refreshSelectedRow() {
-  fillRows();
+  document.querySelectorAll('#rows tr[data-w]').forEach(r => {
+    const w = ALL.find(x => x.en === r.dataset.w);
+    if (w) r.outerHTML = wordRow(w);
+  });
   const row = document.querySelector(`#rows tr[data-w="${CSS.escape(ui.wordSel)}"]`);
   if (row) { row.focus({preventScroll: true}); row.scrollIntoView({block: "nearest"}); }
   const count = document.getElementById("list-count");
   if (count) count.textContent = listCount();
+  renderHeader();
 }
 function rowBackspace() {
-  const u = ui.wordUndo;
+  const u = rowHistory[rowHistory.length - 1];
   if (!u) return;
   const w = ALL.find(x => x.en === u.en);
   if (!w) return;
   if (!u.undone) {
     if (u.act === "rowlist") {
-      if (inList(w) !== u.previous.inList) toggleInList(w);
-      if (isKnown(w) !== u.previous.known) setKnown(w, u.previous.known);
+      const list = P.lists[u.list];
+      if (list && !list.gone) list.words[w.en] = (u.previous.inList ? 1 : -1) * stamp(list.words[w.en]);
+      P.known[w.en] = (u.previous.known ? 1 : -1) * stamp(P.known[w.en]);
+      persist();
     } else if (isKnown(w) !== u.previous.known) setKnown(w, u.previous.known);
     u.undone = true;
     refreshSelectedRow();
     return;
   }
   ui.wordSel = u.en;
-  ui.wordUndo = null;
+  rowHistory.pop();
   refreshSelectedRow();
 }
 
@@ -907,16 +912,18 @@ document.addEventListener("change", e => {
 });
 document.addEventListener("keydown", e => {
   if (ui.tab === "words") {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA" || e.target.isContentEditable) return;
     if (e.key === "Backspace") {
       e.preventDefault();
-      if (ui.wordUndo) rowBackspace();
+      if (!e.repeat) rowBackspace();
       return;
     }
-    if (e.target.closest("button")) return;
+    if (e.target.closest("button") && !e.target.closest('#rows')) return;
     if (e.key === " " || e.key === "Enter") {
       if (!ui.wordSel) return;
       e.preventDefault();
+      if (e.repeat) return;
       rowShortcut(e.key === " " ? "rowknown" : "rowlist");
     }
     return;
