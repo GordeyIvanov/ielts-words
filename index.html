@@ -464,7 +464,7 @@ function renderAccount() {
 
 /* ---------- UI ---------- */
 const PAGE = 100; // words shown at once in the table
-const ui = {tab: "learn", list: "", level: "all", topic: "all", mode: "flash", wlevel: "all", wtopic: "all", wshow: "all", shown: PAGE, q: "", wordSel: "", session: null};
+const ui = {tab: "learn", list: "", level: "all", topic: "all", mode: "flash", wlevel: "all", wtopic: "all", wshow: "all", shown: PAGE, q: "", wordSel: "", wordUndo: null, session: null};
 const main = document.getElementById("main");
 const canSpeak = "speechSynthesis" in window;
 const speakIcon = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>`;
@@ -681,7 +681,7 @@ function renderWords() {
       ${select("f-topic", "Тема", topicItems(ui.wlevel).map(t => [t.key, t.name]), ui.wtopic)}
     </div>
     <input class="search" id="search" type="search" placeholder="Поиск по-английски или по-русски" aria-label="Поиск слова" value="${html(ui.q)}">
-    <p class="hint">«Знаю» убирает слово из тренировок, нажми ещё раз, чтобы вернуть. «Верно 1 из ${LEARNED}» значит, что ты правильно ответил 1 раз, а при ${LEARNED} из ${LEARNED} слово выучено. «Повторить» значит, что в последний раз была ошибка. Кликни по строке: пробел — «Знаю» и следующая строка, Enter — «В список» и следующая строка.</p>
+    <p class="hint">«Знаю» убирает слово из тренировок, нажми ещё раз, чтобы вернуть. «Верно 1 из ${LEARNED}» значит, что ты правильно ответил 1 раз, а при ${LEARNED} из ${LEARNED} слово выучено. «Повторить» значит, что в последний раз была ошибка. Кликни по строке: пробел — «Знаю» и следующая строка, Enter — «В список» и следующая строка, Backspace — отменить последнее действие, затем ещё раз Backspace — вернуться назад.</p>
     <p class="hint" id="found" role="status"></p>
     <div class="tbl"><table><thead><tr><th>Слово</th><th>Перевод</th></tr></thead><tbody id="rows"></tbody></table></div>
     <div class="actions more" id="more"></div>`;
@@ -709,11 +709,39 @@ function selectNextRow() {
 function rowShortcut(act) {
   const tr = document.querySelector(`#rows tr[data-w="${CSS.escape(ui.wordSel)}"]`);
   if (!tr) return;
+  const w = ALL.find(x => x.en === ui.wordSel);
+  const previous = {inList: inList(w), known: isKnown(w)};
   const b = tr.querySelector(`[data-act="${act}"]`);
   if (!b) return;
   if (act === "rowlist") changeRow(b, toggleInList);
   else changeRow(b, w => setKnown(w, !isKnown(w)));
+  ui.wordUndo = {en: w.en, act, previous, undone: false};
   selectNextRow();
+}
+function refreshSelectedRow() {
+  fillRows();
+  const row = document.querySelector(`#rows tr[data-w="${CSS.escape(ui.wordSel)}"]`);
+  if (row) { row.focus({preventScroll: true}); row.scrollIntoView({block: "nearest"}); }
+  const count = document.getElementById("list-count");
+  if (count) count.textContent = listCount();
+}
+function rowBackspace() {
+  const u = ui.wordUndo;
+  if (!u) return;
+  const w = ALL.find(x => x.en === u.en);
+  if (!w) return;
+  if (!u.undone) {
+    if (u.act === "rowlist") {
+      if (inList(w) !== u.previous.inList) toggleInList(w);
+      if (isKnown(w) !== u.previous.known) setKnown(w, u.previous.known);
+    } else if (isKnown(w) !== u.previous.known) setKnown(w, u.previous.known);
+    u.undone = true;
+    refreshSelectedRow();
+    return;
+  }
+  ui.wordSel = u.en;
+  ui.wordUndo = null;
+  refreshSelectedRow();
 }
 
 function barRow(name, words) {
@@ -781,6 +809,7 @@ document.addEventListener("click", e => {
     const row = ui.tab === "words" && e.target.closest("#rows tr[data-w]");
     if (row) {
       ui.wordSel = row.dataset.w;
+      ui.wordUndo = null;
       document.querySelectorAll("#rows tr[data-w]").forEach(r => r.classList.toggle("word-selected", r === row));
       row.focus({preventScroll: true});
     }
@@ -872,6 +901,12 @@ document.addEventListener("keydown", e => {
   if (ui.tab === "words") {
     if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA" || e.target.isContentEditable) return;
     if (e.target.closest("button")) return;
+    if (e.key === "Backspace") {
+      if (!ui.wordUndo) return;
+      e.preventDefault();
+      rowBackspace();
+      return;
+    }
     if (e.key === " " || e.key === "Enter") {
       if (!ui.wordSel) return;
       e.preventDefault();
