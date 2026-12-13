@@ -718,6 +718,14 @@ function rowShortcut(act) {
   ui.wordUndo = {en: w.en, act, previous, undone: false};
   selectNextRow();
 }
+function rememberClickedRowAction(b, act) {
+  const tr = b.closest("tr[data-w]"), w = ALL.find(x => x.en === tr?.dataset.w);
+  if (!tr || !w) return;
+  ui.wordSel = w.en;
+  ui.wordUndo = {en: w.en, act, previous: {inList: inList(w), known: isKnown(w)}, undone: false};
+  if (act === "rowlist") changeRow(b, toggleInList);
+  else changeRow(b, x => setKnown(x, !isKnown(x)));
+}
 function refreshSelectedRow() {
   fillRows();
   const row = document.querySelector(`#rows tr[data-w="${CSS.escape(ui.wordSel)}"]`);
@@ -829,8 +837,8 @@ document.addEventListener("click", e => {
     case "skipknown": skipKnown(); break;
     case "quicklist": quickList(); break;
     case "undoknown": undoKnown(); break;
-    case "rowlist": changeRow(b, toggleInList); break;
-    case "rowknown": changeRow(b, w => setKnown(w, !isKnown(w))); break;
+    case "rowlist": rememberClickedRowAction(b, "rowlist"); break;
+    case "rowknown": rememberClickedRowAction(b, "rowknown"); break;
     case "more": { ui.shown += PAGE; fillRows(); const m = document.getElementById("more-btn"); if (m) m.focus({preventScroll: true}); break; }
     case "studylist": ui.tab = "learn"; ui.list = P.cur; ui.session = null; startSession(); if (!ui.session) render(); window.scrollTo(0, 0); break;
     case "newlist": {
@@ -902,9 +910,8 @@ document.addEventListener("keydown", e => {
     if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA" || e.target.isContentEditable) return;
     if (e.target.closest("button")) return;
     if (e.key === "Backspace") {
-      if (!ui.wordUndo) return;
       e.preventDefault();
-      rowBackspace();
+      if (ui.wordUndo) rowBackspace();
       return;
     }
     if (e.key === " " || e.key === "Enter") {
